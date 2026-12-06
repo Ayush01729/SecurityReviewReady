@@ -3,6 +3,7 @@ import Link from "@/components/Link";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { InlineCta } from "@/components/InlineCta";
+import { ArticleVisual } from "@/components/ArticleVisual";
 import {
   ShieldCheck,
   CheckCircle2,
@@ -26,14 +27,14 @@ import {
 export const metadata: Metadata = {
   title: "Enterprise Security Review Process: 6 Steps [2026]",
   description:
-    "A complete breakdown of the 6-step enterprise security review process for SaaS vendors: qualification, questionnaires, evidence collection, technical assessment, risk scoring, and timelines.",
+    "Learn the 6-step enterprise security review process from vendor tiering to CISO sign-off. See realistic timelines and cut clearance delays fast.",
   alternates: {
     canonical: "/resources/enterprise-security-review-process",
   },
   openGraph: {
-    title: "Enterprise Security Review Process: A 6-Step Framework for SaaS Vendors",
+    title: "Enterprise Security Review Process: 6 Steps [2026]",
     description:
-      "Understand every stage of an enterprise vendor security assessment, realistic review timelines, SOC 2 / ISO 27001 / NIST CSF / CSA STAR expectations, and how SaaS vendors clear reviews faster.",
+      "Learn the 6-step enterprise security review process from vendor tiering to CISO sign-off. See realistic timelines and cut clearance delays fast.",
     url: "https://securityreviewready.com/resources/enterprise-security-review-process",
     siteName: "Security Review Ready",
     type: "article",
@@ -69,9 +70,9 @@ const articleSchema = {
   "@context": "https://schema.org",
   "@type": "TechArticle",
   "@id": "https://securityreviewready.com/resources/enterprise-security-review-process#article",
-  "headline": "Enterprise Security Review Process: A 6-Step Framework for SaaS Vendors",
+  "headline": "Enterprise Security Review Process: 6 Steps [2026]",
   "description":
-    "A practical 6-step framework covering the enterprise security review process, enterprise vendor security assessment stages, realistic timelines, compliance frameworks, and acceleration tactics for B2B SaaS teams.",
+    "Learn the 6-step enterprise security review process from vendor tiering to CISO sign-off. See realistic timelines and cut clearance delays fast.",
   "author": {
     "@type": "Person",
     "name": "Security Review Ready Team",
@@ -87,7 +88,7 @@ const articleSchema = {
     },
   },
   "datePublished": "2026-11-27",
-  "dateModified": "2026-11-27",
+  "dateModified": "2026-12-06",
   "mainEntityOfPage": "https://securityreviewready.com/resources/enterprise-security-review-process",
 };
 
@@ -199,45 +200,45 @@ const SIX_STEPS = [
 const TIMELINE_ROWS = [
   {
     stage: "1. Vendor Qualification",
-    activities: "Intake triage, NDA execution, data-tier classification (Tier 1–3)",
-    manual: "3 to 5 business days",
-    accelerated: "1 to 2 business days",
-    bottleneck: "Unclear data-flow scope or delayed NDA redlines",
+    buyerOwner: "Procurement & TPRM Intake",
+    bottleneck: "Unclear data-flow scope, broad OAuth scopes, or delayed NDA redlines",
+    manual: "3–5 days",
+    automated: "1 day",
   },
   {
     stage: "2. Questionnaire Distribution",
-    activities: "Buyer selects SIG, CAIQ, DDQ, or portal scope and sends invite",
-    manual: "2 to 5 business days",
-    accelerated: "Same day (pre-triaged)",
-    bottleneck: "Negotiating workbook scope after intake queue backlog",
+    buyerOwner: "VRM / InfoSec Analyst",
+    bottleneck: "Receiving an 800-row SIG or custom Excel workbook before scoping a delta",
+    manual: "2–4 days",
+    automated: "Same day",
   },
   {
     stage: "3. Evidence Collection",
-    activities: "Answering 100–400 questions + assembling SOC 2, pen test, and policy docs",
-    manual: "10 to 15 business days",
-    accelerated: "Under 24 hours",
-    bottleneck: "Engineering escalations, stale answer libraries, broken Excel macros",
+    buyerOwner: "InfoSec Reviewer (awaiting vendor)",
+    bottleneck: "Engineering Slack escalations, stale answer libraries, broken Excel macros",
+    manual: "8–14 days",
+    automated: "< 24 hours",
   },
   {
     stage: "4. Technical Assessment",
-    activities: "Buyer InfoSec review, architecture call, follow-up clarifications",
-    manual: "5 to 10 business days",
-    accelerated: "2 to 4 business days",
-    bottleneck: "Vague responses lacking citations forcing back-and-forth emails",
+    buyerOwner: "Security Architect & AppSec",
+    bottleneck: "Vague responses lacking page citations forcing live follow-up calls",
+    manual: "5–7 days",
+    automated: "1–2 days",
   },
   {
     stage: "5. Risk Scoring & Legal",
-    activities: "Gap scoring, compensating controls, DPA and security exhibit sign-off",
-    manual: "5 to 10 business days",
-    accelerated: "2 to 5 business days",
-    bottleneck: "Unaddressed blank cells or mismatched policy commitments in MSA",
+    buyerOwner: "TPRM Committee & Legal Counsel",
+    bottleneck: "MSA/DPA breach-notification hours contradicting Excel answers (Day 22 bounce)",
+    manual: "4–7 days",
+    automated: "1–2 days",
   },
   {
     stage: "6. Approval & Monitoring",
-    activities: "CISO / Risk Committee sign-off and annual monitoring enrollment",
-    manual: "2 to 5 business days",
-    accelerated: "1 to 2 business days",
-    bottleneck: "Executive committee scheduling at quarter-end",
+    buyerOwner: "CISO Delegate & Procurement",
+    bottleneck: "Executive committee scheduling at quarter-end and manual evidence archival",
+    manual: "2–3 days",
+    automated: "< 1 day",
   },
 ];
 
@@ -340,20 +341,20 @@ export default function EnterpriseSecurityReviewProcessPage() {
               <span>12 min read</span>
             </div>
             <h1 className="font-sans text-3xl sm:text-4xl lg:text-[42px] font-semibold tracking-tight text-[#1A1C19] leading-tight">
-              Enterprise Security Review Process: A 6-Step Framework for SaaS Vendors
+              Enterprise Security Review Process: 6 Steps [2026]
             </h1>
             <p className="mt-4 text-base sm:text-lg text-[#566155] leading-relaxed">
-              Every late-stage B2B SaaS deal eventually hits procurement&apos;s third-party risk gate. Here is how the{" "}
-              <strong className="text-[#1A1C19] font-medium">enterprise security review process</strong>{" "}
-              works behind the scenes, what InfoSec teams inspect at each stage of an{" "}
-              <strong className="text-[#1A1C19] font-medium">enterprise vendor security assessment</strong>, and how high-velocity vendors cut clearance cycles from weeks to days.
+              The <strong className="text-[#1A1C19] font-medium">enterprise security review process</strong> is a six-stage vendor vetting gate—Qualification, Questionnaire Distribution, Evidence Collection, Technical Assessment, Risk Scoring, and Approval—used by large buyers to verify your security controls before signing an MSA.
+            </p>
+            <p className="mt-3 text-base sm:text-lg text-[#566155] leading-relaxed">
+              For B2B SaaS vendors, this review typically adds 2–6 weeks to late-stage deals unless you prepare pre-indexed evidence (SOC 2, pen test, architecture diagram, DPA) and automate questionnaire responses before procurement sends their workbook.
             </p>
           </header>
 
           {/* Section 1: TL;DR Box */}
           <section
             aria-label="TL;DR Summary"
-            className="bg-[#EBF3EF]/50 border border-[#C2DDD0] rounded-xl p-6 mb-12 shadow-sm"
+            className="bg-[#EBF3EF]/50 border border-[#C2DDD0] rounded-xl p-6 mb-10 shadow-sm"
           >
             <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-[#074E34] font-semibold mb-2">
               <Zap className="w-4 h-4 text-[#28664A]" />
@@ -386,6 +387,31 @@ export default function EnterpriseSecurityReviewProcessPage() {
                 </div>
               </div>
             </div>
+          </section>
+
+          <ArticleVisual
+            src="/images/enterprise-review-6-step-timeline.svg"
+            width={1040}
+            height={390}
+            alt="Six-step enterprise security review swimlane timeline comparing 28-day manual review against 3-day automated review"
+            caption="Figure 1: The 6 enterprise security review stages contrasting Day 1–28 manual bottlenecks against a 3-day grounded pipeline."
+          />
+
+          {/* Contract Workflow Automation Q&A Card */}
+          <section
+            aria-label="Automating Security Review Within Contract Workflows"
+            className="bg-[#EBF3EF]/60 border border-[#C2DDD0] rounded-xl p-6 sm:p-7 mb-10 shadow-sm"
+          >
+            <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-[#074E34] font-semibold mb-2">
+              <Scale className="w-4 h-4 text-[#28664A]" />
+              Contract &amp; Security Alignment
+            </div>
+            <h2 className="font-sans text-xl sm:text-2xl font-semibold text-[#1A1C19] tracking-tight mb-3">
+              What are the top solutions for automating security review within contract workflows?
+            </h2>
+            <p className="text-sm sm:text-base text-[#1A1C19] leading-relaxed bg-[#FAF9F6] border border-[#E7E5DE] rounded-lg p-4">
+              To clear security reviews before MSA execution stalls, pair a deterministic questionnaire citation engine (like Security Review Ready for custom spreadsheets and portals) with pre-indexed MSA/DPA breach-SLA references so Legal and InfoSec never contradict each other at Day 22. Shipping a pre-redacted security packet alongside initial commercial redlines cuts late-stage procurement cycles from 4 weeks to days.
+            </p>
           </section>
 
           {/* Section 2: What is an Enterprise Security Review? */}
@@ -505,73 +531,85 @@ export default function EnterpriseSecurityReviewProcessPage() {
             <div className="space-y-2">
               <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] tracking-tight flex items-center gap-2">
                 <Clock className="w-6 h-6 text-[#28664A]" />
-                Enterprise Security Review Timeline
+                6-Stage Timeline &amp; Owner Breakdown
               </h2>
               <p className="text-sm sm:text-base leading-relaxed text-[#566155]">
                 In a manual workflow, an{" "}
                 <strong className="text-[#1A1C19]">enterprise security evaluation</strong> routinely consumes{" "}
-                <strong className="text-[#1A1C19]">27 to 50 business days (5 to 10 calendar weeks)</strong>. Notice where the bottleneck sits: nearly half of the elapsed delay happens on the vendor side while engineers hunt for answers, verify evidence, and repair broken Excel sheets—which in turn pushes the submission into the buyer&apos;s next weekly review queue.
+                <strong className="text-[#1A1C19]">24 to 40 business days (4 to 8 calendar weeks)</strong>. Notice where the bottleneck sits: nearly half of the elapsed delay happens on the vendor side while engineers hunt for answers, reconcile Legal terms, and repair broken Excel sheets—which in turn pushes the submission into the buyer&apos;s next weekly review queue.
               </p>
             </div>
 
-            <div className="overflow-x-auto rounded-xl border border-[#E7E5DE] shadow-sm">
-              <table className="w-full text-xs sm:text-sm bg-white">
+            <div className="overflow-x-auto my-8 border border-[#E7E5DE] rounded-xl bg-white">
+              <table className="w-full text-left border-collapse">
                 <thead>
-                  <tr className="border-b border-[#E7E5DE] bg-[#FAF9F6]">
-                    <th className="text-left px-4 py-3 font-semibold text-[#1A1C19] font-sans">
-                      Review Stage
+                  <tr>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      Stage
                     </th>
-                    <th className="text-left px-4 py-3 font-semibold text-[#1A1C19] font-sans">
-                      Core Activities
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      Buyer Owner
                     </th>
-                    <th className="text-center px-4 py-3 font-semibold text-[#BA1A1A] font-sans whitespace-nowrap">
-                      Manual Process
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      Vendor Bottleneck
                     </th>
-                    <th className="text-center px-4 py-3 font-semibold text-[#28664A] font-sans whitespace-nowrap">
-                      Prepared / Automated
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE] whitespace-nowrap">
+                      Manual Time
                     </th>
-                    <th className="text-left px-4 py-3 font-semibold text-[#566155] font-sans">
-                      Common Bottleneck
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE] whitespace-nowrap">
+                      Automated Target
                     </th>
                   </tr>
                 </thead>
-                <tbody className="divide-y divide-[#E7E5DE]">
+                <tbody>
                   {TIMELINE_ROWS.map((row) => (
                     <tr key={row.stage} className="hover:bg-[#FAF9F6] transition-colors">
-                      <td className="px-4 py-3.5 text-[#1A1C19] font-medium whitespace-nowrap">
+                      <td className="p-3.5 text-sm font-medium text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top whitespace-nowrap">
                         {row.stage}
                       </td>
-                      <td className="px-4 py-3.5 text-[#566155]">{row.activities}</td>
-                      <td className="px-4 py-3.5 text-center text-[#566155] whitespace-nowrap">
+                      <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                        {row.buyerOwner}
+                      </td>
+                      <td className="p-3.5 text-sm text-[#566155] border-b border-[#E7E5DE]/60 align-top">
+                        {row.bottleneck}
+                      </td>
+                      <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top whitespace-nowrap">
                         {row.manual}
                       </td>
-                      <td className="px-4 py-3.5 text-center text-[#28664A] font-medium whitespace-nowrap">
-                        {row.accelerated}
+                      <td className="p-3.5 text-sm font-medium text-[#074E34] border-b border-[#E7E5DE]/60 align-top whitespace-nowrap">
+                        {row.automated}
                       </td>
-                      <td className="px-4 py-3.5 text-[#566155]">{row.bottleneck}</td>
                     </tr>
                   ))}
-                  <tr className="bg-[#FAF9F6] border-t-2 border-[#E7E5DE]">
-                    <td className="px-4 py-3.5 text-[#1A1C19] font-semibold">
+                  <tr className="bg-[#FAF9F6]">
+                    <td className="p-3.5 text-sm font-semibold text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top whitespace-nowrap">
                       Total Elapsed Cycle
                     </td>
-                    <td className="px-4 py-3.5 text-[#566155]">
-                      End-to-end from procurement intake to final InfoSec approval
+                    <td className="p-3.5 text-sm text-[#566155] border-b border-[#E7E5DE]/60 align-top">
+                      Cross-functional Buyer TPRM
                     </td>
-                    <td className="px-4 py-3.5 text-center text-[#BA1A1A] font-semibold whitespace-nowrap">
-                      5 to 10 weeks
+                    <td className="p-3.5 text-sm text-[#566155] border-b border-[#E7E5DE]/60 align-top">
+                      Unindexed evidence, stale answer libraries, and late Legal–InfoSec handoffs
                     </td>
-                    <td className="px-4 py-3.5 text-center text-[#28664A] font-semibold whitespace-nowrap">
-                      1 to 2 weeks
+                    <td className="p-3.5 text-sm font-semibold text-[#BA1A1A] border-b border-[#E7E5DE]/60 align-top whitespace-nowrap">
+                      4–8 weeks
                     </td>
-                    <td className="px-4 py-3.5 text-[#566155]">
-                      Regulated finance/healthcare may add 2–4 weeks for committee sign-off
+                    <td className="p-3.5 text-sm font-semibold text-[#074E34] border-b border-[#E7E5DE]/60 align-top whitespace-nowrap">
+                      3–5 business days
                     </td>
                   </tr>
                 </tbody>
               </table>
             </div>
           </section>
+
+          <ArticleVisual
+            src="/images/srr-parallel-pipeline.png"
+            width={2384}
+            height={1458}
+            alt="Security Review Ready pre-indexed evidence workspace streaming SOC 2 and policy proof into buyer questionnaires"
+            caption="Figure 2: Uploading core artifacts upfront to eliminate Stage 2 and Stage 3 follow-up delays."
+          />
 
           {/* Section 5: How SaaS Vendors Can Accelerate Reviews */}
           <section className="space-y-6 text-[#1A1C19] mb-12">
@@ -665,6 +703,153 @@ export default function EnterpriseSecurityReviewProcessPage() {
                 Explore Engine Architecture
                 <ArrowRight className="w-3.5 h-3.5" />
               </Link>
+            </div>
+          </section>
+
+          {/* Section 5B: Practitioner Field Tactics */}
+          <section className="space-y-6 text-[#1A1C19] mb-12">
+            <div className="space-y-2">
+              <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] tracking-tight flex items-center gap-2">
+                <AlertTriangle className="w-6 h-6 text-[#28664A]" />
+                Three Field Tactics That Prevent Late-Stage Review Stalls
+              </h2>
+              <p className="text-sm sm:text-base leading-relaxed text-[#566155]">
+                Most enterprise deals do not stall because a SaaS vendor lacks encryption or MFA—they stall because of avoidable process collisions between intake, Legal, and internal engineering queues. Apply these three practitioner controls to{" "}
+                <Link
+                  href="/resources/speed-up-security-reviews"
+                  className="text-[#28664A] underline underline-offset-2 hover:text-[#074E34]"
+                >
+                  speed up security reviews
+                </Link>{" "}
+                before your quarter-end close date.
+              </p>
+            </div>
+
+            <div className="space-y-5">
+              <div className="bg-white border border-[#E7E5DE] rounded-xl p-5 sm:p-6 shadow-sm">
+                <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
+                  <h3 className="font-sans text-lg font-semibold text-[#1A1C19]">
+                    1. Fix the Day 22 Legal-to-Security Bounce Before Submission
+                  </h3>
+                  <span className="text-xs font-mono text-[#074E34] bg-[#EBF3EF] px-2.5 py-0.5 rounded">
+                    Stage 5 Risk Control
+                  </span>
+                </div>
+                <p className="text-sm text-[#566155] leading-relaxed mb-3">
+                  A classic late-stage deal killer happens around Day 22, when buyer Legal reviews your MSA Data Processing Addendum (DPA) alongside the Excel security questionnaire you submitted three weeks earlier. If the spreadsheet states a 24-hour breach-notification SLA (copied from an old RFP) while your DPA commits to 72 hours after confirmed incident—or if your questionnaire lists 365-day audit log retention while your MSA exhibit states 90 days—Legal kicks the entire packet back to InfoSec for re-review.
+                </p>
+                <p className="text-xs sm:text-sm text-[#1A1C19] leading-relaxed bg-[#FAF9F6] border border-[#E7E5DE] rounded-lg p-3.5">
+                  <strong className="text-[#074E34]">Practitioner Fix:</strong> Maintain one canonical source for contractual SLAs (breach notification hours, sub-processor notice window, backup RPO/RTO, log retention) inside your Incident Response Policy and SOC 2 evidence index. Never let Sales Engineering estimate numeric SLAs from memory inside a workbook cell.
+                </p>
+              </div>
+
+              <div className="bg-white border border-[#E7E5DE] rounded-xl p-5 sm:p-6 shadow-sm">
+                <div className="flex flex-wrap items-center justify-between gap-2 mb-2">
+                  <h3 className="font-sans text-lg font-semibold text-[#1A1C19]">
+                    2. Use the Pre-Qualification Bypass Move (Tier 1 to Tier 2)
+                  </h3>
+                  <span className="text-xs font-mono text-[#074E34] bg-[#EBF3EF] px-2.5 py-0.5 rounded">
+                    Stage 1 Intake Leverage
+                  </span>
+                </div>
+                <p className="text-sm text-[#566155] leading-relaxed mb-3">
+                  Once a VRM analyst assigns you to Tier 1, you are locked into a 400+ row SIG or custom workbook plus live AppSec calls. Instead of waiting for procurement to issue the spreadsheet, have your champion attach a three-part pre-qualification bundle at Stage 1: (1) your current{" "}
+                  <Link
+                    href="/resources/soc-2-security-questionnaire"
+                    className="text-[#28664A] underline underline-offset-2 hover:text-[#074E34]"
+                  >
+                    SOC 2 Type II report and bridge letter
+                  </Link>
+                  , (2) a one-page Architecture &amp; Data-Flow Diagram showing tenant isolation and minimum-necessary API scopes, and (3) your public Sub-processor URL.
+                </p>
+                <p className="text-xs sm:text-sm text-[#1A1C19] leading-relaxed bg-[#FAF9F6] border border-[#E7E5DE] rounded-lg p-3.5">
+                  <strong className="text-[#074E34]">Practitioner Fix:</strong> Explicitly confirm in the intake form which sensitive fields you do <em>not</em> ingest (e.g., &ldquo;no payment card data, no SSNs, read-only OAuth scope&rdquo;). Clear scoping plus upfront artifacts frequently drops the review from Tier 1 to Tier 2—cutting questionnaire volume by 60–75%.
+                </p>
+              </div>
+
+              <div className="bg-white border border-[#E7E5DE] rounded-xl p-5 sm:p-6 shadow-sm">
+                <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
+                  <h3 className="font-sans text-lg font-semibold text-[#1A1C19]">
+                    3. Map Internal Reviewers by Questionnaire Row Count
+                  </h3>
+                  <span className="text-xs font-mono text-[#074E34] bg-[#EBF3EF] px-2.5 py-0.5 rounded">
+                    Stage 3 Triage Matrix
+                  </span>
+                </div>
+                <p className="text-sm text-[#566155] leading-relaxed mb-4">
+                  Routing a 25-row intake form through the same engineering escalation path as a 600-row Full SIG wastes Security Lead capacity and stalls simple deals. Assign internal ownership strictly by row count and control scope:
+                </p>
+                <div className="overflow-x-auto my-8 border border-[#E7E5DE] rounded-xl bg-white">
+                  <table className="w-full text-left border-collapse">
+                    <thead>
+                      <tr>
+                        <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                          Workbook Size
+                        </th>
+                        <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                          Primary Drafter
+                        </th>
+                        <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                          Internal Sign-Off Path
+                        </th>
+                        <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                          Target Turnaround
+                        </th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td className="p-3.5 text-sm font-medium text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top whitespace-nowrap">
+                          &lt; 50 rows
+                        </td>
+                        <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                          <Link
+                            href="/solutions/sales-engineering-security-reviews"
+                            className="text-[#28664A] underline underline-offset-2 hover:text-[#074E34]"
+                          >
+                            Sales Engineering
+                          </Link>{" "}
+                          + Citation Automation
+                        </td>
+                        <td className="p-3.5 text-sm text-[#566155] border-b border-[#E7E5DE]/60 align-top">
+                          10-minute Security Lead spot-check on custom architecture or AI questions
+                        </td>
+                        <td className="p-3.5 text-sm font-medium text-[#074E34] border-b border-[#E7E5DE]/60 align-top whitespace-nowrap">
+                          &lt; 4 hours
+                        </td>
+                      </tr>
+                      <tr>
+                        <td className="p-3.5 text-sm font-medium text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top whitespace-nowrap">
+                          50–150 rows
+                        </td>
+                        <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                          Automated Draft + Sales Engineer
+                        </td>
+                        <td className="p-3.5 text-sm text-[#566155] border-b border-[#E7E5DE]/60 align-top">
+                          Split review: SE verifies product/SSO rows; Security Lead verifies IAM, KMS, and patching SLAs
+                        </td>
+                        <td className="p-3.5 text-sm font-medium text-[#074E34] border-b border-[#E7E5DE]/60 align-top whitespace-nowrap">
+                          &lt; 24 hours
+                        </td>
+                      </tr>
+                      <tr>
+                        <td className="p-3.5 text-sm font-medium text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top whitespace-nowrap">
+                          150+ rows
+                        </td>
+                        <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                          Automated Draft + Triage Lead
+                        </td>
+                        <td className="p-3.5 text-sm text-[#566155] border-b border-[#E7E5DE]/60 align-top">
+                          Parallel domain routing: Legal checks DPA/privacy rows, AppSec checks SDLC/pen-test gaps, single 30-min sign-off call
+                        </td>
+                        <td className="p-3.5 text-sm font-medium text-[#074E34] border-b border-[#E7E5DE]/60 align-top whitespace-nowrap">
+                          24–48 hours
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </div>
             </div>
           </section>
 
@@ -788,6 +973,16 @@ export default function EnterpriseSecurityReviewProcessPage() {
                   href: "/resources/vendor-risk-questionnaire",
                   label: "Vendor Risk Questionnaire (VRQ) Guide",
                   desc: "The 6 core control pillars, risk tiering logic, and citation-backed response workflows.",
+                },
+                {
+                  href: "/resources/speed-up-security-reviews",
+                  label: "How to Speed Up Security Reviews",
+                  desc: "Pre-qualification bundles, portal triage tactics, and turnaround SLAs for SaaS deals.",
+                },
+                {
+                  href: "/resources/soc-2-security-questionnaire",
+                  label: "SOC 2 & Security Questionnaires Guide",
+                  desc: "What a SOC 2 Type II report covers, what buyers still ask, and how to cite controls.",
                 },
                 {
                   href: "/solutions/sales-engineering-security-reviews",

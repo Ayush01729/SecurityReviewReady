@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 395" width="1040" height="395" role="img">
+  <defs>
+    <style>
+      .title { font: 600 18px system-ui, -apple-system, sans-serif; fill: #1A1C19; }
+      .sub { font: 500 13px system-ui, -apple-system, sans-serif; fill: #566155; }
+      .box-title { font: 600 14px system-ui, -apple-system, sans-serif; fill: #1A1C19; }
+      .box-text { font: 400 12px system-ui, -apple-system, sans-serif; fill: #566155; }
+      .mono { font: 600 11px ui-monospace, SFMono-Regular, monospace; fill: #074E34; }
+      .mono-red { font: 600 11px ui-monospace, SFMono-Regular, monospace; fill: #BA1A1A; }
+      .white { font: 600 13px system-ui, -apple-system, sans-serif; fill: #FFFFFF; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#28664A"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#BA1A1A"/>
+    </marker>
+  </defs>
+  <rect width="1040" height="395" rx="16" fill="#FAF9F6" stroke="#E7E5DE" stroke-width="2"/>
+  
+  <text x="36" y="42" class="title">Outside-In Security Ratings vs. Inside-Out Evidence Automation</text>
+  <text x="36" y="64" class="sub">Why A–F perimeter letter grades (Panorays / SecurityScorecard) cannot answer internal SOC 2 control questions</text>
+
+  <rect x="36" y="96" width="468" height="274" rx="12" fill="#FFFFFF" stroke="#E7E5DE"/>
+  <text x="58" y="126" class="mono">OUTSIDE-IN MONITORING (BUYER RISK SCORING)</text>
+  <text x="58" y="150" class="box-title">Panorays · SecurityScorecard · RiskIQ / EASM</text>
+  <text x="58" y="182" class="box-text">✓ Scans public DNS, SSL certs, open ports, breach feeds</text>
+  <text x="58" y="206" class="box-text">✓ Built for procurement buyers tracking 500+ suppliers</text>
+  <text x="58" y="230" class="box-text">✗ High false positives on marketing/sandbox subdomains</text>
+  <text x="58" y="254" class="box-text">✗ Blind to internal encryption, RBAC, pen tests &amp; HR</text>
+  <rect x="58" y="284" width="424" height="64" rx="8" fill="#FAF9F6" stroke="#E7E5DE"/>
+  <text x="74" y="310" class="box-title">Cannot fill out a customer's 300-row Excel sheet</text>
+  <text x="74" y="330" class="box-text">Vendors still must answer internal compliance controls manually</text>
+
+  <rect x="536" y="96" width="468" height="274" rx="12" fill="#F0F7F4" stroke="#28664A" stroke-width="1.8"/>
+  <text x="558" y="126" class="mono">INSIDE-OUT EVIDENCE CITATIONS (VENDOR RESPONSE)</text>
+  <text x="558" y="150" class="box-title">Security Review Ready</text>
+  <text x="558" y="182" class="box-text">✓ Ingests SOC 2 Type II, ISO 27001, policies &amp; Terraform</text>
+  <text x="558" y="206" class="box-text">✓ Answers incoming Panorays, Whistic &amp; custom Excel forms</text>
+  <text x="558" y="230" class="box-text">✓ Cites exact document name, section &amp; page number</text>
+  <text x="558" y="254" class="box-text">✓ Preserves complex Excel macros &amp; dropdown validations</text>
+  <rect x="558" y="284" width="424" height="64" rx="8" fill="#28664A"/>
+  <text x="574" y="310" class="white">Clears customer reviews in under 24 hours</text>
+  <text x="574" y="330" style="font:400 12px system-ui,sans-serif;fill:#EBF3EF">100% human-approved before export; zero hallucinations</text>
+
+</svg>

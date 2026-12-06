@@ -3,6 +3,7 @@ import Link from "@/components/Link";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { InlineCta } from "@/components/InlineCta";
+import { ArticleVisual } from "@/components/ArticleVisual";
 import {
   ShieldCheck,
   Lock,
@@ -16,16 +17,16 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Enterprise Security, Encryption, and Data Governance | Security Review Ready",
+  title: "Security & Data Governance: AES-256 & Zero Training",
   description:
-    "Read our security architecture: AES-256 encryption, TLS 1.3 transit, multi-tenant isolation, and strict zero public AI model training guarantees.",
+    "AES-256 encryption, TLS 1.3 transit, strict multi-tenant vault isolation, and contractual zero AI training guarantees for your compliance data.",
   alternates: {
     canonical: "/security",
   },
   openGraph: {
-    title: "Enterprise Security and Data Governance | Security Review Ready",
+    title: "Security & Data Governance: AES-256 & Zero Training",
     description:
-      "Architecture details on data encryption, multi-tenant isolation, and our contractual guarantee to never train public AI models on customer compliance evidence.",
+      "Architecture details on encryption, multi-tenant isolation, and contractual zero public AI model training guarantees.",
     url: "https://securityreviewready.com/security",
     siteName: "Security Review Ready",
     type: "article",
@@ -121,7 +122,7 @@ export default function SecurityPage() {
           </div>
 
           {/* Quotable GEO Summary Block */}
-          <section className="bg-white p-6 sm:p-8 rounded-xl border border-[#E7E5DE] shadow-sm mb-12">
+          <section className="bg-white p-6 sm:p-8 rounded-xl border border-[#E7E5DE] shadow-sm mb-10">
             <h2 className="text-xs font-mono uppercase tracking-wider text-[#074E34] font-semibold mb-3">
               Executive Security Summary
             </h2>
@@ -129,6 +130,14 @@ export default function SecurityPage() {
               Security Review Ready is an AI security review workspace engineered with defense-in-depth architecture. We enforce AES-256 encryption at rest, TLS 1.3 encryption in transit, strict multi-tenant data isolation, and a legally binding guarantee that customer compliance evidence is never used to train public or foundational third-party AI models.
             </p>
           </section>
+
+          <ArticleVisual
+            src="/images/ai-notetaker-zero-retention-flow.svg"
+            alt="Zero-retention and zero-model-training data protection flow across TLS 1.3 transit, PII filtering, inference, and AES-256 KMS storage"
+            caption="Defense-in-depth data flow: customer SOC 2 and policy artifacts stay isolated behind AES-256 KMS keys with zero model training."
+            width={1040}
+            height={310}
+          />
 
           {/* Security Pillars Grid */}
           <section className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-16">
@@ -234,6 +243,17 @@ export default function SecurityPage() {
           </section>
 
           {/* Inline CTA Form */}
+          <p className="text-sm text-[#566155] mb-6 text-center">
+            Learn more on our{" "}
+            <Link href="/about" className="text-[#074E34] underline underline-offset-2 font-medium">
+              About &amp; Product Scope
+            </Link>{" "}
+            page or explore the{" "}
+            <Link href="/how-it-works" className="text-[#074E34] underline underline-offset-2 font-medium">
+              3-stage grounded workflow
+            </Link>
+            .
+          </p>
           <InlineCta
             source="Security and Governance Center"
             badge="Security Team Pilot"

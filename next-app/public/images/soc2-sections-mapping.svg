@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 420" width="1040" height="420" role="img">
+  <defs>
+    <style>
+      .title { font: 600 18px system-ui, -apple-system, sans-serif; fill: #1A1C19; }
+      .sub { font: 500 13px system-ui, -apple-system, sans-serif; fill: #566155; }
+      .box-title { font: 600 14px system-ui, -apple-system, sans-serif; fill: #1A1C19; }
+      .box-text { font: 400 12px system-ui, -apple-system, sans-serif; fill: #566155; }
+      .mono { font: 600 11px ui-monospace, SFMono-Regular, monospace; fill: #074E34; }
+      .mono-red { font: 600 11px ui-monospace, SFMono-Regular, monospace; fill: #BA1A1A; }
+      .white { font: 600 13px system-ui, -apple-system, sans-serif; fill: #FFFFFF; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#28664A"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#BA1A1A"/>
+    </marker>
+  </defs>
+  <rect width="1040" height="420" rx="16" fill="#FAF9F6" stroke="#E7E5DE" stroke-width="2"/>
+  
+  <text x="36" y="42" class="title">SOC 2 Type II Anatomy: Which Report Section Answers Which Buyer Question</text>
+  <text x="36" y="64" class="sub">Stop writing "See attached 85-page SOC 2 PDF" — map directly to Sections I–V and CC Trust Criteria</text>
+
+  <rect x="36" y="96" width="225" height="296" rx="12" fill="#FFFFFF" stroke="#E7E5DE"/>
+  <text x="56" y="124" class="mono">SECTIONS I &amp; II</text>
+  <text x="56" y="146" class="box-title">Auditor Opinion &amp; Assertion</text>
+  <text x="56" y="174" class="box-text">• CPA Firm (Schellman, A-LIGN)</text>
+  <text x="56" y="196" class="box-text">• Unqualified vs Qualified opinion</text>
+  <text x="56" y="218" class="box-text">• Audit period dates (12 mos)</text>
+  <text x="56" y="240" class="box-text">• Trust Services Criteria in scope</text>
+  <rect x="56" y="276" width="185" height="92" rx="8" fill="#EBF3EF"/>
+  <text x="68" y="300" class="mono">ANSWERS BUYER Qs ON:</text>
+  <text x="68" y="322" class="box-text">Audit validity, exception status,</text>
+  <text x="68" y="342" class="box-text">and scope coverage dates</text>
+
+  <rect x="284" y="96" width="225" height="296" rx="12" fill="#FFFFFF" stroke="#E7E5DE"/>
+  <text x="304" y="124" class="mono">SECTION III</text>
+  <text x="304" y="146" class="box-title">System Description</text>
+  <text x="304" y="174" class="box-text">• Cloud architecture (AWS/GCP)</text>
+  <text x="304" y="196" class="box-text">• Data flows &amp; encryption</text>
+  <text x="304" y="218" class="box-text">• Subservice carve-out list</text>
+  <text x="304" y="240" class="box-text">• Complementary User Controls</text>
+  <rect x="304" y="276" width="185" height="92" rx="8" fill="#EBF3EF"/>
+  <text x="316" y="300" class="mono">ANSWERS BUYER Qs ON:</text>
+  <text x="316" y="322" class="box-text">Multi-tenancy, hosting regions,</text>
+  <text x="316" y="342" class="box-text">sub-processors &amp; CUECs</text>
+
+  <rect x="532" y="96" width="235" height="296" rx="12" fill="#FFFFFF" stroke="#28664A" stroke-width="1.8"/>
+  <text x="552" y="124" class="mono">SECTION IV (HIGHEST VALUE)</text>
+  <text x="552" y="146" class="box-title">Controls &amp; Test Results</text>
+  <text x="552" y="174" class="box-text">• CC6.1–6.8: MFA, RBAC, KMS</text>
+  <text x="552" y="196" class="box-text">• CC7.1–7.5: Pen tests &amp; IR</text>
+  <text x="552" y="218" class="box-text">• CC8.1: CI/CD change control</text>
+  <text x="552" y="240" class="box-text">• A1.2 / C1.2: Backups &amp; deletion</text>
+  <rect x="552" y="276" width="195" height="92" rx="8" fill="#28664A"/>
+  <text x="564" y="300" style="font:600 11px ui-monospace,monospace;fill:#DAE6D6">ANSWERS 75% OF SHEET:</text>
+  <text x="564" y="322" style="font:400 12px system-ui,sans-serif;fill:#FFFFFF">Exact control ID, test outcome,</text>
+  <text x="564" y="342" style="font:400 12px system-ui,sans-serif;fill:#FFFFFF">and page # citation</text>
+
+  <rect x="790" y="96" width="214" height="296" rx="12" fill="#FFFFFF" stroke="#E7E5DE"/>
+  <text x="810" y="124" class="mono">OUTSIDE SOC 2 SCOPE</text>
+  <text x="810" y="146" class="box-title">Supplemental Docs</text>
+  <text x="810" y="174" class="box-text">• DPA &amp; GDPR residency</text>
+  <text x="810" y="196" class="box-text">• Zero AI model training terms</text>
+  <text x="810" y="218" class="box-text">• Pen test executive letter</text>
+  <text x="810" y="240" class="box-text">• Cyber insurance COI</text>
+  <rect x="810" y="276" width="174" height="92" rx="8" fill="#F4F4EF" stroke="#E7E5DE"/>
+  <text x="822" y="300" class="mono">NEEDED FOR:</text>
+  <text x="822" y="322" class="box-text">HIPAA BAA, AI governance,</text>
+  <text x="822" y="342" class="box-text">and custom SLA answers</text>
+
+</svg>

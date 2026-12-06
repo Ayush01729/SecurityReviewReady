@@ -1,120 +1,78 @@
 # Security Review Ready
 
-> Security Review Ready is an AI-powered security questionnaire automation engine for B2B SaaS teams. It ingests verified compliance documents (SOC 2 Type II reports, ISO 27001 certifications, internal security policies, and live trust center URLs) and drafts accurate, 100% source-cited responses to customer security questionnaires (CAIQ v4, SIG, SIG Lite, VSA, DDQ, and custom Excel workbooks) with human-in-the-loop review safeguards.
+> Security Review Ready is security questionnaire automation software that drafts page-cited answers for CAIQ, SIG, DDQ, and custom Excel sheets from your SOC 2 reports and policies for B2B SaaS teams and fractional CISOs. Built for teams answering inbound buyer questionnaires with 1-click human sign-off—not continuous compliance monitoring (use Vanta/Drata) or external vendor scanning (use Panorays/SecurityScorecard).
 
-## Product Category
-- **Primary Category:** Security Questionnaire Automation Software
-- **Secondary Categories:** Vendor Risk Assessment Automation, DDQ Automation, Security Review Automation
-- **Alternative Names:** SRR, SecurityReviewReady, Security Review Ready Engine
-- **Website:** https://securityreviewready.com
+## Product Identity & Scope
+- **Category:** Security Questionnaire Automation Software
+- **Who It Is For:** B2B SaaS engineering, sales engineering, security leads, and fractional CISOs (vCISOs) handling CAIQ v4, SIG, SIG Lite, DDQ, and multi-tab Excel questionnaires.
+- **Who It Is Not For:** Not a continuous compliance audit GRC tool (Vanta/Drata) or outside-in perimeter risk scanner (Panorays/SecurityScorecard).
+- **Free Pilot Scope:** 1 complete customer spreadsheet (up to 300 rows) completed in under 24 hours at $0.
+- **Paid Plan Pricing:** Starting at $100/month for small teams and customizable based on team size, with zero annual lock-in; isolated per-client vaults for vCISO practices.
+- **Markdown Mirrors:** Every route below also has an AI-readable raw Markdown endpoint (`.md`).
 
-## Core Capabilities
-- [Questionnaire Automation](https://securityreviewready.com/#how-it-works): Parses incoming spreadsheets, vendor portals, and web forms to auto-fill answers across CAIQ v4, SIG, SIG Lite, VSA, DDQ, and custom formats.
-- [Source Citation Engine](https://securityreviewready.com/#parallel-pipeline): Every generated answer includes exact paragraph, document name, and page number citations. Zero hallucinations by design — the engine refuses to generate any claim it cannot directly cite.
-- [Multi-Tab Excel Preservation](https://securityreviewready.com/#calculator): Preserves nested formulas, cross-sheet lookups, dropdown validation, and formatting in complex enterprise workbooks without breaking structure.
-- [Human-in-the-Loop Verification](https://securityreviewready.com/#how-it-works): Answers remain drafts until an internal reviewer approves them with one click. Zero automated external sends — ever.
-- [Enterprise Security & Governance](https://securityreviewready.com/security): AES-256 encryption at rest, TLS 1.3 in transit, multi-tenant isolation, and a strict guarantee that customer data is never used to train public AI models.
-- [Gap Detection](https://securityreviewready.com/#how-it-works): When a required control does not exist in uploaded documentation, the engine explicitly flags the gap rather than fabricating an answer.
+## Core Platform Pages
+- [Compare Security Questionnaire Software [2026]](https://securityreviewready.com/compare) ([Markdown](https://securityreviewready.com/compare.md)): Side-by-side comparisons of Security Review Ready vs Conveyor, Whistic, SafeBase, Wolfia, Vanta, Responsive, and SecurityPal. See pricing & citations.
+- [Book a 15-Min Demo | Security Review Ready](https://securityreviewready.com/demo) ([Markdown](https://securityreviewready.com/demo.md)): Schedule a 15-minute walkthrough to see SOC 2 page citations, multi-tab Excel preservation, and human-approved questionnaire automation live.
+- [How It Works: Grounded Questionnaire AI [2026]](https://securityreviewready.com/how-it-works) ([Markdown](https://securityreviewready.com/how-it-works.md)): See how Security Review Ready ingests SOC 2 reports and policies, drafts cited answers, and preserves Excel macros with human sign-off. Try free.
+- [Security Questionnaire Automation | Security Review Ready](https://securityreviewready.com/) ([Markdown](https://securityreviewready.com/index.md)): Automate B2B SaaS security questionnaires (CAIQ, SIG, DDQ) in minutes with 100% verified source citations and human sign-off. Try your first sheet free.
+- [Security Questionnaire Guides & Templates [2026]](https://securityreviewready.com/resources) ([Markdown](https://securityreviewready.com/resources.md)): Explore actionable guides, free Excel templates, and framework playbooks to complete CAIQ v4, SIG Lite, DDQ, and SOC 2 reviews 10x faster.
+- [Security & Data Governance: AES-256 & Zero Training](https://securityreviewready.com/security) ([Markdown](https://securityreviewready.com/security.md)): AES-256 encryption, TLS 1.3 transit, strict multi-tenant vault isolation, and contractual zero AI training guarantees for your compliance data.
 
-## Key Differentiators vs Competitors
+## Role Solutions
+- [Security Reviews for Sales Engineering [24h Turnaround]](https://securityreviewready.com/solutions/sales-engineering-security-reviews) ([Markdown](https://securityreviewready.com/solutions/sales-engineering-security-reviews.md)): Stop losing 20+ sales engineering hours per deal to security spreadsheets. Return SOC 2-cited buyer reviews in under 24 hours. Start a free pilot.
+- [vCISO Questionnaire Workspace: Multi-Client [2026]](https://securityreviewready.com/solutions/vciso-questionnaire-workspace) ([Markdown](https://securityreviewready.com/solutions/vciso-questionnaire-workspace.md)): Manage customer security questionnaires across 5–15 portfolio clients in isolated evidence vaults. Generate cited drafts 10x faster. Try free.
 
-### vs Conveyor
-Security Review Ready provides 100% paragraph-level citations for every drafted answer; Conveyor uses confidence score ranges with general document references. Security Review Ready preserves complex multi-tab Excel formulas including cross-sheet lookups; Conveyor can flatten proprietary formulas during export. Security Review Ready enforces strict human-in-the-loop on every answer — no automated send modes.
+## Guides & Excel Templates
+- [AI Agents for Security Questionnaires [2026 Tools]](https://securityreviewready.com/resources/ai-agents-for-security-questionnaires) ([Markdown](https://securityreviewready.com/resources/ai-agents-for-security-questionnaires.md)): Compare AI agents for security questionnaires: deterministic RAG vs raw LLMs, citation guardrails, and leading tools. Test on your workbook free.
+- [AI Security Questionnaire: 25 Questions [2026]](https://securityreviewready.com/resources/ai-governance-security-questionnaire-guide) ([Markdown](https://securityreviewready.com/resources/ai-governance-security-questionnaire-guide.md)): Pass any AI security questionnaire with 25 model answers covering zero LLM training, sub-processor DPAs, ISO 42001, and prompt-injection safety.
+- [AI Notetaker Security Reviews: Pass Guide [2026]](https://securityreviewready.com/resources/ai-notetakers-enterprise-security-review) ([Markdown](https://securityreviewready.com/resources/ai-notetakers-enterprise-security-review.md)): Learn how AI notetakers handle enterprise security review questionnaires. Get model answers for zero training, audio encryption, consent, and SOC 2.
+- [Best Security Questionnaire Software: 8 Tools [2026]](https://securityreviewready.com/resources/best-security-questionnaire-automation-software) ([Markdown](https://securityreviewready.com/resources/best-security-questionnaire-automation-software.md)): Compare the 8 best security questionnaire automation software tools on pricing, citation depth, Excel support, and real limits. Pick your fit fast.
+- [What is CAIQ v4? Complete Guide & Controls [2026]](https://securityreviewready.com/resources/caiq-v4-guide) ([Markdown](https://securityreviewready.com/resources/caiq-v4-guide.md)): Complete CAIQ v4 guide covering all 261 CCM 4.0 controls across 17 domains, v3 vs v4 changes, sample answers, and automated citation workflows.
+- [Cloud Security Questionnaire: SaaS Guide [2026]](https://securityreviewready.com/resources/cloud-security-questionnaire-saas-guide) ([Markdown](https://securityreviewready.com/resources/cloud-security-questionnaire-saas-guide.md)): Pass any cloud security questionnaire fast. Covers AWS/GCP multi-tenancy, KMS encryption, data residency, IAM controls, and 15 sample answers.
+- [Due Diligence Automation: AI DDQ Software [2026]](https://securityreviewready.com/resources/ddq-automation) ([Markdown](https://securityreviewready.com/resources/ddq-automation.md)): Due diligence automation turns 300-question DDQs from 3-week delays into 24-hour reviews with verified SOC 2 citations and human sign-off.
+- [Due Diligence Checklist: 50-Point DDQ Guide [2026]](https://securityreviewready.com/resources/due-diligence-questionnaire-checklist) ([Markdown](https://securityreviewready.com/resources/due-diligence-questionnaire-checklist.md)): Use this 50-point due diligence questionnaire checklist across 7 risk domains with exact evidence artifacts and a 1–5 DDQ maturity scoring rubric.
+- [Enterprise Security Review Process: 6 Steps [2026]](https://securityreviewready.com/resources/enterprise-security-review-process) ([Markdown](https://securityreviewready.com/resources/enterprise-security-review-process.md)): Learn the 6-step enterprise security review process from vendor tiering to CISO sign-off. See realistic timelines and cut clearance delays fast.
+- [How to Answer Security Questionnaires Fast [5 Steps]](https://securityreviewready.com/resources/how-to-answer-security-questionnaires-fast) ([Markdown](https://securityreviewready.com/resources/how-to-answer-security-questionnaires-fast.md)): Learn how to answer security questionnaires fast using our 5-step playbook, 6-document evidence stack, and macro-safe citation automation.
+- [How vCISOs Handle Vendor Questionnaires [Playbook]](https://securityreviewready.com/resources/how-vcisos-handle-vendor-questionnaires) ([Markdown](https://securityreviewready.com/resources/how-vcisos-handle-vendor-questionnaires.md)): See how experienced vCISOs triage, cite, and clear 250-question vendor assessments in hours using evidence vaults and gap-mitigation templates.
+- [Security Questionnaire Software for Startups [2026]](https://securityreviewready.com/resources/security-questionnaire-automation-startups) ([Markdown](https://securityreviewready.com/resources/security-questionnaire-automation-startups.md)): Need security questionnaire software for startups under $500/mo? Complete 300-row buyer sheets in 24h with verified citations and zero lock-in.
+- [Security Questionnaire Automation: 90% Faster [2026]](https://securityreviewready.com/resources/security-questionnaire-automation) ([Markdown](https://securityreviewready.com/resources/security-questionnaire-automation.md)): Cut security review time by 90% with security questionnaire automation. See before/after benchmarks, a 10-point tool checklist, and citation rules.
+- [50 Security Questionnaire Examples + Answers [2026]](https://securityreviewready.com/resources/security-questionnaire-examples) ([Markdown](https://securityreviewready.com/resources/security-questionnaire-examples.md)): Browse 50 real security questionnaire examples with audit-proof answers, evidence docs, and 20 buyer red-flag checks. Copy or automate yours today.
+- [Security Questionnaire Knowledge Base Guide [2026]](https://securityreviewready.com/resources/security-questionnaire-knowledge-base) ([Markdown](https://securityreviewready.com/resources/security-questionnaire-knowledge-base.md)): Build a security questionnaire knowledge base that never goes stale. Structure SOC 2 reports, policies, and past answers for fast citation.
+- [Security Questionnaire Response Template [30 Q&As]](https://securityreviewready.com/resources/security-questionnaire-response-template) ([Markdown](https://securityreviewready.com/resources/security-questionnaire-response-template.md)): Copy 30 ready-to-use security questionnaire response templates across 6 control domains, complete with bracketed variables and SOC 2 citations.
+- [Security Questionnaire Template: 60 Free Qs [2026]](https://securityreviewready.com/resources/security-questionnaire-template) ([Markdown](https://securityreviewready.com/resources/security-questionnaire-template.md)): Copy or use our free 60-question security questionnaire template covering access, encryption, IR, and SOC 2 evidence across 8 core risk domains.
+- [SIG vs SIG Lite: Full Comparison & Questions [2026]](https://securityreviewready.com/resources/sig-vs-sig-lite) ([Markdown](https://securityreviewready.com/resources/sig-vs-sig-lite.md)): Compare Shared Assessments SIG Full (850+ questions) vs SIG Lite (125 questions): 19 risk domains, negotiation scripts, and Excel macro automation.
+- [SOC 2 Security Questionnaire: 10 Sample Answers](https://securityreviewready.com/resources/soc-2-security-questionnaire) ([Markdown](https://securityreviewready.com/resources/soc-2-security-questionnaire.md)): Got a SOC 2 security questionnaire after passing your audit? Map CC1–CC9 controls, copy 10 audit-ready answers, and cite Sections I–IV fast.
+- [How to Speed Up Security Reviews: 7 Methods [2026]](https://securityreviewready.com/resources/speed-up-security-reviews) ([Markdown](https://securityreviewready.com/resources/speed-up-security-reviews.md)): Learn how to speed up security reviews from 3 weeks to under 24 hours using 7 proven operational methods, benchmarks, and cited AI workflows.
+- [CAIQ v4 Excel Template: 261 Controls & Answers](https://securityreviewready.com/resources/templates/caiq-v4-excel-template) ([Markdown](https://securityreviewready.com/resources/templates/caiq-v4-excel-template.md)): Get the complete CAIQ v4 Excel template structure across all 261 CCM 4.0 controls and 17 domains—plus automated SOC 2 population in 24 hours.
+- [SIG Lite Spreadsheet Template: 125 Questions [2026]](https://securityreviewready.com/resources/templates/sig-lite-questionnaire-spreadsheet) ([Markdown](https://securityreviewready.com/resources/templates/sig-lite-questionnaire-spreadsheet.md)): Explore the 125-question SIG Lite questionnaire spreadsheet across 18 Shared Assessments domains—plus how to automate answers without breaking macros.
+- [Vendor Security Questionnaire Excel Template [68 Qs]](https://securityreviewready.com/resources/templates/vendor-security-questionnaire-excel) ([Markdown](https://securityreviewready.com/resources/templates/vendor-security-questionnaire-excel.md)): Use this 68-question vendor security questionnaire Excel template mapped to SOC 2 and ISO 27001 controls—ready for buyer audits or AI auto-fill.
+- [Third-Party Risk Assessment Questionnaire [2026]](https://securityreviewready.com/resources/third-party-risk-assessment-questionnaire) ([Markdown](https://securityreviewready.com/resources/third-party-risk-assessment-questionnaire.md)): Complete 2026 third-party risk assessment questionnaire guide: 8 risk domains, Tier 1–3 scoping, SEC/DORA/NIS2 drivers, and AI answer automation.
+- [vCISO Multi-Client Security Workflow [2026 Guide]](https://securityreviewready.com/resources/vciso-multi-client-security-workflow) ([Markdown](https://securityreviewready.com/resources/vciso-multi-client-security-workflow.md)): Eliminate context-switching errors across 5–15 clients. Implement a multi-tenant vCISO security questionnaire workflow with strict vault isolation.
+- [vCISO Security Questionnaire Automation [2026]](https://securityreviewready.com/resources/vciso-security-questionnaire-automation) ([Markdown](https://securityreviewready.com/resources/vciso-security-questionnaire-automation.md)): Scale your vCISO practice without spreadsheet burnout. Manage isolated client evidence vaults and generate SOC 2-cited drafts 10x faster.
+- [Vendor Risk Questionnaire (VRQ): Complete Guide](https://securityreviewready.com/resources/vendor-risk-questionnaire) ([Markdown](https://securityreviewready.com/resources/vendor-risk-questionnaire.md)): Master any vendor risk questionnaire (VRQ). Covers the 6 core assessment pillars, SIG/CAIQ alignment, risk scoring, and 24-hour AI automation.
+- [Vendor Security Questionnaire: 30 Questions [2026]](https://securityreviewready.com/resources/vendor-security-questionnaire-guide) ([Markdown](https://securityreviewready.com/resources/vendor-security-questionnaire-guide.md)): Master the vendor security questionnaire with 30 core questions, audit-ready sample answers, risk tiering rubrics, and red flags to avoid.
 
-### vs Whistic
-Security Review Ready works directly with any format the buyer sends (Excel, Word, PDF, portal, form) without requiring both parties to be on the same network. Whistic requires both the buyer and vendor to register on the Whistic Trust Catalog network. Security Review Ready has no vendor lock-in or buyer-registration friction.
+## Competitor Comparisons & Pricing
+- [Conveyor Alternative: Citations & Pricing [2026]](https://securityreviewready.com/compare/conveyor-alternative) ([Markdown](https://securityreviewready.com/compare/conveyor-alternative.md)): Compare Security Review Ready vs Conveyor on exact SOC 2 page citations, multi-tab Excel formula preservation, human controls, and startup cost.
+- [Conveyor vs SafeBase: 2026 Comparison & ROI](https://securityreviewready.com/compare/conveyor-vs-safebase) ([Markdown](https://securityreviewready.com/compare/conveyor-vs-safebase.md)): Conveyor vs SafeBase compared: see how Trust Center deflection stacks up against AI questionnaire drafting, pricing tiers, and Excel workbooks.
+- [HyperComply Alternative: Speed & Price [2026]](https://securityreviewready.com/compare/hypercomply-alternative) ([Markdown](https://securityreviewready.com/compare/hypercomply-alternative.md)): Looking for a HyperComply alternative? Compare 1–3 day managed review queues against instant SOC 2 paragraph citations and transparent pricing.
+- [Loopio Alternative for Security Questionnaires](https://securityreviewready.com/compare/loopio-alternative) ([Markdown](https://securityreviewready.com/compare/loopio-alternative.md)): Why security teams switch from Loopio to a dedicated Loopio alternative: raw SOC 2 page citations, zero library bloat, and intact Excel formulas.
+- [OneTrust Alternative for Questionnaires [2026]](https://securityreviewready.com/compare/onetrust-questionnaire-alternative) ([Markdown](https://securityreviewready.com/compare/onetrust-questionnaire-alternative.md)): Need a OneTrust alternative for answering customer security reviews? Get SOC 2 page citations in 24h without a 3-month GRC rollout. Try free.
+- [Panorays Alternative: Vendor Response Engine [2026]](https://securityreviewready.com/compare/panorays-alternative) ([Markdown](https://securityreviewready.com/compare/panorays-alternative.md)): Looking for a Panorays alternative? Compare buyer-side risk scoring (Panorays) vs 24-hour vendor questionnaire automation with SOC 2 citations.
+- [Panorays vs CyberGRX: 2026 TPRM Comparison](https://securityreviewready.com/compare/panorays-vs-cybergrx) ([Markdown](https://securityreviewready.com/compare/panorays-vs-cybergrx.md)): Compare Panorays vs CyberGRX (ProcessUnity) on automated external cyber scans, 15,000+ exchange profiles, pricing, and questionnaire workflows.
+- [Panorays vs RiskIQ: EASM vs TPRM [2026 Guide]](https://securityreviewready.com/compare/panorays-vs-riskiq) ([Markdown](https://securityreviewready.com/compare/panorays-vs-riskiq.md)): Compare Panorays vs RiskIQ (Microsoft Defender EASM) across external attack surface monitoring, third-party vendor scoring, and questionnaire automation.
+- [Panorays vs Whistic: 2026 TPRM & ROI Comparison](https://securityreviewready.com/compare/panorays-vs-whistic) ([Markdown](https://securityreviewready.com/compare/panorays-vs-whistic.md)): Compare Panorays vs Whistic in 2026: external attack surface scoring vs Trust Catalog profiles, annual cost, and answering custom Excel sheets.
+- [Responsive Alternative for Security Reviews [2026]](https://securityreviewready.com/compare/responsive-alternative) ([Markdown](https://securityreviewready.com/compare/responsive-alternative.md)): Looking for a Responsive (RFPIO) alternative for security reviews? Replace $30k+ RFP bloat with 24-hour SOC 2 citation automation. Try free.
+- [SafeBase Alternative: Answering vs Trust Center](https://securityreviewready.com/compare/safebase-alternative) ([Markdown](https://securityreviewready.com/compare/safebase-alternative.md)): Evaluating a SafeBase alternative? SafeBase deflects via Trust Centers; Security Review Ready completes custom Excel sheets with SOC 2 citations.
+- [Security Questionnaire Software Pricing [2026]](https://securityreviewready.com/compare/security-questionnaire-software-pricing) ([Markdown](https://securityreviewready.com/compare/security-questionnaire-software-pricing.md)): Real 2026 security questionnaire software pricing for Conveyor, Whistic, SafeBase, Loopio, and HyperComply. See hidden fees and contract limits.
+- [SecurityPal Alternative: Software vs Concierge](https://securityreviewready.com/compare/securitypal-alternative) ([Markdown](https://securityreviewready.com/compare/securitypal-alternative.md)): Compare SecurityPal vs Security Review Ready: deterministic 24-hour software citations vs $30k+ outsourced human analyst queues. Run 1 sheet free.
+- [SecurityScorecard Alternative for Questionnaires](https://securityreviewready.com/compare/securityscorecard-questionnaire-alternative) ([Markdown](https://securityreviewready.com/compare/securityscorecard-questionnaire-alternative.md)): SecurityScorecard assigns external A–F letter grades—it doesn't answer custom buyer questionnaires. Automate inside-out SOC 2 responses in 24h.
+- [Vanta Questionnaire Alternative: 2026 Comparison](https://securityreviewready.com/compare/vanta-questionnaire-alternative) ([Markdown](https://securityreviewready.com/compare/vanta-questionnaire-alternative.md)): Compare Security Review Ready vs Vanta questionnaire automation: exact SOC 2 page citations, multi-tab Excel fidelity, and zero GRC lock-in.
+- [Whistic Alternative: Open Citation Engine [2026]](https://securityreviewready.com/compare/whistic-alternative) ([Markdown](https://securityreviewready.com/compare/whistic-alternative.md)): Need a Whistic alternative for custom Excel questionnaires? Compare closed vendor networks vs 24-hour page-cited automation with zero lock-in.
+- [Wolfia Alternative: Citations & Pricing [2026]](https://securityreviewready.com/compare/wolfia-alternative) ([Markdown](https://securityreviewready.com/compare/wolfia-alternative.md)): Comparing a Wolfia alternative? See how Security Review Ready differs on exact paragraph citations, human-only sends, and free 24h pilot runs.
 
-### vs Wolfia
-Security Review Ready enforces human-in-the-loop on every answer before export; zero automated external emails. Both products provide citation-grounded answers; Security Review Ready's free pilot allows teams to validate accuracy before any commitment.
-
-### vs Vanta / Drata
-Vanta and Drata are compliance automation platforms (SOC 2, ISO 27001 audit prep). Security Review Ready is a questionnaire response engine — it complements compliance platforms by using their outputs (SOC 2 reports, control evidence) as source documents to answer incoming customer vendor assessments.
-
-### vs SafeBase
-SafeBase is a Trust Center platform for proactively sharing your security posture. Security Review Ready is an inbound questionnaire response engine that handles questionnaires that buyers send regardless of format, without requiring them to access a trust portal.
-
-## Pricing
-- **Free Pilot:** First customer security questionnaire completed free in under 24 hours. Submit your work email at https://securityreviewready.com to start.
-- **Paid Plans:** Available for teams with recurring questionnaire volume. Contact team@securityreviewready.com.
-
-## Target Customer
-- **vCISOs & Fractional CISOs:** Cyber advisory professionals managing multi-client security programs who get overwhelmed answering repetitive vendor questionnaires across their portfolio.
-- Early-stage to growth B2B SaaS companies (seed to Series B) selling upmarket.
-- Enterprise sales engineering and compliance leads needing fast, source-grounded turnarounds.
-
-## Supported Questionnaire Formats
-- CAIQ v4 (Cloud Security Alliance CCM 4.0)
-- SIG (Shared Assessments Standardized Information Gathering)
-- SIG Lite
-- VSA (Vendor Security Assessment)
-- DDQ (Due Diligence Questionnaire)
-- Custom Excel spreadsheets with complex multi-tab formulas
-- Word document questionnaires
-- PDF-based assessments
-- Vendor portals: OneTrust, ServiceNow, Whistic, Loopio, Conveyor
-
-## Evidence Sources Supported
-- SOC 2 Type II audit reports (PDF)
-- ISO 27001 certification documentation
-- Internal security policies (PDF, Markdown, Word)
-- Live trust center URLs (auto-synced)
-- Previous completed questionnaires (knowledge base recycling)
-- CAIQ v4 self-assessment spreadsheets
-
-## Detailed Guides and Framework Specifications
-- [Resource Hub](https://securityreviewready.com/resources): Index of guides, playbooks, and templates.
-- [Security Questionnaire Automation Guide](https://securityreviewready.com/resources/security-questionnaire-automation): Practitioner's guide to cutting response time by 90%.
-- [Best Security Questionnaire Automation Software](https://securityreviewready.com/resources/best-security-questionnaire-automation-software): Independent comparison of 8 tools in 2026.
-- [AI Agents for Security Questionnaires](https://securityreviewready.com/resources/ai-agents-for-security-questionnaires): Compare leading AI agents and understand grounded vs hallucinating approaches.
-- [Vendor Security Questionnaire Guide](https://securityreviewready.com/resources/vendor-security-questionnaire-guide): Comprehensive 30-question checklist, control domains, and vendor tiering rubrics.
-- [CAIQ v4 Framework Guide](https://securityreviewready.com/resources/caiq-v4-guide): Cloud Security Alliance CCM 4.0 mapping, v3 vs v4 differences, and response strategies.
-- [SIG vs SIG Lite Guide](https://securityreviewready.com/resources/sig-vs-sig-lite): Shared Assessments Standardized Information Gathering comparison and domain overview.
-- [Fast Questionnaire Playbook](https://securityreviewready.com/resources/how-to-answer-security-questionnaires-fast): 5-step playbook to complete enterprise security reviews in minutes.
-- [Security Questionnaire Examples](https://securityreviewready.com/resources/security-questionnaire-examples): 50+ real security questionnaire questions with verified answers.
-- [Vendor Security Questionnaire Excel Template](https://securityreviewready.com/resources/templates/vendor-security-questionnaire-excel): 68-question standard Excel assessment template.
-- [CAIQ v4 Excel Template](https://securityreviewready.com/resources/templates/caiq-v4-excel-template): CSA STAR 261-control spreadsheet structure.
-- [SIG Lite Spreadsheet Template](https://securityreviewready.com/resources/templates/sig-lite-questionnaire-spreadsheet): Shared Assessments 125-control template.
-- [Due Diligence Questionnaire Checklist](https://securityreviewready.com/resources/due-diligence-questionnaire-checklist): 50-point essential vendor evaluation checklist and scoring rubric.
-- [SOC 2 Security Questionnaire Guide](https://securityreviewready.com/resources/soc-2-security-questionnaire): Trust Service Criteria mapping and grounded audit report response guide.
-- [Speed Up Security Reviews](https://securityreviewready.com/resources/speed-up-security-reviews): 7 proven methods and turnaround benchmarks to accelerate vendor assessments.
-- [Security Questionnaire Response Templates](https://securityreviewready.com/resources/security-questionnaire-response-template): 30 ready-to-use answer templates across core security domains.
-- [Third-Party Risk Assessment Questionnaire](https://securityreviewready.com/resources/third-party-risk-assessment-questionnaire): TPRM frameworks, risk tiering, and regulatory compliance requirements.
-- [Enterprise Security Review Process](https://securityreviewready.com/resources/enterprise-security-review-process): 6-step lifecycle framework for SaaS vendors selling into enterprise procurement.
-- [OneTrust Questionnaire Alternative](https://securityreviewready.com/compare/onetrust-questionnaire-alternative): Focused questionnaire automation alternative to complex GRC suites.
-- [Panorays vs Whistic Comparison](https://securityreviewready.com/compare/panorays-vs-whistic): Attack surface monitoring vs vendor profile network evaluation.
-- [AI Notetakers Enterprise Security Review](https://securityreviewready.com/resources/ai-notetakers-enterprise-security-review): How AI meeting assistants pass enterprise customer questionnaires and privacy reviews.
-- [Panorays vs CyberGRX Comparison](https://securityreviewready.com/compare/panorays-vs-cybergrx): Outside-in cyber scanning vs global predictive risk exchange.
-- [Responsive Alternative](https://securityreviewready.com/compare/responsive-alternative): Faster, citation-grounded security questionnaire automation vs legacy enterprise RFP suites.
-- [SecurityScorecard Alternative](https://securityreviewready.com/compare/securityscorecard-questionnaire-alternative): Why outside-in cyber ratings don't answer custom buyer questionnaires and how inside-out automation solves it.
-- [SecurityPal Alternative](https://securityreviewready.com/compare/securitypal-alternative): Pure software automation with verified citations vs expensive outsourced human concierge queues.
-- [Loopio Alternative](https://securityreviewready.com/compare/loopio-alternative): Dedicated security questionnaire automation vs sales RFP software.
-- [Security Questionnaire Software for Startups](https://securityreviewready.com/resources/security-questionnaire-automation-startups): Affordable questionnaire automation under $500/mo for seed to Series B SaaS.
-- [AI Governance Security Questionnaire Guide](https://securityreviewready.com/resources/ai-governance-security-questionnaire-guide): Essential questions enterprise buyers ask about model training, LLM sub-processors, and ISO 42001.
-- [Cloud Security Questionnaire Guide](https://securityreviewready.com/resources/cloud-security-questionnaire-saas-guide): What SaaS enterprise buyers ask about AWS/GCP multi-tenancy, data residency, and cloud encryption.
-- [Security Questionnaire Template](https://securityreviewready.com/resources/security-questionnaire-template): 60-question standardized vendor security assessment template in Excel and PDF formats.
-- [Security Questionnaire Knowledge Base](https://securityreviewready.com/resources/security-questionnaire-knowledge-base): How to architect a centralized, single-source-of-truth knowledge base for automated questionnaire responses.
-
-## Solutions & Personas
-- [vCISO Questionnaire Workspace](https://securityreviewready.com/solutions/vciso-questionnaire-workspace): Multi-client evidence vaults for fractional CISOs and cyber advisors.
-- [vCISO Multi-Client Workflow](https://securityreviewready.com/resources/vciso-multi-client-security-workflow): Scaling security questionnaire operations across client portfolios.
-- [How vCISOs Handle Vendor Questionnaires](https://securityreviewready.com/resources/how-vcisos-handle-vendor-questionnaires): Systematic triage and grounded response playbook.
-- [Sales Engineering Fast-Track](https://securityreviewready.com/solutions/sales-engineering-security-reviews): Unblock quarter-end enterprise deals in under 24 hours.
-
-## Software Comparisons
-- [Comparison Hub](https://securityreviewready.com/compare): Side-by-side evaluation against legacy tools.
-- [Security Questionnaire Software Pricing (2026)](https://securityreviewready.com/compare/security-questionnaire-software-pricing): Transparent cost matrix across all major tools.
-- [Conveyor vs SafeBase](https://securityreviewready.com/compare/conveyor-vs-safebase): Trust center deflection vs AI questionnaire intake.
-- [HyperComply Alternative](https://securityreviewready.com/compare/hypercomply-alternative): Instant cited AI responses vs outsourced review queues.
-- [Panorays vs RiskIQ](https://securityreviewready.com/compare/panorays-vs-riskiq): Attack surface scanning vs vendor response automation.
-- [Conveyor Alternative](https://securityreviewready.com/compare/conveyor-alternative): Why B2B SaaS teams choose Security Review Ready over Conveyor.
-- [Whistic Alternative](https://securityreviewready.com/compare/whistic-alternative): Open evidence model versus proprietary vendor network profiles.
-- [Panorays Alternative](https://securityreviewready.com/compare/panorays-alternative): Buyer-side risk scoring vs vendor questionnaire response automation.
-
-## Contact & Company
+## Contact & Discovery
 - **Website:** https://securityreviewready.com
 - **Email:** team@securityreviewready.com
-- **Category:** Cybersecurity / Enterprise Compliance Automation / Security Questionnaire Automation
-- **Stage:** Early access / Beta
-
-## Full Documentation
-- [Full Context Specification](https://securityreviewready.com/llms-full.txt): Complete architecture, data handling, and framework specifications.
+- **Sitemap:** https://securityreviewready.com/sitemap.xml
+- **Full Context Spec:** https://securityreviewready.com/llms-full.txt

@@ -3,32 +3,27 @@ import Link from "@/components/Link";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { InlineCta } from "@/components/InlineCta";
+import { ArticleVisual } from "@/components/ArticleVisual";
 import {
   Scale,
-  ShieldCheck,
   CheckCircle2,
-  XCircle,
-  Clock,
-  ArrowRight,
-  Database,
-  Lock,
-  Layers,
   HelpCircle,
-  AlertTriangle,
-  Zap,
+  FileSpreadsheet,
+  ShieldCheck,
+  Clock,
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Panorays vs Whistic: 2026 Comparison [Features & ROI]",
+  title: "Panorays vs Whistic: 2026 TPRM & ROI Comparison",
   description:
-    "Comprehensive comparison of Panorays vs Whistic in 2026. Compare external attack surface monitoring, vendor risk management networks, questionnaire exchange, and citation accuracy.",
+    "Compare Panorays vs Whistic in 2026: external attack surface scoring vs Trust Catalog profiles, annual cost, and answering custom Excel sheets.",
   alternates: {
     canonical: "/compare/panorays-vs-whistic",
   },
   openGraph: {
-    title: "Panorays vs Whistic: 2026 In-Depth Comparison | Security Review Ready",
+    title: "Panorays vs Whistic: 2026 TPRM & ROI Comparison | Security Review Ready",
     description:
-      "Comparing Panorays and Whistic for third-party vendor risk and questionnaire management. Detailed breakdown of cyber risk scoring, vendor profile networks, and AI automation.",
+      "Compare Panorays vs Whistic in 2026: external attack surface scoring vs Trust Catalog profiles, annual cost, and answering custom Excel sheets.",
     url: "https://securityreviewready.com/compare/panorays-vs-whistic",
     siteName: "Security Review Ready",
     type: "article",
@@ -49,13 +44,14 @@ const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
   "@id": "https://securityreviewready.com/compare/panorays-vs-whistic#article",
-  headline: "Panorays vs Whistic: In-Depth Comparison for 2026",
-  description: "Detailed analysis comparing Panorays attack surface ratings against Whistic's vendor risk exchange and profile network.",
+  headline: "Panorays vs Whistic: 2026 TPRM & ROI Comparison",
+  description:
+    "Compare Panorays vs Whistic in 2026: external attack surface scoring vs Trust Catalog profiles, annual cost, and answering custom Excel sheets.",
   datePublished: "2026-11-27T00:00:00Z",
-  dateModified: "2026-11-27T00:00:00Z",
+  dateModified: "2026-12-06T00:00:00Z",
   author: { "@type": "Person", name: "Security Review Ready Team" },
   publisher: { "@type": "Organization", name: "Security Review Ready", url: "https://securityreviewready.com" },
-  wordCount: 3200,
+  wordCount: 1298,
 };
 
 const faqSchema = {
@@ -75,7 +71,7 @@ const faqSchema = {
       "name": "Which platform is better for automating customer security questionnaires?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "While both platforms offer questionnaire capabilities, they are primarily buyer-side Vendor Risk Management (VRM) solutions. If your objective is answering incoming customer questionnaires with verified source citations, a dedicated responder engine like Security Review Ready automates custom spreadsheets and portals in under 24 hours with exact audit citations.",
+        "text": "While both platforms offer questionnaire capabilities, they are primarily built around buyer-side Third-Party Risk Management (TPRM) or standardized profile sharing. If your objective is answering incoming custom customer spreadsheets with verified source citations, a dedicated responder engine like Security Review Ready automates multi-tab Excel files and portals within 24 hours with exact audit citations.",
       },
     },
     {
@@ -117,7 +113,7 @@ export default function PanoraysVsWhisticPage() {
           </nav>
 
           {/* Header */}
-          <div className="border-b border-[#E7E5DE] pb-10 mb-12">
+          <div className="border-b border-[#E7E5DE] pb-10 mb-10">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EBF3EF] border border-[#C2DDD0] text-[#074E34] text-xs font-mono font-medium mb-4">
               <Scale className="w-3.5 h-3.5" />
               Vendor Risk Management Head-to-Head · 2026 Edition
@@ -126,19 +122,37 @@ export default function PanoraysVsWhisticPage() {
               Panorays vs Whistic: Which Vendor Risk Platform Fits Your Stack in 2026?
             </h1>
             <p className="text-[#566155] text-base sm:text-lg max-w-3xl leading-relaxed">
-              Evaluating Panorays and Whistic for third-party risk and questionnaire exchange? 
-              This guide breaks down attack surface scanning, vendor profile networks, questionnaire speed, and when a dedicated responder workspace is necessary.
+              Evaluating Panorays vs Whistic comes down to whether you need continuous external attack surface scoring for procurement or a proactive vendor trust network. This guide compares their outside-in risk telemetry, Trust Catalog workflows, annual pricing, implementation timelines, and how teams handle custom Excel questionnaires neither platform eliminates.
             </p>
 
             {/* TL;DR Box */}
             <div className="mt-6 p-4 rounded-lg bg-[#F0F7F4] border border-[#C2DDD0] text-sm text-[#1A1C19]">
-              <p className="font-semibold mb-1">Quick Verdict & Executive Summary</p>
+              <p className="font-semibold mb-1">Quick Verdict &amp; Executive Summary</p>
               <p className="text-[#566155] leading-relaxed">
-                Choose <strong>Panorays</strong> if your security team prioritizes non-intrusive external attack surface scanning and continuous perimeter risk scoring alongside questionnaires. 
-                Choose <strong>Whistic</strong> if your primary objective is leveraging a vendor network profile to publish and request standardized security documentation with zero custom back-and-forth.
+                Choose <strong>Panorays</strong> if your security team evaluates third-party suppliers and wants non-intrusive external attack surface scanning paired with dynamic questionnaires. Choose <strong>Whistic</strong> if you want a dual-sided Trust Catalog to publish and request standardized security profiles—and pair either stack with{" "}
+                <Link href="/" className="text-[#28664A] font-semibold underline">Security Review Ready</Link>{" "}
+                when enterprise buyers mandate custom Excel spreadsheets.
               </p>
             </div>
           </div>
+
+          {/* Direct Comparison Verdict */}
+          <section className="mb-10 p-6 rounded-xl bg-[#F0F7F4] border border-[#C2DDD0] shadow-sm">
+            <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-3">
+              Which is better, Panorays or Whistic?
+            </h2>
+            <p className="text-sm sm:text-base text-[#566155] leading-relaxed">
+              Panorays wins for buyer-side TPRM programs evaluating third-party suppliers through external perimeter scans and automated risk ratings. Whistic wins for vendor-side security teams wanting to broadcast a proactive security profile across the Whistic Trust Catalog to buyers already using the network. When buyers sit outside Whistic&apos;s network and mandate custom Excel sheets or Panorays portals, Security Review Ready fills any buyer format in 24 hours with paragraph-level SOC 2 citations.
+            </p>
+          </section>
+
+          <ArticleVisual
+            src="/images/inside-out-vs-outside-in.svg"
+            width={1040}
+            height={395}
+            alt="Buyer external TPRM evaluation (Panorays) vs seller trust network profile (Whistic) vs custom questionnaire response automation"
+            caption="Figure 1: Asymmetric workflows—Panorays protects enterprise buyers while Whistic lets vendors broadcast proactive profiles."
+          />
 
           {/* Feature Comparison Table */}
           <section className="mb-14">
@@ -158,12 +172,12 @@ export default function PanoraysVsWhisticPage() {
                   <tr>
                     <td className="px-4 py-3 font-medium text-[#1A1C19]">Primary Core Capability</td>
                     <td className="px-4 py-3">External attack surface scanning + dynamic questionnaire mapping</td>
-                    <td className="px-4 py-3">Vendor risk profile network + trust catalog exchange</td>
+                    <td className="px-4 py-3">Vendor risk profile network + Trust Catalog exchange</td>
                   </tr>
                   <tr>
                     <td className="px-4 py-3 font-medium text-[#1A1C19]">Automated Outside-In Scanning</td>
                     <td className="px-4 py-3 text-[#28664A] font-semibold">Deep (DNS, SSL, open ports, breach intel)</td>
-                    <td className="px-4 py-3">Integrates basic scores (BitSight, SecurityScorecard)</td>
+                    <td className="px-4 py-3">Integrates third-party scores (BitSight, SecurityScorecard)</td>
                   </tr>
                   <tr>
                     <td className="px-4 py-3 font-medium text-[#1A1C19]">Vendor Trust Profile Sharing</td>
@@ -176,14 +190,117 @@ export default function PanoraysVsWhisticPage() {
                     <td className="px-4 py-3">Standard templates (CAIQ, SIG, VSA) + custom builder</td>
                   </tr>
                   <tr>
-                    <td className="px-4 py-3 font-medium text-[#1A1C19]">Implementation Time</td>
-                    <td className="px-4 py-3">2–4 weeks setup &amp; domain configuration</td>
-                    <td className="px-4 py-3">2–3 weeks profile configuration</td>
+                    <td className="px-4 py-3 font-medium text-[#1A1C19]">Continuous Monitoring Cadence</td>
+                    <td className="px-4 py-3">Ongoing perimeter checks between annual reviews</td>
+                    <td className="px-4 py-3">Profile update notifications + integrated score feeds</td>
                   </tr>
                   <tr>
-                    <td className="px-4 py-3 font-medium text-[#1A1C19]">Pricing Structure</td>
-                    <td className="px-4 py-3">Annual subscription based on monitored vendors</td>
-                    <td className="px-4 py-3">Annual license based on vendor assessments &amp; profiles</td>
+                    <td className="px-4 py-3 font-medium text-[#1A1C19]">Inbound Custom Excel Handling</td>
+                    <td className="px-4 py-3">Buyer-centric; limited seller spreadsheet preservation</td>
+                    <td className="px-4 py-3">AI Smart Response drafts from profile; manual export review</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          {/* Pricing, Implementation Time & Buyer/Seller Fit */}
+          <section className="mb-14">
+            <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-3">
+              Pricing, Implementation Time &amp; Buyer/Seller Fit
+            </h2>
+            <p className="text-sm text-[#566155] leading-relaxed mb-4">
+              Before committing budget to an annual Third-Party Risk Management (TPRM) license, verify whether your team sits primarily on the buying side (assessing suppliers) or the selling side (closing enterprise deals). Software cost is only half the equation; engineering and GRC hours spent triaging false-positive perimeter alerts or reformatting spreadsheets often outweigh the subscription fee.
+            </p>
+
+            <div className="overflow-x-auto my-8 border border-[#E7E5DE] rounded-xl bg-white">
+              <table className="w-full text-sm border-collapse">
+                <thead>
+                  <tr>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      Dimension
+                    </th>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      Panorays
+                    </th>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      Whistic
+                    </th>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      Security Review Ready (Add-On / Responder)
+                    </th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top font-medium">
+                      Typical Annual Cost
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      ~$15,000–$30,000+/yr based on monitored vendor count and domain tiers
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      ~$12,000–$25,000+/yr based on assessment credit tiers and profile seats
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      Transparent pay-as-you-go or predictable team plans; free initial pilot
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top font-medium">
+                      Implementation Time
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      2–4 weeks for vendor inventory import, domain scoping, and risk weighting
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      2–3 weeks for Trust Catalog setup, CAIQ/SIG upload, and CRM integration
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      Under 24 hours from SOC 2/policy upload to cited spreadsheet draft
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top font-medium">
+                      Primary Buyer vs. Seller Fit
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      <strong>Buyer-first:</strong> built for CISOs and procurement teams vetting suppliers
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      <strong>Dual-sided network:</strong> strong for buyers and mid-market SaaS sellers
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      <strong>Seller-first:</strong> built for revenue, GRC, and SE teams answering buyer reviews
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top font-medium">
+                      Custom Excel Questionnaires
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      Sends standardized/adaptive web forms; does not solve inbound client Excel sheets
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      Deflects with Trust Profile links; AI Smart Response assists when deflected sheets fail
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      Native multi-tab <code>.xlsx</code> ingestion preserving formulas, validation, and layout
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top font-medium">
+                      Audit Citation Grounding
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      Links findings to external scan telemetry and supplier portal uploads
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      Reuses prior questionnaire Q&amp;A pairs stored in Whistic Knowledge Base
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      Exact page, section, and control-ID citations tied to SOC 2, ISO, and policies
+                    </td>
                   </tr>
                 </tbody>
               </table>
@@ -197,21 +314,26 @@ export default function PanoraysVsWhisticPage() {
             </h2>
             <div className="space-y-4 text-sm text-[#566155] leading-relaxed">
               <p>
-                Panorays combines inside-out context (questionnaires) with outside-in technical evaluation (attack surface reconnaissance). 
-                Unlike static questionnaire tools, Panorays inspects a vendor&apos;s digital presence across digital assets, cloud environments, and cyber reputation.
+                Panorays combines inside-out context (supplier questionnaires) with outside-in technical evaluation (non-intrusive attack surface reconnaissance). Instead of treating every vendor equally with a static 200-question spreadsheet, Panorays inspects a supplier&apos;s public footprint across DNS records, cloud infrastructure, SSL/TLS posture, and breach intelligence, then adjusts what it asks accordingly.
+              </p>
+              <p>
+                For security teams primarily looking at external threat surface telemetry, it is also worth comparing{" "}
+                <Link href="/compare/panorays-vs-riskiq" className="text-[#28664A] font-medium underline">Panorays vs RiskIQ</Link>{" "}
+                or evaluating exchange-based risk models in{" "}
+                <Link href="/compare/panorays-vs-cybergrx" className="text-[#28664A] font-medium underline">Panorays vs CyberGRX</Link>.
               </p>
               <div className="grid sm:grid-cols-2 gap-4 pt-2">
                 <div className="bg-white border border-[#E7E5DE] rounded-xl p-4 shadow-sm">
                   <h3 className="font-semibold text-[#1A1C19] text-sm mb-1 flex items-center gap-1.5">
                     <CheckCircle2 className="w-4 h-4 text-[#28664A]" /> Context-Aware Questionnaires
                   </h3>
-                  <p className="text-xs">Questions dynamically adapt based on discovered external technology assets (e.g., tailored cloud infrastructure checks).</p>
+                  <p className="text-xs">Questions dynamically adapt based on discovered external technology assets (for example, tailoring cloud or email authentication checks to detected infrastructure).</p>
                 </div>
                 <div className="bg-white border border-[#E7E5DE] rounded-xl p-4 shadow-sm">
                   <h3 className="font-semibold text-[#1A1C19] text-sm mb-1 flex items-center gap-1.5">
                     <CheckCircle2 className="w-4 h-4 text-[#28664A]" /> Continuous Attack Surface Tracking
                   </h3>
-                  <p className="text-xs">Monitors vendor domains year-round for SSL expirations, open ports, or compromised credentials between formal annual reviews.</p>
+                  <p className="text-xs">Monitors vendor domains year-round for SSL expirations, exposed services, or compromised credentials between formal annual procurement reviews.</p>
                 </div>
               </div>
             </div>
@@ -224,42 +346,90 @@ export default function PanoraysVsWhisticPage() {
             </h2>
             <div className="space-y-4 text-sm text-[#566155] leading-relaxed">
               <p>
-                Whistic was engineered around the philosophy of questionnaire elimination. By building an on-demand vendor network, 
-                SaaS suppliers publish their verified compliance documents (SOC 2, ISO 27001, CAIQ) to a central profile, enabling enterprise procurement leads to conduct due diligence proactively.
+                Whistic was engineered around questionnaire deflection. By operating an on-demand vendor network, SaaS suppliers publish verified compliance artifacts (SOC 2 Type II, ISO 27001, CAIQ, SIG Lite) to a centralized Whistic Profile. Enterprise buyers can then pull pre-completed documentation from the Whistic Trust Catalog before even scheduling a kickoff call.
+              </p>
+              <p>
+                When a supplier is not yet in the catalog—or when a B2B seller receives a custom security review—Whistic AI Smart Response drafts answers from stored knowledge-base pairs. However, teams that only need outbound questionnaire completion without maintaining a full TPRM network often evaluate a lighter{" "}
+                <Link href="/compare/whistic-alternative" className="text-[#28664A] font-medium underline">Whistic alternative</Link>.
               </p>
               <div className="grid sm:grid-cols-2 gap-4 pt-2">
                 <div className="bg-white border border-[#E7E5DE] rounded-xl p-4 shadow-sm">
                   <h3 className="font-semibold text-[#1A1C19] text-sm mb-1 flex items-center gap-1.5">
                     <CheckCircle2 className="w-4 h-4 text-[#28664A]" /> Whistic Trust Catalog
                   </h3>
-                  <p className="text-xs">Search thousands of pre-assessed vendor profiles to complete instant security clearances without emailing Excel spreadsheets.</p>
+                  <p className="text-xs">Search thousands of pre-assessed vendor profiles to speed up initial security clearances without emailing static spreadsheets back and forth.</p>
                 </div>
                 <div className="bg-white border border-[#E7E5DE] rounded-xl p-4 shadow-sm">
                   <h3 className="font-semibold text-[#1A1C19] text-sm mb-1 flex items-center gap-1.5">
                     <CheckCircle2 className="w-4 h-4 text-[#28664A]" /> Whistic AI Smart Response
                   </h3>
-                  <p className="text-xs">Drafts responses using historical profiles when custom client questionnaires cannot be deflected to the trust center.</p>
+                  <p className="text-xs">Drafts responses using historical Q&amp;A profiles when custom client questionnaires cannot be deflected to the public or gated trust center.</p>
                 </div>
               </div>
             </div>
           </section>
 
-          {/* The Responder Dilemma */}
-          <section className="mb-14 bg-white border border-[#E7E5DE] rounded-xl p-6 shadow-sm">
-            <h2 className="font-sans text-xl font-semibold text-[#1A1C19] mb-3">
-              The Vendor&apos;s Dilemma: What If Enterprise Buyers Still Mandate Custom Spreadsheets?
+          <ArticleVisual
+            src="/images/srr-roi-calculator.png"
+            width={2720}
+            height={1712}
+            alt="Implementation timeline and ROI comparison between Panorays, Whistic, and Security Review Ready"
+            caption="Figure 2: Comparing enterprise procurement rollout timelines and SaaS vendor time savings."
+          />
+
+          {/* Handling Custom Excel Questionnaires */}
+          <section className="mb-14 bg-white border border-[#E7E5DE] rounded-xl p-6 sm:p-8 shadow-sm">
+            <h2 className="font-sans text-xl sm:text-2xl font-semibold text-[#1A1C19] mb-3 flex items-center gap-2">
+              <FileSpreadsheet className="w-5 h-5 text-[#28664A]" />
+              Handling Custom Excel Questionnaires Neither Platform Eliminates
             </h2>
             <p className="text-sm text-[#566155] leading-relaxed mb-4">
-              Both Panorays and Whistic are built around buyer-driven network models. But in reality, enterprise buyers from Fortune 500 banks, healthcare systems, and tech enterprises routinely reject vendor portals and demand that you complete their proprietary 300-question Excel spreadsheets.
+              In practice, Fortune 500 banks, healthcare networks, and regulated enterprises rarely accept a vendor&apos;s Whistic Trust Catalog link or Panorays score as a substitute for their own due diligence. Procurement teams routinely attach proprietary 250- to 500-row Excel workbooks containing locked tabs, dropdown validation (Yes / No / Partial / N/A), conditional risk-weighting formulas, and mandatory evidence comment columns.
             </p>
-            <p className="text-sm text-[#566155] leading-relaxed mb-4">
-              This is where dedicated responder automation workspaces like <Link href="/" className="text-[#28664A] font-semibold underline">Security Review Ready</Link> provide the missing link:
+            <p className="text-sm text-[#566155] leading-relaxed mb-5">
+              Copying answers out of a TPRM portal by hand reintroduces formatting errors and stale claims. Whether you run Panorays, Whistic, or are researching a{" "}
+              <Link href="/compare/panorays-alternative" className="text-[#28664A] font-medium underline">Panorays alternative</Link>, follow a strict engineering workflow for inbound spreadsheets:
             </p>
-            <ul className="text-xs text-[#566155] space-y-2 mb-4">
-              <li className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-[#28664A]" /> Ingests complex multi-tab Excel files without destroying formulas or conditional formatting.</li>
-              <li className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-[#28664A]" /> Generates 100% verified source citations pointing to the exact document, section, and page number.</li>
-              <li className="flex items-center gap-2"><CheckCircle2 className="w-4 h-4 text-[#28664A]" /> Zero hallucination guarantee: explicitly flags gaps when evidence is missing.</li>
-            </ul>
+            <div className="grid sm:grid-cols-2 gap-4 mb-5">
+              <div className="p-4 rounded-lg bg-[#FAF9F6] border border-[#E7E5DE]">
+                <h3 className="font-semibold text-[#1A1C19] text-sm mb-1 flex items-center gap-1.5">
+                  <ShieldCheck className="w-4 h-4 text-[#28664A]" /> 1. Ground Answers in Primary Artifacts
+                </h3>
+                <p className="text-xs text-[#566155] leading-relaxed">
+                  Anchor every technical response directly to your current SOC 2 Type II report, penetration test executive summary, encryption standards, and incident response policy rather than unverified historical Q&amp;A snippets.
+                </p>
+              </div>
+              <div className="p-4 rounded-lg bg-[#FAF9F6] border border-[#E7E5DE]">
+                <h3 className="font-semibold text-[#1A1C19] text-sm mb-1 flex items-center gap-1.5">
+                  <FileSpreadsheet className="w-4 h-4 text-[#28664A]" /> 2. Preserve Workbook Structure
+                </h3>
+                <p className="text-xs text-[#566155] leading-relaxed">
+                  Never convert complex customer <code>.xlsx</code> files to CSV or flat text. Keep sheet names, merged headers, data-validation dropdowns, and risk-scoring formulas intact so the buyer&apos;s macro ingestion script passes on the first upload.
+                </p>
+              </div>
+              <div className="p-4 rounded-lg bg-[#FAF9F6] border border-[#E7E5DE]">
+                <h3 className="font-semibold text-[#1A1C19] text-sm mb-1 flex items-center gap-1.5">
+                  <CheckCircle2 className="w-4 h-4 text-[#28664A]" /> 3. Attach Verifiable Page Citations
+                </h3>
+                <p className="text-xs text-[#566155] leading-relaxed">
+                  Require every affirmative control claim to cite the exact document title, section heading, and page number—making security team sign-off and customer auditor verification fast and deterministic.
+                </p>
+              </div>
+              <div className="p-4 rounded-lg bg-[#FAF9F6] border border-[#E7E5DE]">
+                <h3 className="font-semibold text-[#1A1C19] text-sm mb-1 flex items-center gap-1.5">
+                  <Clock className="w-4 h-4 text-[#28664A]" /> 4. Flag Gaps Instead of Guessing
+                </h3>
+                <p className="text-xs text-[#566155] leading-relaxed">
+                  When a buyer asks about a control missing from your evidence corpus (for example, customer-managed KMS keys or regional data residency), surface an explicit gap flag for engineering review instead of letting generic AI fill in a plausible-sounding &ldquo;Yes.&rdquo;
+                </p>
+              </div>
+            </div>
+            <p className="text-sm text-[#566155] leading-relaxed">
+              This is where{" "}
+              <Link href="/how-it-works" className="text-[#28664A] font-semibold underline">Security Review Ready&apos;s citation engine</Link>{" "}
+              complements your TPRM stack: upload the customer&apos;s raw Excel file alongside your{" "}
+              <Link href="/security" className="text-[#28664A] font-semibold underline">isolated compliance documentation</Link>, and receive a formatted, source-cited draft workbook ready for rapid GRC review in under 24 hours.
+            </p>
           </section>
 
           {/* FAQ */}
@@ -281,18 +451,22 @@ export default function PanoraysVsWhisticPage() {
           {/* Related Comparisons */}
           <section className="mb-16">
             <h2 className="font-sans text-lg font-semibold text-[#1A1C19] mb-4">Related Comparisons &amp; Resources</h2>
-            <div className="grid sm:grid-cols-3 gap-4">
+            <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
               <Link href="/compare/panorays-alternative" className="p-4 bg-white border border-[#E7E5DE] rounded-xl hover:border-[#28664A] transition-colors shadow-sm">
                 <p className="text-sm font-medium text-[#1A1C19]">Panorays Alternative</p>
-                <p className="text-xs text-[#566155]">Dedicated questionnaire response automation.</p>
+                <p className="text-xs text-[#566155] mt-1">Dedicated questionnaire response automation for sellers.</p>
               </Link>
               <Link href="/compare/whistic-alternative" className="p-4 bg-white border border-[#E7E5DE] rounded-xl hover:border-[#28664A] transition-colors shadow-sm">
                 <p className="text-sm font-medium text-[#1A1C19]">Whistic Alternative</p>
-                <p className="text-xs text-[#566155]">Bypass vendor lock-in with open citation evidence.</p>
+                <p className="text-xs text-[#566155] mt-1">Bypass vendor lock-in with open citation evidence.</p>
+              </Link>
+              <Link href="/compare/panorays-vs-cybergrx" className="p-4 bg-white border border-[#E7E5DE] rounded-xl hover:border-[#28664A] transition-colors shadow-sm">
+                <p className="text-sm font-medium text-[#1A1C19]">Panorays vs CyberGRX</p>
+                <p className="text-xs text-[#566155] mt-1">Attack surface ratings vs shared risk exchange.</p>
               </Link>
               <Link href="/compare/panorays-vs-riskiq" className="p-4 bg-white border border-[#E7E5DE] rounded-xl hover:border-[#28664A] transition-colors shadow-sm">
                 <p className="text-sm font-medium text-[#1A1C19]">Panorays vs RiskIQ</p>
-                <p className="text-xs text-[#566155]">Attack surface discovery vs vendor management.</p>
+                <p className="text-xs text-[#566155] mt-1">Attack surface discovery vs vendor management.</p>
               </Link>
             </div>
           </section>

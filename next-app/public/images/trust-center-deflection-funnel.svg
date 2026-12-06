@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 355" width="1040" height="355" role="img">
+  <defs>
+    <style>
+      .title { font: 600 18px system-ui, -apple-system, sans-serif; fill: #1A1C19; }
+      .sub { font: 500 13px system-ui, -apple-system, sans-serif; fill: #566155; }
+      .box-title { font: 600 14px system-ui, -apple-system, sans-serif; fill: #1A1C19; }
+      .box-text { font: 400 12px system-ui, -apple-system, sans-serif; fill: #566155; }
+      .mono { font: 600 11px ui-monospace, SFMono-Regular, monospace; fill: #074E34; }
+      .mono-red { font: 600 11px ui-monospace, SFMono-Regular, monospace; fill: #BA1A1A; }
+      .white { font: 600 13px system-ui, -apple-system, sans-serif; fill: #FFFFFF; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#28664A"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#BA1A1A"/>
+    </marker>
+  </defs>
+  <rect width="1040" height="355" rx="16" fill="#FAF9F6" stroke="#E7E5DE" stroke-width="2"/>
+  
+  <text x="36" y="42" class="title">The Questionnaire Deflection Reality: Why Trust Centers Don't Replace Excel Automation</text>
+  <text x="36" y="64" class="sub">Trust Centers (SafeBase / Conveyor) deflect ~60% of standard requests — 40% of Fortune 500 buyers still enforce custom spreadsheets</text>
+
+  <rect x="36" y="96" width="280" height="230" rx="12" fill="#FFFFFF" stroke="#E7E5DE"/>
+  <text x="56" y="126" class="mono">100% ENTERPRISE DEALS</text>
+  <text x="56" y="152" class="box-title">Buyer Sends Security Gate</text>
+  <text x="56" y="182" class="box-text">Prospective customer procurement</text>
+  <text x="56" y="202" class="box-text">requires vendor security clearance</text>
+  <text x="56" y="222" class="box-text">before MSA / pilot signature.</text>
+  <line x1="322" y1="210" x2="366" y2="150" stroke="#28664A" stroke-width="2" marker-end="url(#arrow)"/>
+  <line x1="322" y1="220" x2="366" y2="275" stroke="#28664A" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="372" y="96" width="300" height="106" rx="12" fill="#FFFFFF" stroke="#E7E5DE"/>
+  <text x="392" y="124" class="mono">~60% DEFLECTED (TRUST CENTER)</text>
+  <text x="392" y="148" class="box-title">Self-Serve SOC 2 + CAIQ Packet</text>
+  <text x="392" y="170" class="box-text">Mid-market &amp; agile buyers accept NDA link</text>
+
+  <rect x="372" y="220" width="300" height="106" rx="12" fill="#F0F7F4" stroke="#28664A" stroke-width="1.8"/>
+  <text x="392" y="248" class="mono">~40% REJECT TRUST LINKS</text>
+  <text x="392" y="272" class="box-title">Mandatory Custom Excel / Portal</text>
+  <text x="392" y="294" class="box-text">Banks, healthcare, Fortune 500 insist on sheet</text>
+  <line x1="678" y1="273" x2="718" y2="273" stroke="#28664A" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="724" y="220" width="280" height="106" rx="12" fill="#28664A"/>
+  <text x="744" y="248" style="font:600 11px ui-monospace,monospace;fill:#DAE6D6">SECURITY REVIEW READY</text>
+  <text x="744" y="272" class="white">Completes Sheet in &lt;24h</text>
+  <text x="744" y="294" style="font:400 12px system-ui,sans-serif;fill:#EBF3EF">Exact PDF pages + intact formulas</text>
+
+</svg>

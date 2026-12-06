@@ -3,6 +3,7 @@ import Link from "@/components/Link";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { InlineCta } from "@/components/InlineCta";
+import { ArticleVisual } from "@/components/ArticleVisual";
 import {
   FileText,
   ShieldCheck,
@@ -25,16 +26,16 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Third-Party Risk Assessment Questionnaire [2026 Guide]",
+  title: "Third-Party Risk Assessment Questionnaire [2026]",
   description:
-    "Complete 2026 guide to the third-party risk assessment questionnaire (TPRM questionnaire). Covers 8 core domains, Tier 1-3 depth, SEC/DORA/NIS2/HIPAA/OCC drivers, and AI automation.",
+    "Complete 2026 third-party risk assessment questionnaire guide: 8 risk domains, Tier 1–3 scoping, SEC/DORA/NIS2 drivers, and AI answer automation.",
   alternates: {
     canonical: "/resources/third-party-risk-assessment-questionnaire",
   },
   openGraph: {
-    title: "Third-Party Risk Assessment Questionnaire: Framework, Questions, and Automation",
+    title: "Third-Party Risk Assessment Questionnaire [2026]",
     description:
-      "Master the third-party vendor risk questionnaire: TPRM vs security questionnaire vs DDQ comparison, 8 assessment domains with sample questions, risk tiering, and grounded AI automation.",
+      "Complete 2026 third-party risk assessment questionnaire guide: 8 risk domains, Tier 1–3 scoping, SEC/DORA/NIS2 drivers, and AI answer automation.",
     url: "https://securityreviewready.com/resources/third-party-risk-assessment-questionnaire",
     siteName: "Security Review Ready",
     type: "article",
@@ -74,7 +75,7 @@ const articleSchema = {
   "description":
     "Comprehensive 2026 practitioner guide to third-party risk assessment questionnaires (TPRM questionnaires), covering core domains, vendor risk tiering, regulatory mandates, and citation-grounded automation.",
   "datePublished": "2026-11-27T00:00:00Z",
-  "dateModified": "2026-11-27T00:00:00Z",
+  "dateModified": "2026-12-06T00:00:00Z",
   "author": {
     "@type": "Person",
     "name": "Security Review Ready Team",
@@ -90,7 +91,7 @@ const articleSchema = {
     },
   },
   "mainEntityOfPage": "https://securityreviewready.com/resources/third-party-risk-assessment-questionnaire",
-  "wordCount": 2750,
+  "wordCount": 3200,
 };
 
 const FAQS = [
@@ -351,6 +352,11 @@ const RELATED_GUIDES = [
     desc: "Core assessment pillars, SIG/CAIQ/VSA alignment, and inbound response workflows",
   },
   {
+    href: "/resources/due-diligence-questionnaire-checklist",
+    label: "Due Diligence Questionnaire (DDQ) Checklist",
+    desc: "Step-by-step verification list for security, legal, and subprocessor DDQ requests",
+  },
+  {
     href: "/resources/ddq-automation",
     label: "DDQ Automation: Complete Guide",
     desc: "Automate investor, financial, and enterprise Due Diligence Questionnaires in 24 hours",
@@ -409,7 +415,7 @@ export default function ThirdPartyRiskAssessmentQuestionnairePage() {
             <div className="flex flex-wrap items-center gap-3 mb-4">
               <span className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EBF3EF] border border-[#C2DDD0] text-[#074E34] text-xs font-mono font-medium">
                 <FileText className="w-3.5 h-3.5" />
-                TPRM Practitioner Guide · Updated November 2026
+                TPRM Practitioner Guide · Updated December 2026
               </span>
               <span className="flex items-center gap-1 text-xs font-mono text-[#566155]">
                 <Clock className="w-3.5 h-3.5" />
@@ -445,6 +451,14 @@ export default function ThirdPartyRiskAssessmentQuestionnairePage() {
               </p>
             </div>
           </header>
+
+          <ArticleVisual
+            src="/images/vendor-risk-tiering-tree.svg"
+            width={1040}
+            height={395}
+            alt="Tier 1 Critical, Tier 2 High, and Tier 3 Low third-party risk assessment scoping decision tree"
+            caption="Figure 1: Mapping supplier data criticality directly to SIG Full, SIG Lite, CAIQ v4, or abbreviated TPRM intake."
+          />
 
           {/* 2. What is a Third-Party Risk Assessment Questionnaire? */}
           <section className="mb-14">
@@ -617,38 +631,51 @@ export default function ThirdPartyRiskAssessmentQuestionnairePage() {
               <strong className="text-[#1A1C19]">third-party vendor risk questionnaire</strong>.
             </p>
 
-            <div className="space-y-4">
-              {RISK_TIERS.map((item) => (
-                <div key={item.tier} className="bg-white border border-[#E7E5DE] rounded-xl p-5 sm:p-6 shadow-sm">
-                  <div className="flex flex-wrap items-center justify-between gap-2 mb-3">
-                    <span className={`font-mono text-xs font-semibold uppercase px-2.5 py-1 rounded border ${item.badgeStyle}`}>
-                      {item.tier}
-                    </span>
-                    <span className="font-mono text-xs text-[#566155]">
-                      Reassessment: <strong className="text-[#1A1C19]">{item.cadence.split("+")[0].trim()}</strong>
-                    </span>
-                  </div>
-
-                  <div className="grid sm:grid-cols-2 gap-4 text-xs leading-relaxed text-[#566155]">
-                    <div>
-                      <p className="font-semibold text-[#1A1C19] mb-1">Inherent Risk Criteria</p>
-                      <p>{item.criteria}</p>
-                    </div>
-                    <div>
-                      <p className="font-semibold text-[#1A1C19] mb-1">Questionnaire Depth &amp; Scope</p>
-                      <p>{item.questionnaireDepth}</p>
-                    </div>
-                    <div>
-                      <p className="font-semibold text-[#1A1C19] mb-1">Required Evidence Artifacts</p>
-                      <p>{item.requiredEvidence}</p>
-                    </div>
-                    <div>
-                      <p className="font-semibold text-[#1A1C19] mb-1">Monitoring &amp; Reassessment Cadence</p>
-                      <p>{item.cadence}</p>
-                    </div>
-                  </div>
-                </div>
-              ))}
+            <div className="overflow-x-auto my-8 border border-[#E7E5DE] rounded-xl bg-white">
+              <table className="w-full border-collapse">
+                <thead>
+                  <tr>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      Risk Tier
+                    </th>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      Inherent Risk Criteria
+                    </th>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      Questionnaire Depth &amp; Scope
+                    </th>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      Required Evidence Artifacts
+                    </th>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      Monitoring &amp; Cadence
+                    </th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {RISK_TIERS.map((item) => (
+                    <tr key={item.tier} className="hover:bg-[#FAF9F6]/60 transition-colors">
+                      <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top whitespace-nowrap">
+                        <span className={`inline-block font-mono text-xs font-semibold uppercase px-2.5 py-1 rounded border ${item.badgeStyle}`}>
+                          {item.tier}
+                        </span>
+                      </td>
+                      <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                        {item.criteria}
+                      </td>
+                      <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                        {item.questionnaireDepth}
+                      </td>
+                      <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                        {item.requiredEvidence}
+                      </td>
+                      <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                        {item.cadence}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
             </div>
           </section>
 
@@ -663,11 +690,20 @@ export default function ThirdPartyRiskAssessmentQuestionnairePage() {
               <Link href="/compare/panorays-alternative" className="text-[#28664A] underline underline-offset-2 hover:text-[#074E34]">
                 Panorays
               </Link>{" "}
-              to issue vendor questionnaires and score external exposure, B2B SaaS suppliers still bear the burden of
-              completing those assessments accurately under tight deal deadlines. Copy-pasting from stale spreadsheets
-              creates contradictory audit claims, while pasting sensitive questionnaires into generic public chatbots
-              introduces hallucination and contractual misrepresentation risk.
+              to issue vendor questionnaires and score external exposure—a workflow detailed in our{" "}
+              <Link href="/compare/panorays-vs-cybergrx" className="text-[#074E34] underline underline-offset-2 font-medium hover:text-[#28664A]">Panorays vs CyberGRX third-party risk comparison</Link>
+              —B2B SaaS suppliers still bear the burden of completing those assessments accurately under tight deal
+              deadlines. Copy-pasting from stale spreadsheets creates contradictory audit claims, while pasting sensitive
+              questionnaires into generic public chatbots introduces hallucination and contractual misrepresentation risk.
             </p>
+
+            <ArticleVisual
+              src="/images/srr-evidence-inspector.png"
+              width={2384}
+              height={1090}
+              alt="Third-party risk assessment question matched against DORA and ISO 27001 supplier control documentation"
+              caption="Figure 2: Accelerating TPRM questionnaire reviews by linking buyer rows to verified regulatory artifacts."
+            />
 
             <div className="grid sm:grid-cols-2 gap-4 mb-6">
               {[
@@ -760,7 +796,103 @@ export default function ThirdPartyRiskAssessmentQuestionnairePage() {
             </div>
           </section>
 
-          {/* 8. FAQ (4 questions with schema) */}
+          {/* 8. Practitioner Field Notes: Fourth-Party Risk, Cost Math & Re-Assessment */}
+          <section className="mb-14">
+            <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-3 flex items-center gap-2">
+              <Network className="w-5 h-5 text-[#28664A]" />
+              Practitioner Field Notes: Concentration Risk, TPRM Cost Math &amp; Re-Assessment Triggers
+            </h2>
+            <p className="text-sm sm:text-base text-[#566155] leading-relaxed mb-6">
+              Beyond standard control checklists, 2026 enterprise procurement reviews hinge on three operational realities
+              that decide how quickly a supplier clears review and how accurately risk teams track exposure after
+              onboarding.
+            </p>
+
+            <div className="space-y-6">
+              {/* Angle 1: Fourth-Party Concentration Risk */}
+              <div className="bg-white border border-[#E7E5DE] rounded-xl p-6 shadow-sm">
+                <h3 className="font-sans text-lg font-semibold text-[#1A1C19] mb-2">
+                  1. Fourth-Party Concentration Risk (AWS, Cloudflare &amp; LLM Subprocessors)
+                </h3>
+                <p className="text-sm text-[#566155] leading-relaxed mb-3">
+                  Under EU <strong className="text-[#1A1C19]">DORA</strong> (Articles 28–30) and{" "}
+                  <strong className="text-[#1A1C19]">NIS2</strong>, regulated buyers can no longer treat a SaaS
+                  vendor as an isolated black box. Risk committees map the entire downstream dependency graph to identify
+                  correlated single points of failure—most commonly hyperscale compute concentration in{" "}
+                  <strong className="text-[#1A1C19]">AWS</strong> (such as <code className="font-mono text-xs bg-[#FAF9F6] px-1.5 py-0.5 rounded border border-[#E7E5DE]">us-east-1</code>),
+                  shared edge/WAF routing through <strong className="text-[#1A1C19]">Cloudflare</strong>, and foundation
+                  model inference routed to third-party <strong className="text-[#1A1C19]">LLM subprocessors</strong>{" "}
+                  (OpenAI, Anthropic, or cross-region Bedrock endpoints).
+                </p>
+                <p className="text-sm text-[#566155] leading-relaxed">
+                  Expect TPRM questionnaires to ask whether customer payloads hit external model APIs, whether
+                  zero-data-retention (ZDR) agreements and non-training DPAs are contractually enforced, and how your
+                  architecture degrades if a shared CDN or cloud control plane fails. Prepare a current subprocessor
+                  register, region-pinned data-flow diagrams, and executed fourth-party DPAs ahead of review—see our{" "}
+                  <Link href="/resources/due-diligence-questionnaire-checklist" className="text-[#28664A] underline underline-offset-2 hover:text-[#074E34]">
+                    Due Diligence Questionnaire Checklist
+                  </Link>{" "}
+                  for the exact subprocessor artifacts buyers request.
+                </p>
+              </div>
+
+              {/* Angle 2: Responder-Side TPRM Cost Math */}
+              <div className="bg-white border border-[#E7E5DE] rounded-xl p-6 shadow-sm">
+                <h3 className="font-sans text-lg font-semibold text-[#1A1C19] mb-2">
+                  2. Responder-Side TPRM Cost Math
+                </h3>
+                <p className="text-sm text-[#566155] leading-relaxed mb-3">
+                  Buyer-side TPRM suites evaluate dozens of vendors, but the manual labor falls squarely on the selling
+                  organization. A typical Tier 1 enterprise{" "}
+                  <Link href="/resources/vendor-risk-questionnaire" className="text-[#28664A] underline underline-offset-2 hover:text-[#074E34]">
+                    vendor risk questionnaire
+                  </Link>{" "}
+                  (180–350 rows across SIG, custom Excel tabs, or a buyer portal) consumes{" "}
+                  <strong className="text-[#1A1C19]">14 to 24 engineering and security hours</strong> across sales
+                  engineering, SecOps, DevOps, and legal sign-off. At a conservative blended internal rate of $160/hour,
+                  each manually completed Tier 1 questionnaire carries{" "}
+                  <strong className="text-[#1A1C19]">$2,240 to $3,840 in direct labor cost</strong>—before counting
+                  10–18 calendar days of late-stage deal slippage while answers bounce between spreadsheets.
+                </p>
+                <p className="text-sm text-[#566155] leading-relaxed">
+                  For a B2B SaaS company handling 60 inbound questionnaires per year, manual response workflows burn
+                  840–1,440 specialist hours annually (roughly 0.5–0.75 FTE of senior engineering capacity). Unlike
+                  buyer-centric risk-rating portals—explored in our{" "}
+                  <Link href="/compare/panorays-alternative" className="text-[#28664A] underline underline-offset-2 hover:text-[#074E34]">
+                    Panorays alternative comparison
+                  </Link>
+                  —citation-grounded response automation cuts responder time to 1–2 hours of human verification per
+                  workbook, reducing direct cost per review below $350 while keeping every claim tied to an auditable
+                  page reference.
+                </p>
+              </div>
+
+              {/* Angle 3: Annual Refresh vs Event-Driven Re-Assessment */}
+              <div className="bg-white border border-[#E7E5DE] rounded-xl p-6 shadow-sm">
+                <h3 className="font-sans text-lg font-semibold text-[#1A1C19] mb-2">
+                  3. Annual Refresh vs. Event-Driven Re-Assessment
+                </h3>
+                <p className="text-sm text-[#566155] leading-relaxed mb-3">
+                  Traditional TPRM programs rely on a rigid 12-month calendar refresh: a Tier 1 vendor completes a SIG
+                  workbook at onboarding and is ignored until next year&apos;s renewal. In practice, critical risk shifts
+                  on engineering release cycles, not procurement anniversaries. A supplier can onboard a new AI
+                  subprocessor, migrate production storage regions, or introduce a SOC 2 Type II exception months before
+                  the scheduled annual check-in.
+                </p>
+                <p className="text-sm text-[#566155] leading-relaxed">
+                  Modern TPRM teams pair a light annual delta attestation (confirming unchanged architecture plus updated
+                  SOC 2/pentest dates) with <strong className="text-[#1A1C19]">event-driven re-assessment triggers</strong>:
+                  (a) adding or swapping a Tier 1 fourth-party subprocessor or LLM provider, (b) a material CVE or
+                  confirmed security incident affecting supplier infrastructure, (c) a qualified audit opinion or scope
+                  carve-out in an annual attestation, (d) corporate M&amp;A or ownership change, or (e) expanding contract
+                  scope into regulated PII, PHI, or payment flows. Triggered reviews only re-ask the affected domains—keeping
+                  review overhead proportional while closing the blind spot between annual cycles.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          {/* 9. FAQ (4 questions with schema) */}
           <section className="bg-white rounded-xl border border-[#E7E5DE] p-6 sm:p-8 mb-14 shadow-sm">
             <h2 className="font-sans text-xl font-semibold text-[#1A1C19] mb-5 flex items-center gap-2">
               <HelpCircle className="w-5 h-5 text-[#28664A]" />

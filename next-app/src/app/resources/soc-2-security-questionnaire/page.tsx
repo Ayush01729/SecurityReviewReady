@@ -3,12 +3,12 @@ import Link from "@/components/Link";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { InlineCta } from "@/components/InlineCta";
+import { ArticleVisual } from "@/components/ArticleVisual";
 import {
   CheckCircle2,
   Clock,
   ArrowRight,
   FileText,
-  FileCheck2,
   Cpu,
   HelpCircle,
   BookOpen,
@@ -18,24 +18,16 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "SOC 2 Security Questionnaire: Complete Guide [2026]",
+  title: "SOC 2 Security Questionnaire: 10 Sample Answers",
   description:
-    "Complete guide to answering a SOC 2 security questionnaire and SOC 2 vendor assessment. Maps all 5 Trust Services Criteria, includes 10 audit-ready sample answers, Type I vs Type II impact, and AI automation.",
-  keywords: [
-    "SOC 2 security questionnaire",
-    "SOC 2 vendor assessment",
-    "SOC 2 compliance questionnaire",
-    "SOC 2 Trust Services Criteria",
-    "SOC 2 Type II questionnaire",
-  ],
+    "Got a SOC 2 security questionnaire after passing your audit? Map CC1–CC9 controls, copy 10 audit-ready answers, and cite Sections I–IV fast.",
   alternates: {
     canonical: "/resources/soc-2-security-questionnaire",
   },
   openGraph: {
-    title:
-      "SOC 2 Security Questionnaire: What Buyers Ask and How to Automate Responses (2026)",
+    title: "SOC 2 Security Questionnaire: 10 Sample Answers",
     description:
-      "Everything B2B SaaS teams need to pass a SOC 2 vendor assessment: Trust Services Criteria mapping, 10 sample answers with audit citations, Type I vs Type II guidance, and grounded AI automation.",
+      "Got a SOC 2 security questionnaire after passing your audit? Map CC1–CC9 controls, copy 10 audit-ready answers, and cite Sections I–IV fast.",
     url: "https://securityreviewready.com/resources/soc-2-security-questionnaire",
     siteName: "Security Review Ready",
     type: "article",
@@ -70,10 +62,9 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  headline:
-    "SOC 2 Security Questionnaire: What Buyers Ask and How to Automate Responses",
+  headline: "SOC 2 Security Questionnaire: 10 Sample Answers",
   description:
-    "Comprehensive guide to completing a SOC 2 security questionnaire and SOC 2 vendor assessment using Trust Services Criteria mappings, audit report evidence, and grounded AI automation.",
+    "Got a SOC 2 security questionnaire after passing your audit? Map CC1–CC9 controls, copy 10 audit-ready answers, and cite Sections I–IV fast.",
   author: {
     "@type": "Person",
     name: "Security Review Ready Team",
@@ -89,7 +80,7 @@ const articleSchema = {
     },
   },
   datePublished: "2026-11-27",
-  dateModified: "2026-11-27",
+  dateModified: "2026-12-06",
   mainEntityOfPage:
     "https://securityreviewready.com/resources/soc-2-security-questionnaire",
 };
@@ -333,27 +324,34 @@ export default function Soc2SecurityQuestionnairePage() {
               </span>
               <span className="flex items-center gap-1">
                 <Clock className="w-3.5 h-3.5" />
-                14 min read
+                16 min read
               </span>
-              <span>Published November 27, 2026</span>
+              <span>Updated December 6, 2026</span>
             </div>
             <h1 className="font-sans text-3xl sm:text-4xl lg:text-[42px] font-semibold tracking-tight text-[#1A1C19] leading-tight mb-4">
-              SOC 2 Security Questionnaire: What Buyers Ask and How to Automate
-              Responses
+              SOC 2 Security Questionnaire: 10 Sample Answers &amp; Report Mapping
             </h1>
-            <p className="text-base sm:text-lg text-[#566155] leading-relaxed">
+            <p className="text-base sm:text-lg text-[#566155] leading-relaxed mb-4">
               Passing your SOC 2 audit does not stop enterprise buyers from
               sending a <strong className="text-[#1A1C19]">SOC 2 security questionnaire</strong>.
-              Here is how every{" "}
+              Procurement teams map every{" "}
               <strong className="text-[#1A1C19]">SOC 2 vendor assessment</strong>{" "}
-              maps to the AICPA Trust Services Criteria, how to cite Sections
-              I–IV of your report, 10 audit-ready sample answers, and how to
-              automate responses without hallucinations.
+              to the five AICPA Trust Services Criteria—Security (CC1–CC9),
+              Availability, Processing Integrity, Confidentiality, and
+              Privacy—and demand question-by-question citations from Sections
+              I–IV of your report.
+            </p>
+            <p className="text-base sm:text-lg text-[#566155] leading-relaxed">
+              To pass fast, cite the exact SOC 2 control ID, test result, and
+              page number alongside supporting policies for items outside your
+              audit scope (like Type I operating effectiveness or HIPAA BAAs).
+              Below are the 5 criteria mappings, 10 model answers, and how to
+              automate the full response in under 24 hours.
             </p>
           </header>
 
           {/* Section 1: TL;DR Box */}
-          <section className="bg-[#F0F7F4] p-6 sm:p-7 rounded-xl border border-[#C2DDD0] shadow-sm mb-12">
+          <section className="bg-[#F0F7F4] p-6 sm:p-7 rounded-xl border border-[#C2DDD0] shadow-sm mb-10">
             <h2 className="text-xs font-mono uppercase tracking-wider text-[#074E34] font-semibold mb-2">
               TL;DR — SOC 2 Compliance Questionnaires at a Glance
             </h2>
@@ -395,17 +393,131 @@ export default function Soc2SecurityQuestionnairePage() {
             </ul>
           </section>
 
-          {/* Section 2: What is a SOC 2 Security Questionnaire? */}
+          <ArticleVisual
+            src="/images/soc2-sections-mapping.svg"
+            width={1040}
+            height={420}
+            alt="Diagram mapping SOC 2 Report Sections I through V to specific security questionnaire proof needs"
+            caption="Figure 1: Anatomy of a SOC 2 Type II report—exactly where to pull system descriptions, control test results, and exception notes."
+          />
+
+          {/* Direct Q&A Callout: Verifying Draft SOC 2 Answers & Adding Citations */}
+          <section className="bg-[#EBF3EF] rounded-xl border border-[#C2DDD0] p-6 sm:p-7 shadow-sm mb-10">
+            <div className="inline-flex items-center gap-2 px-2.5 py-0.5 rounded bg-[#FAF9F6] border border-[#C2DDD0] text-[11px] font-mono uppercase tracking-wider text-[#074E34] font-semibold mb-3">
+              <CheckCircle2 className="w-3.5 h-3.5 text-[#28664A]" />
+              Draft Verification &amp; Citation Audit
+            </div>
+            <h2 className="font-sans text-xl sm:text-2xl font-semibold text-[#1A1C19] leading-snug mb-3">
+              Can you verify our SOC 2 security questionnaire answers using the provided policy documents and add citations?
+            </h2>
+            <p className="font-sans text-sm sm:text-base text-[#1A1C19] leading-relaxed bg-[#FAF9F6] p-4 rounded-lg border border-[#E7E5DE]">
+              Yes—grounding engines verify existing draft questionnaire answers
+              directly against your SOC 2 Type II Sections III–IV and internal
+              policies, flagging unverified claims and attaching exact control
+              IDs (such as CC6.1 or CC6.7) and PDF page numbers to every row.
+              Upload your pre-filled workbook and compliance docs once to audit
+              every cell and insert missing citations within 24 hours.
+            </p>
+          </section>
+
+          {/* Section 2 (Elevated): AICPA Trust Services Criteria Mapped to Common Questions */}
           <section className="mb-12">
             <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-4">
-              What is a SOC 2 Security Questionnaire?
+              AICPA Trust Services Criteria Mapped to SOC 2 Questions
+            </h2>
+            <p className="text-sm sm:text-base text-[#566155] leading-relaxed mb-6">
+              Every <strong className="text-[#1A1C19]">SOC 2 vendor assessment</strong>{" "}
+              maps back to the five AICPA Trust Services Criteria (TSC). Only{" "}
+              <strong className="text-[#1A1C19]">Security</strong> (Common
+              Criteria CC1 through CC9) is required in every SOC 2 examination;
+              the remaining four criteria are optional based on your product and
+              customer commitments:
+            </p>
+
+            <div className="overflow-x-auto my-8 border border-[#E7E5DE] rounded-xl bg-white shadow-sm">
+              <table className="w-full text-left border-collapse">
+                <thead>
+                  <tr>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE] w-44">
+                      Trust Services Criterion
+                    </th>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE] w-36">
+                      Scope Status
+                    </th>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      Common Questionnaire Questions Asked by Buyers
+                    </th>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE] w-56">
+                      Where Evidence Lives
+                    </th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {TSC_MAPPING_ROWS.map((row) => (
+                    <tr key={row.criterion}>
+                      <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                        <strong className="text-[#074E34] block">
+                          {row.criterion}
+                        </strong>
+                        <span className="font-mono text-xs text-[#566155]">
+                          {row.codes}
+                        </span>
+                      </td>
+                      <td className="p-3.5 text-sm text-[#566155] border-b border-[#E7E5DE]/60 align-top">
+                        {row.requirement}
+                      </td>
+                      <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top leading-relaxed">
+                        {row.questions}
+                      </td>
+                      <td className="p-3.5 text-sm text-[#566155] border-b border-[#E7E5DE]/60 align-top leading-relaxed">
+                        {row.evidence}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+
+            <div className="bg-white p-5 rounded-xl border border-[#E7E5DE] text-xs sm:text-sm text-[#566155] leading-relaxed">
+              <strong className="text-[#1A1C19] block mb-1.5">
+                Quick Reference: Inside the 9 Common Criteria (CC1–CC9)
+              </strong>
+              <p>
+                Within the mandatory Security criterion, roughly 80% of buyer
+                SOC 2 questionnaire rows concentrate on four operational series:{" "}
+                <span className="font-mono text-[#074E34]">CC6</span> (Logical
+                &amp; Physical Access, Encryption),{" "}
+                <span className="font-mono text-[#074E34]">CC7</span> (System
+                Monitoring, Vulnerability Management, Incident Response),{" "}
+                <span className="font-mono text-[#074E34]">CC8</span> (Change
+                Management), and{" "}
+                <span className="font-mono text-[#074E34]">CC9</span> (Risk
+                Mitigation &amp; Vendor Management).{" "}
+                <span className="font-mono text-[#074E34]">CC1–CC5</span> cover
+                governance, communication, risk assessments, and monitoring
+                activities.
+              </p>
+            </div>
+          </section>
+
+          {/* Section 3: What is a SOC 2 Security Questionnaire? */}
+          <section className="mb-12">
+            <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-4">
+              Why Buyers Send a SOC 2 Security Questionnaire After You Pass
             </h2>
             <p className="text-sm sm:text-base text-[#566155] leading-relaxed mb-4">
               A <strong className="text-[#1A1C19]">SOC 2 security questionnaire</strong>{" "}
               is a structured vendor risk assessment aligned to the American
               Institute of Certified Public Accountants (AICPA) Trust Services
-              Criteria. Enterprise procurement, legal, and InfoSec teams use it
-              during a <strong className="text-[#1A1C19]">SOC 2 vendor assessment</strong>{" "}
+              Criteria. Within the broader{" "}
+              <Link
+                href="/resources/enterprise-security-review-process"
+                className="text-[#28664A] font-medium underline underline-offset-2 hover:text-[#074E34]"
+              >
+                enterprise security review process
+              </Link>
+              , procurement, legal, and InfoSec teams use a{" "}
+              <strong className="text-[#1A1C19]">SOC 2 vendor assessment</strong>{" "}
               to inspect how a SaaS provider protects customer data across
               identity, infrastructure, engineering change control, and vendor
               operations.
@@ -457,7 +569,14 @@ export default function Soc2SecurityQuestionnairePage() {
                 </h3>
                 <p className="text-xs text-[#566155] leading-relaxed">
                   Procurement teams feed uniform spreadsheet columns into risk
-                  scoring rubrics—similar to{" "}
+                  scoring rubrics—such as the{" "}
+                  <Link
+                    href="/resources/templates/caiq-v4-excel-template"
+                    className="text-[#28664A] underline underline-offset-2 hover:text-[#074E34]"
+                  >
+                    CAIQ v4 Excel template
+                  </Link>
+                  ,{" "}
                   <Link
                     href="/resources/caiq-v4-guide"
                     className="text-[#28664A] underline underline-offset-2 hover:text-[#074E34]"
@@ -486,86 +605,6 @@ export default function Soc2SecurityQuestionnairePage() {
               </Link>{" "}
               for scoring rubrics and procurement red flags.
             </p>
-          </section>
-
-          {/* Section 3: SOC 2 Trust Service Criteria Mapped to Common Questions */}
-          <section className="mb-12">
-            <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-4">
-              SOC 2 Trust Service Criteria Mapped to Common Questions
-            </h2>
-            <p className="text-sm sm:text-base text-[#566155] leading-relaxed mb-6">
-              Every <strong className="text-[#1A1C19]">SOC 2 vendor assessment</strong>{" "}
-              maps back to the five AICPA Trust Services Criteria (TSC). Only{" "}
-              <strong className="text-[#1A1C19]">Security</strong> (Common
-              Criteria CC1 through CC9) is required in every SOC 2 examination;
-              the remaining four criteria are optional based on your product and
-              customer commitments:
-            </p>
-
-            <div className="overflow-x-auto border border-[#E7E5DE] rounded-xl bg-white shadow-sm mb-6">
-              <table className="w-full text-left border-collapse text-xs">
-                <thead>
-                  <tr className="bg-[#FAF9F6] border-b border-[#E7E5DE] text-[#566155]">
-                    <th className="py-3 px-3.5 font-semibold w-44">
-                      Trust Services Criterion
-                    </th>
-                    <th className="py-3 px-3.5 font-semibold w-32">
-                      Scope Status
-                    </th>
-                    <th className="py-3 px-3.5 font-semibold">
-                      Common Questionnaire Questions Asked by Buyers
-                    </th>
-                    <th className="py-3 px-3.5 font-semibold w-52">
-                      Where Evidence Lives
-                    </th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-[#E7E5DE]/70 text-[#1A1C19]">
-                  {TSC_MAPPING_ROWS.map((row) => (
-                    <tr key={row.criterion}>
-                      <td className="py-3 px-3.5 align-top">
-                        <strong className="text-[#074E34] block">
-                          {row.criterion}
-                        </strong>
-                        <span className="font-mono text-[11px] text-[#566155]">
-                          {row.codes}
-                        </span>
-                      </td>
-                      <td className="py-3 px-3.5 align-top text-[#566155]">
-                        {row.requirement}
-                      </td>
-                      <td className="py-3 px-3.5 align-top text-[#1A1C19] leading-relaxed">
-                        {row.questions}
-                      </td>
-                      <td className="py-3 px-3.5 align-top text-[#566155] leading-relaxed">
-                        {row.evidence}
-                      </td>
-                    </tr>
-                  ))}
-                </tbody>
-              </table>
-            </div>
-
-            <div className="bg-white p-5 rounded-xl border border-[#E7E5DE] text-xs text-[#566155] leading-relaxed">
-              <strong className="text-[#1A1C19] block mb-1.5">
-                Quick Reference: Inside the 9 Common Criteria (CC1–CC9)
-              </strong>
-              <p>
-                Within the mandatory Security criterion, roughly 80% of buyer
-                SOC 2 questionnaire rows concentrate on four operational series:{" "}
-                <span className="font-mono text-[#074E34]">CC6</span> (Logical
-                &amp; Physical Access, Encryption),{" "}
-                <span className="font-mono text-[#074E34]">CC7</span> (System
-                Monitoring, Vulnerability Management, Incident Response),{" "}
-                <span className="font-mono text-[#074E34]">CC8</span> (Change
-                Management), and{" "}
-                <span className="font-mono text-[#074E34]">CC9</span> (Risk
-                Mitigation &amp; Vendor Management).{" "}
-                <span className="font-mono text-[#074E34]">CC1–CC5</span> cover
-                governance, communication, risk assessments, and monitoring
-                activities.
-              </p>
-            </div>
           </section>
 
           {/* Section 4: How to Answer SOC 2 Questionnaires Using Your Audit Report */}
@@ -640,7 +679,7 @@ export default function Soc2SecurityQuestionnairePage() {
           </section>
 
           {/* Section 5: 10 Common SOC 2 Questionnaire Questions with Sample Answers */}
-          <section className="mb-12">
+          <section className="mb-10">
             <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-4">
               10 Common SOC 2 Questionnaire Questions with Sample Answers
             </h2>
@@ -650,7 +689,14 @@ export default function Soc2SecurityQuestionnairePage() {
               cite the exact Trust Services Criterion and supporting policy. Use
               these 10 templates across your next{" "}
               <strong className="text-[#1A1C19]">SOC 2 vendor assessment</strong>{" "}
-              (and explore 50 more cross-framework responses in our{" "}
+              (especially for high-scrutiny categories covered in our{" "}
+              <Link
+                href="/resources/ai-notetakers-enterprise-security-review"
+                className="text-[#28664A] font-medium underline underline-offset-2 hover:text-[#074E34]"
+              >
+                AI notetakers enterprise security review
+              </Link>{" "}
+              breakdown, or explore 50 more cross-framework responses in our{" "}
               <Link
                 href="/resources/security-questionnaire-examples"
                 className="text-[#28664A] font-medium underline underline-offset-2 hover:text-[#074E34]"
@@ -688,7 +734,247 @@ export default function Soc2SecurityQuestionnairePage() {
             </div>
           </section>
 
-          {/* Section 6: Automating SOC 2 Questionnaire Responses with AI */}
+          <ArticleVisual
+            src="/images/srr-evidence-inspector.png"
+            width={2384}
+            height={1090}
+            alt="SOC 2 Control CC6.7 paragraph extracted directly into a buyer security questionnaire row"
+            caption="Figure 2: Direct page-and-control citation extraction from an 85-page SOC 2 PDF."
+          />
+
+          {/* Section 6: Practitioner Playbook for Hard SOC 2 Questionnaire Scenarios */}
+          <section className="mb-12 space-y-8">
+            <div>
+              <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-3">
+                Practitioner Playbook: Type I Reports, Exceptions, Citations &amp; Carve-Outs
+              </h2>
+              <p className="text-sm sm:text-base text-[#566155] leading-relaxed">
+                Standard sample answers handle straightforward CC6–CC8 rows, but
+                enterprise reviewers stall deals on three specific edge cases:
+                point-in-time Type I reports or audit exceptions, lazy report
+                cross-references, and cloud subservice carve-outs. Use the exact
+                patterns below to clear procurement without back-and-forth
+                follow-ups.
+              </p>
+            </div>
+
+            {/* Angle 1: Type I & Audit Exceptions */}
+            <div className="bg-white p-6 rounded-xl border border-[#E7E5DE] shadow-sm space-y-5">
+              <h3 className="font-sans text-xl font-semibold text-[#1A1C19]">
+                1. How to Answer When You Only Have SOC 2 Type I or Have an Audit Exception
+              </h3>
+              <p className="text-xs sm:text-sm text-[#566155] leading-relaxed">
+                Procurement analysts inspect Section I (Auditor&apos;s Opinion)
+                and Section IV (Tests of Controls) on day one. Mislabeling a
+                Type I report as Type II—or writing &ldquo;No exceptions&rdquo;
+                when Section IV records a sample failure—immediately flags your
+                team as a compliance risk. Instead, provide transparent scope
+                boundaries paired with compensating operational evidence.
+              </p>
+
+              <div className="overflow-x-auto my-8 border border-[#E7E5DE] rounded-xl bg-white">
+                <table className="w-full text-left border-collapse">
+                  <thead>
+                    <tr>
+                      <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE] w-44">
+                        Dimension
+                      </th>
+                      <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                        SOC 2 Type I
+                      </th>
+                      <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                        SOC 2 Type II
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td className="p-3.5 text-sm font-medium text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                        What It Attests
+                      </td>
+                      <td className="p-3.5 text-sm text-[#566155] border-b border-[#E7E5DE]/60 align-top">
+                        Control <strong>design suitability</strong> at a single
+                        point-in-time date.
+                      </td>
+                      <td className="p-3.5 text-sm font-semibold text-[#074E34] border-b border-[#E7E5DE]/60 align-top">
+                        Design suitability plus <strong>operating effectiveness</strong>{" "}
+                        over a 3–12 month window.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td className="p-3.5 text-sm font-medium text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                        Auditor Evidence Testing
+                      </td>
+                      <td className="p-3.5 text-sm text-[#566155] border-b border-[#E7E5DE]/60 align-top">
+                        Inquiry, walkthroughs, and point-in-time configuration
+                        inspection.
+                      </td>
+                      <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                        Statistical sampling of logs, PR approvals, access
+                        reviews, and incident tickets across months.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td className="p-3.5 text-sm font-medium text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                        Procurement Reception
+                      </td>
+                      <td className="p-3.5 text-sm text-[#566155] border-b border-[#E7E5DE]/60 align-top">
+                        Accepted for pilots or mid-market deals with a
+                        contractual milestone to deliver Type II within 6–12
+                        months.
+                      </td>
+                      <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                        Gold standard for Fortune 500, fintech, and healthcare
+                        reviews; accelerates security sign-off.
+                      </td>
+                    </tr>
+                    <tr>
+                      <td className="p-3.5 text-sm font-medium text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                        Questionnaire Phrasing
+                      </td>
+                      <td className="p-3.5 text-sm text-[#566155] border-b border-[#E7E5DE]/60 align-top">
+                        State Type I attestation date explicitly, cite active
+                        Type II observation window end date, and attach live
+                        operational proof (e.g., pen test summary).
+                      </td>
+                      <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                        Cite the Type II audit period, exact TSC control IDs,
+                        test results, and attach a bridge letter if the period
+                        ended &gt;90 days ago.
+                      </td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div className="p-4 rounded-lg bg-[#FAF9F6] border border-[#E7E5DE] text-xs text-[#1A1C19] leading-relaxed">
+                  <strong className="text-[#074E34] block mb-1.5 font-mono uppercase tracking-wider text-[10px]">
+                    Compensating Language — SOC 2 Type I Only
+                  </strong>
+                  &ldquo;We hold an unqualified SOC 2 Type I report as of [Date]
+                  covering Security (CC1–CC9) with zero design exceptions
+                  (Section I, p. 3). Our 6-month SOC 2 Type II observation
+                  window runs from [Start Date] through [End Date], with final
+                  Type II issuance scheduled for [Month/Year]. To demonstrate
+                  current operating effectiveness, we attach our annual CREST
+                  penetration test attestation ([Date]) and continuous MDM/SSO
+                  compliance exports.&rdquo;
+                </div>
+                <div className="p-4 rounded-lg bg-[#FAF9F6] border border-[#E7E5DE] text-xs text-[#1A1C19] leading-relaxed">
+                  <strong className="text-[#074E34] block mb-1.5 font-mono uppercase tracking-wider text-[10px]">
+                    Compensating Language — Noted Audit Exception
+                  </strong>
+                  &ldquo;In SOC 2 Type II Section IV (CC6.2, p. 38), 1 of 25
+                  sampled employee terminations experienced a 36-hour delay in
+                  secondary SaaS token revocation (target SLA: 4 hours). No
+                  post-termination login occurred per IdP audit logs. Management
+                  remediated the gap on [Date] by enforcing SCIM automated
+                  deprovisioning across all tier-1 apps and adding a daily
+                  automated HRIS-to-IdP reconciliation alert, verified via
+                  re-testing on [Date].&rdquo;
+                </div>
+              </div>
+            </div>
+
+            {/* Angle 2: Why Buyers Reject "See Attached SOC 2 Report" */}
+            <div className="bg-white p-6 rounded-xl border border-[#E7E5DE] shadow-sm space-y-4">
+              <h3 className="font-sans text-xl font-semibold text-[#1A1C19]">
+                2. Why Buyers Reject &ldquo;See Attached SOC 2 Report&rdquo; (Cite Section IV, CC6.1, p. 34 Instead)
+              </h3>
+              <p className="text-xs sm:text-sm text-[#566155] leading-relaxed">
+                Writing &ldquo;See attached SOC 2 report&rdquo; inside a vendor
+                spreadsheet or portal is the fastest way to get a questionnaire
+                kicked back. Enterprise TPRM platforms score each row
+                individually, and InfoSec analysts reviewing 15 vendors a week
+                will not hunt through an 85-page PDF to confirm whether your
+                SSO policy covers contractors or whether key rotation is
+                automated.
+              </p>
+              <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+                <div className="p-4 rounded-lg bg-red-50/50 border border-red-200/80 text-xs leading-relaxed">
+                  <strong className="text-red-900 block mb-1 uppercase tracking-wider font-mono text-[10px]">
+                    Rejected Answer
+                  </strong>
+                  <p className="text-[#566155]">
+                    &ldquo;Yes. See attached SOC 2 Type II report.&rdquo;
+                  </p>
+                </div>
+                <div className="p-4 rounded-lg bg-[#F0F7F4] border border-[#C2DDD0] text-xs leading-relaxed">
+                  <strong className="text-[#074E34] block mb-1 uppercase tracking-wider font-mono text-[10px]">
+                    Accepted Answer (Exact Section + Page Citation)
+                  </strong>
+                  <p className="text-[#1A1C19]">
+                    &ldquo;Yes. Production cloud and Git access require SAML SSO
+                    with FIDO2/TOTP MFA and quarterly RBAC recertification
+                    (SOC 2 Type II, Section IV, CC6.1, p. 34 — tested with zero
+                    exceptions; architecture detailed in Section III, p. 16).&rdquo;
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            {/* Angle 3: Handling Subservice Organization Carve-Outs */}
+            <div className="bg-white p-6 rounded-xl border border-[#E7E5DE] shadow-sm space-y-4">
+              <h3 className="font-sans text-xl font-semibold text-[#1A1C19]">
+                3. Handling Subservice Organization Carve-Outs (AWS/GCP Inclusive vs. Carve-Out Method in Section III)
+              </h3>
+              <p className="text-xs sm:text-sm text-[#566155] leading-relaxed">
+                Almost every SaaS SOC 2 report uses the{" "}
+                <strong className="text-[#1A1C19]">carve-out method</strong>{" "}
+                rather than the{" "}
+                <strong className="text-[#1A1C19]">inclusive method</strong> in
+                Section III (Description of the System) for cloud infrastructure
+                providers like AWS, GCP, or Azure. Under the carve-out method,
+                your CPA firm excludes the cloud provider&apos;s physical data
+                center, environmental, and hypervisor controls from your audit
+                opinion and lists{" "}
+                <strong className="text-[#1A1C19]">
+                  Complementary Subservice Organization Controls (CSOCs)
+                </strong>{" "}
+                alongside{" "}
+                <strong className="text-[#1A1C19]">
+                  Complementary User Entity Controls (CUECs)
+                </strong>{" "}
+                expected of your customers.
+              </p>
+              <div className="p-4 rounded-lg bg-[#FAF9F6] border border-[#E7E5DE] text-xs text-[#1A1C19] leading-relaxed space-y-2">
+                <strong className="text-[#074E34] block uppercase tracking-wider font-mono text-[10px]">
+                  How to Phrase Carve-Out Questions (Physical Security &amp; Hosting)
+                </strong>
+                <p>
+                  Never answer &ldquo;N/A&rdquo; to physical security or data
+                  center questions on a{" "}
+                  <strong className="text-[#1A1C19]">SOC 2 security questionnaire</strong>.
+                  Instead, state clearly:
+                </p>
+                <p className="italic text-[#566155]">
+                  &ldquo;All production workloads run on AWS in us-east-1 and
+                  eu-west-1. Per SOC 2 Type II Section III (Subservice
+                  Organizations, p. 12), AWS physical and environmental controls
+                  are addressed via the carve-out method and verified annually
+                  against AWS&apos;s own SOC 2 Type II and ISO 27001 reports
+                  under our CC9.2 vendor risk program (Section IV, p. 62).
+                  Logical encryption, IAM, and network segmentation remain
+                  within our direct SOC 2 boundary (CC6.1–CC6.7).&rdquo;
+                </p>
+              </div>
+              <p className="text-xs sm:text-sm text-[#566155] leading-relaxed">
+                If your buyer also requests cloud shared-responsibility mapping
+                in spreadsheet form, pair your SOC 2 answer pack with our{" "}
+                <Link
+                  href="/resources/templates/caiq-v4-excel-template"
+                  className="text-[#28664A] font-medium underline underline-offset-2 hover:text-[#074E34]"
+                >
+                  CAIQ v4 Excel template
+                </Link>{" "}
+                so cloud-layer and application-layer responsibilities are
+                explicitly separated.
+              </p>
+            </div>
+          </section>
+
+          {/* Section 7: Automating SOC 2 Questionnaire Responses with AI */}
           <section className="bg-[#EBF3EF]/50 rounded-xl border border-[#C2DDD0] p-6 sm:p-8 mb-12 space-y-5">
             <h2 className="font-sans text-2xl font-semibold text-[#074E34] flex items-center gap-2">
               <Cpu className="w-6 h-6 text-[#28664A]" />
@@ -759,110 +1045,6 @@ export default function Soc2SecurityQuestionnairePage() {
               </Link>{" "}
               to preserve workbook formulas and attach exact page-level citations.
             </p>
-          </section>
-
-          {/* Section 7: SOC 2 Type I vs Type II: Impact on Questionnaire Responses */}
-          <section className="mb-12">
-            <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-4">
-              SOC 2 Type I vs Type II: Impact on Questionnaire Responses
-            </h2>
-            <p className="text-sm sm:text-base text-[#566155] leading-relaxed mb-6">
-              Whether you hold a SOC 2 Type I or Type II report fundamentally
-              changes how you phrase answers on a{" "}
-              <strong className="text-[#1A1C19]">SOC 2 security questionnaire</strong>{" "}
-              and how enterprise buyers evaluate residual risk:
-            </p>
-
-            <div className="overflow-x-auto border border-[#E7E5DE] rounded-xl bg-white shadow-sm mb-6">
-              <table className="w-full text-left border-collapse text-xs">
-                <thead>
-                  <tr className="bg-[#FAF9F6] border-b border-[#E7E5DE] text-[#566155]">
-                    <th className="py-3 px-3.5 font-semibold w-40">
-                      Dimension
-                    </th>
-                    <th className="py-3 px-3.5 font-semibold">
-                      SOC 2 Type I
-                    </th>
-                    <th className="py-3 px-3.5 font-semibold text-[#074E34]">
-                      SOC 2 Type II
-                    </th>
-                  </tr>
-                </thead>
-                <tbody className="divide-y divide-[#E7E5DE]/70 text-[#1A1C19]">
-                  <tr>
-                    <td className="py-3 px-3.5 font-medium">What It Attests</td>
-                    <td className="py-3 px-3.5 text-[#566155]">
-                      Control <strong>design suitability</strong> at a single
-                      point-in-time date.
-                    </td>
-                    <td className="py-3 px-3.5 font-semibold text-[#074E34]">
-                      Design suitability plus <strong>operating effectiveness</strong>{" "}
-                      over a 3–12 month window.
-                    </td>
-                  </tr>
-                  <tr>
-                    <td className="py-3 px-3.5 font-medium">
-                      Auditor Evidence Testing
-                    </td>
-                    <td className="py-3 px-3.5 text-[#566155]">
-                      Inquiry, walkthroughs, and point-in-time configuration
-                      inspection.
-                    </td>
-                    <td className="py-3 px-3.5 text-[#1A1C19]">
-                      Statistical sampling of logs, PR approvals, access
-                      reviews, and incident tickets across months.
-                    </td>
-                  </tr>
-                  <tr>
-                    <td className="py-3 px-3.5 font-medium">
-                      Enterprise Procurement Reception
-                    </td>
-                    <td className="py-3 px-3.5 text-[#566155]">
-                      Often accepted for pilots or mid-market deals with a
-                      contractual milestone to deliver Type II within 6–12
-                      months.
-                    </td>
-                    <td className="py-3 px-3.5 text-[#1A1C19]">
-                      Gold standard for Fortune 500, fintech, and healthcare
-                      reviews; accelerates security sign-off.
-                    </td>
-                  </tr>
-                  <tr>
-                    <td className="py-3 px-3.5 font-medium">
-                      How to Phrase Questionnaire Answers
-                    </td>
-                    <td className="py-3 px-3.5 text-[#566155]">
-                      State Type I attestation date explicitly, link to active
-                      Type II observation period end date, and attach live
-                      operational proof (e.g., pen test summary).
-                    </td>
-                    <td className="py-3 px-3.5 text-[#1A1C19]">
-                      Cite the Type II audit period, exact TSC control IDs,
-                      zero-exception results, and attach a bridge letter if the
-                      period ended &gt;90 days ago.
-                    </td>
-                  </tr>
-                </tbody>
-              </table>
-            </div>
-
-            <div className="bg-white p-5 rounded-xl border border-[#E7E5DE] flex items-start gap-3">
-              <FileCheck2 className="w-5 h-5 text-[#28664A] shrink-0 mt-0.5" />
-              <div className="text-xs sm:text-sm text-[#566155] leading-relaxed">
-                <strong className="text-[#1A1C19] block mb-1">
-                  Never misrepresent Type I as Type II on a vendor assessment
-                </strong>
-                Procurement analysts check Section I of your attached report on
-                day one. If you currently hold a Type I report or are inside your
-                3–6 month Type II observation window, state:{" "}
-                <em>
-                  &ldquo;SOC 2 Type I completed on [Date] with zero exceptions;
-                  SOC 2 Type II observation window runs through [Date] with
-                  final report expected [Month].&rdquo;
-                </em>{" "}
-                Transparent timelines build immediate auditor trust.
-              </div>
-            </div>
           </section>
 
           {/* Section 8: FAQs */}

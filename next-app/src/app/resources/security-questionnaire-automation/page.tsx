@@ -3,36 +3,34 @@ import Link from "@/components/Link";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { InlineCta } from "@/components/InlineCta";
+import { ArticleVisual } from "@/components/ArticleVisual";
 import {
   FileSpreadsheet,
   ShieldCheck,
   CheckCircle2,
-  Clock,
-  ArrowRight,
   Database,
-  Cpu,
-  Layers,
   AlertTriangle,
   Lock,
-  Workflow,
   HelpCircle,
-  TrendingDown,
   BarChart3,
   XCircle,
   ListChecks,
+  Layers,
+  GitBranch,
+  Wrench,
 } from "lucide-react";
 
 export const metadata: Metadata = {
   title: "Security Questionnaire Automation: 90% Faster [2026]",
   description:
-    "A practitioner's guide to security questionnaire automation: before/after time breakdowns, a 10-point tool evaluation checklist, common mistakes to avoid, and how grounded citation engines work.",
+    "Cut security review time by 90% with security questionnaire automation. See before/after benchmarks, a 10-point tool checklist, and citation rules.",
   alternates: {
     canonical: "/resources/security-questionnaire-automation",
   },
   openGraph: {
-    title: "Security Questionnaire Automation: Practitioner's Guide to Cutting Response Time by 90% (2026)",
+    title: "Security Questionnaire Automation: 90% Faster [2026]",
     description:
-      "A complete technical guide to automating enterprise vendor security assessments, CAIQ workbooks, and custom RFPs using grounded evidence citations.",
+      "Cut security review time by 90% with security questionnaire automation. See before/after benchmarks, a 10-point tool checklist, and citation rules.",
     url: "https://securityreviewready.com/resources/security-questionnaire-automation",
     siteName: "Security Review Ready",
     type: "article",
@@ -58,7 +56,7 @@ const breadcrumbSchema = {
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "Security Questionnaire Automation Guide",
+      "name": "Security Questionnaire Automation: 90% Faster [2026]",
       "item": "https://securityreviewready.com/resources/security-questionnaire-automation",
     },
   ],
@@ -67,12 +65,12 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  "headline": "Security Questionnaire Automation: Practitioner's Guide to Cutting Response Time by 90% (2026)",
+  "headline": "Security Questionnaire Automation: 90% Faster [2026]",
   "description":
-    "A practitioner's guide to security questionnaire automation covering before/after time breakdowns, a 10-point evaluation checklist, common mistakes, and how grounded citation engines work.",
+    "Cut security review time by 90% with security questionnaire automation. See before/after benchmarks, a 10-point tool checklist, and citation rules.",
   "author": {
-    "@type": "Organization",
-    "name": "Security Review Ready",
+    "@type": "Person",
+    "name": "Security Review Ready Team",
     "url": "https://securityreviewready.com",
   },
   "publisher": {
@@ -84,7 +82,7 @@ const articleSchema = {
     },
   },
   "datePublished": "2026-10-31",
-  "dateModified": "2026-11-08",
+  "dateModified": "2026-12-06",
 };
 
 const faqSchema = {
@@ -168,23 +166,27 @@ export default function SecurityQuestionnaireAutomationPage() {
 
           {/* Article Header */}
           <header className="border-b border-[#E7E5DE] pb-8 mb-10">
-            <div className="flex items-center gap-3 text-xs font-mono text-[#566155] mb-3">
+            <div className="flex flex-wrap items-center gap-3 text-xs font-mono text-[#566155] mb-3">
               <span className="px-2.5 py-0.5 rounded bg-[#EBF3EF] text-[#074E34] font-medium">
                 Technical Playbook
               </span>
-              <span>Updated November 2026</span>
-              <span>14 min read</span>
+              <span>By Security Review Ready Team</span>
+              <span>Updated December 2026</span>
+              <span>15 min read</span>
             </div>
             <h1 className="font-sans text-3xl sm:text-4xl lg:text-[44px] font-semibold tracking-tight text-[#1A1C19] leading-tight">
               Security Questionnaire Automation: Practitioner&apos;s Guide to Cutting Response Time by 90% (2026)
             </h1>
-            <p className="mt-4 text-base sm:text-lg text-[#566155] leading-relaxed">
-              What automation actually does (and what it does not), a realistic before/after time breakdown, a 10-point tool evaluation checklist, and 5 common mistakes that create liability instead of efficiency.
+            <p className="mt-4 text-base sm:text-lg text-[#1A1C19] leading-relaxed">
+              Security questionnaire automation uses retrieval-grounded AI to ingest your verified compliance documents (SOC 2 Type II reports, ISO 27001 certificates, security policies, and trust centers), map incoming buyer questions to matching controls, and draft cited responses in minutes instead of weeks—cutting manual engineering time by up to 90%.
+            </p>
+            <p className="mt-3 text-base sm:text-lg text-[#566155] leading-relaxed">
+              Effective automation handles 80–90% of repetitive compliance matching and Excel formatting while keeping human reviewers in control of final sign-off. Without strict document grounding and gap detection, generic automation simply generates compliance risk faster.
             </p>
           </header>
 
           {/* Key Metrics Callout */}
-          <section className="bg-white p-6 rounded-xl border border-[#E7E5DE] mb-12 shadow-sm">
+          <section className="bg-white p-6 rounded-xl border border-[#E7E5DE] mb-8 shadow-sm">
             <h2 className="font-sans text-lg font-semibold text-[#1A1C19] mb-4 flex items-center gap-2">
               <BarChart3 className="w-5 h-5 text-[#28664A]" />
               The Hidden Cost of Manual Questionnaire Completion
@@ -210,6 +212,14 @@ export default function SecurityQuestionnaireAutomationPage() {
               </div>
             </div>
           </section>
+
+          <ArticleVisual
+            src="/images/srr-parallel-pipeline.png"
+            width={2384}
+            height={1458}
+            alt="Security Review Ready live parallel pipeline UI routing 5 compliance silos into 4 concurrent buyer questionnaires"
+            caption="Figure 1: Live parallel retrieval pipeline processing multiple buyer spreadsheets simultaneously with evidence anchoring."
+          />
 
           {/* Section: What Automation Does and Does Not Do */}
           <section className="space-y-6 text-[#1A1C19] mb-12">
@@ -273,48 +283,111 @@ export default function SecurityQuestionnaireAutomationPage() {
               Before vs. After: Realistic Time Breakdown
             </h2>
             <p className="text-sm sm:text-base leading-relaxed text-[#566155]">
-              These figures reflect a typical 150 to 250-question enterprise vendor risk assessment. Your actual numbers will vary based on documentation maturity and questionnaire complexity, but the ratios are consistent across teams we work with.
+              These figures reflect a typical 150 to 250-question enterprise vendor risk assessment (such as a CAIQ v4 or <Link href="/resources/templates/sig-lite-questionnaire-spreadsheet" className="text-[#28664A] underline underline-offset-2 hover:text-[#074E34] transition-colors">SIG Lite workbook</Link>). Your actual numbers will vary based on documentation maturity and workbook complexity, but the ratios hold across B2B engineering teams.
             </p>
 
-            <div className="overflow-x-auto rounded-xl border border-[#E7E5DE] shadow-sm">
-              <table className="w-full text-sm bg-white">
+            <div className="overflow-x-auto my-8 border border-[#E7E5DE] rounded-xl bg-white">
+              <table className="w-full border-collapse">
                 <thead>
-                  <tr className="border-b border-[#E7E5DE] bg-[#FAF9F6]">
-                    <th className="text-left px-5 py-3 font-semibold text-[#1A1C19] font-sans">Step</th>
-                    <th className="text-center px-5 py-3 font-semibold text-[#BA1A1A] font-sans whitespace-nowrap">Before (Manual)</th>
-                    <th className="text-center px-5 py-3 font-semibold text-[#28664A] font-sans whitespace-nowrap">After (Automated)</th>
+                  <tr>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      Phase
+                    </th>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      Manual Process: 18-35 hrs
+                    </th>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      Grounded Automation: 1.5-3 hrs
+                    </th>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      Time Saved
+                    </th>
                   </tr>
                 </thead>
-                <tbody className="divide-y divide-[#E7E5DE]">
+                <tbody>
                   <tr className="hover:bg-[#FAF9F6] transition-colors">
-                    <td className="px-5 py-4 text-[#1A1C19] font-medium">Receiving and parsing the spreadsheet</td>
-                    <td className="px-5 py-4 text-center text-[#566155]">2 to 3 hours</td>
-                    <td className="px-5 py-4 text-center text-[#28664A] font-medium">10 minutes</td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top font-medium">
+                      1. Workbook intake &amp; schema parsing
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      2–3 hrs (manual tab &amp; column triage)
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      5–10 min (automated cell detection)
+                    </td>
+                    <td className="p-3.5 text-sm text-[#074E34] border-b border-[#E7E5DE]/60 align-top font-semibold">
+                      ~94%
+                    </td>
                   </tr>
                   <tr className="hover:bg-[#FAF9F6] transition-colors">
-                    <td className="px-5 py-4 text-[#1A1C19] font-medium">Mapping questions to your documentation</td>
-                    <td className="px-5 py-4 text-center text-[#566155]">8 to 15 hours</td>
-                    <td className="px-5 py-4 text-center text-[#28664A] font-medium">Automated</td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top font-medium">
+                      2. Evidence hunting across SOC 2, ISO &amp; policies
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      8–15 hrs (searching PDFs, Slack, Notion)
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      10–15 min (vector retrieval + page citations)
+                    </td>
+                    <td className="p-3.5 text-sm text-[#074E34] border-b border-[#E7E5DE]/60 align-top font-semibold">
+                      ~98%
+                    </td>
                   </tr>
                   <tr className="hover:bg-[#FAF9F6] transition-colors">
-                    <td className="px-5 py-4 text-[#1A1C19] font-medium">Drafting initial answers</td>
-                    <td className="px-5 py-4 text-center text-[#566155]">6 to 12 hours</td>
-                    <td className="px-5 py-4 text-center text-[#28664A] font-medium">Automated with citations</td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top font-medium">
+                      3. Drafting control responses &amp; dropdown mapping
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      5–10 hrs (writing prose &amp; picklists)
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      15–20 min (cited draft + gap flags)
+                    </td>
+                    <td className="p-3.5 text-sm text-[#074E34] border-b border-[#E7E5DE]/60 align-top font-semibold">
+                      ~96%
+                    </td>
                   </tr>
                   <tr className="hover:bg-[#FAF9F6] transition-colors">
-                    <td className="px-5 py-4 text-[#1A1C19] font-medium">Internal review and approval</td>
-                    <td className="px-5 py-4 text-center text-[#566155]">4 to 8 hours</td>
-                    <td className="px-5 py-4 text-center text-[#28664A] font-medium">30 to 60 minutes</td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top font-medium">
+                      4. Security engineering verification &amp; gap fixes
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      2–5 hrs (SME escalations &amp; re-checks)
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      45–90 min (split-view quote review)
+                    </td>
+                    <td className="p-3.5 text-sm text-[#074E34] border-b border-[#E7E5DE]/60 align-top font-semibold">
+                      ~70%
+                    </td>
                   </tr>
                   <tr className="hover:bg-[#FAF9F6] transition-colors">
-                    <td className="px-5 py-4 text-[#1A1C19] font-medium">Re-exporting to native Excel format</td>
-                    <td className="px-5 py-4 text-center text-[#566155]">1 to 2 hours</td>
-                    <td className="px-5 py-4 text-center text-[#28664A] font-medium">1 click</td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top font-medium">
+                      5. Native Excel export &amp; formula validation
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      1–2 hrs (re-formatting broken sheets)
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      5–15 min (1-click in-place cell write)
+                    </td>
+                    <td className="p-3.5 text-sm text-[#074E34] border-b border-[#E7E5DE]/60 align-top font-semibold">
+                      ~90%
+                    </td>
                   </tr>
-                  <tr className="bg-[#FAF9F6] border-t-2 border-[#E7E5DE]">
-                    <td className="px-5 py-4 text-[#1A1C19] font-semibold">Total elapsed calendar time</td>
-                    <td className="px-5 py-4 text-center text-[#BA1A1A] font-semibold">2 to 3 weeks</td>
-                    <td className="px-5 py-4 text-center text-[#28664A] font-semibold">Under 24 hours</td>
+                  <tr className="bg-[#FAF9F6]">
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top font-semibold">
+                      Total engineering effort
+                    </td>
+                    <td className="p-3.5 text-sm text-[#BA1A1A] border-b border-[#E7E5DE]/60 align-top font-semibold">
+                      18–35 hrs (2–3 weeks elapsed)
+                    </td>
+                    <td className="p-3.5 text-sm text-[#074E34] border-b border-[#E7E5DE]/60 align-top font-semibold">
+                      1.5–3 hrs (under 24 hrs elapsed)
+                    </td>
+                    <td className="p-3.5 text-sm text-[#074E34] border-b border-[#E7E5DE]/60 align-top font-semibold">
+                      ~90% saved
+                    </td>
                   </tr>
                 </tbody>
               </table>
@@ -458,6 +531,67 @@ export default function SecurityQuestionnaireAutomationPage() {
                 <p className="text-xs text-[#566155] leading-relaxed">
                   Your sensitive security policies, architecture diagrams, and audit findings remain completely isolated in tenant-specific storage. Proprietary data is never shared or used to train third-party public AI models.
                 </p>
+              </div>
+            </div>
+
+            <ArticleVisual
+              src="/images/rag-vs-llm-citation-flow.svg"
+              width={1040}
+              height={440}
+              alt="Flowchart comparing ungrounded LLM hallucination vs source-cited human approval workflow"
+              caption="Figure 2: Three failure modes avoided by closed-world citation indexing and human-in-the-loop sign-off."
+            />
+          </section>
+
+          {/* Section 3B: Three Production Realities Most Vendors Ignore */}
+          <section className="space-y-6 text-[#1A1C19] mb-12">
+            <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] tracking-tight">
+              Three Engineering Realities That Determine Automation ROI
+            </h2>
+            <p className="text-sm sm:text-base leading-relaxed text-[#566155]">
+              Demos look identical when evaluating five short questions. In production, whether your team actually saves 90% of its engineering time—or abandons the tool after two quarters—comes down to three operational failure points.
+            </p>
+
+            <div className="space-y-5">
+              <div className="p-6 rounded-xl bg-white border border-[#E7E5DE] shadow-sm">
+                <h3 className="font-sans text-base font-semibold text-[#1A1C19] mb-2 flex items-center gap-2">
+                  <Layers className="w-5 h-5 text-[#28664A] shrink-0" />
+                  1. The Day-1 Maintenance Tax: Document-First Indexing vs. Q&amp;A Pair Decay
+                </h3>
+                <p className="text-xs sm:text-sm text-[#566155] leading-relaxed">
+                  Legacy RFP platforms impose a steep Day-1 maintenance tax: your security team has to manually curate, deduplicate, and tag 500–1,500 canonical Q&amp;A pairs before the tool can autofill a single sheet—typically 30+ hours of upfront cleanup. Worse, those static Q&amp;A pairs decay within 6 months as subprocessors change, SOC 2 bridge letters roll over, and encryption policies update. Document-first indexing eliminates that tax: you upload raw source artifacts (your SOC 2 Type II report, ISO 27001 Annex A controls, and live policies) once, and every answer is synthesized directly from current primary evidence with page-level citations.
+                </p>
+              </div>
+
+              <div className="p-6 rounded-xl bg-white border border-[#E7E5DE] shadow-sm">
+                <h3 className="font-sans text-base font-semibold text-[#1A1C19] mb-2 flex items-center gap-2">
+                  <Wrench className="w-5 h-5 text-[#28664A] shrink-0" />
+                  2. Multi-Tab Excel Macro Breakage (IF/VLOOKUP &amp; Locked Dropdowns)
+                </h3>
+                <p className="text-xs sm:text-sm text-[#566155] leading-relaxed">
+                  Enterprise procurement workbooks—especially customized <Link href="/resources/templates/sig-lite-questionnaire-spreadsheet" className="text-[#28664A] underline underline-offset-2 hover:text-[#074E34] transition-colors">SIG Lite spreadsheets</Link> and financial-services VRM templates—are rarely flat CSVs. They rely on multi-tab <code className="text-xs font-mono bg-[#FAF9F6] px-1.5 py-0.5 rounded border border-[#E7E5DE]">IF</code>/<code className="text-xs font-mono bg-[#FAF9F6] px-1.5 py-0.5 rounded border border-[#E7E5DE]">VLOOKUP</code> risk-scoring formulas, hidden metadata columns, and restricted data-validation dropdowns (<code className="text-xs font-mono bg-[#FAF9F6] px-1.5 py-0.5 rounded border border-[#E7E5DE]">Yes / No / N/A / Compensating Control</code>). Exporting through generic CSV parsers strips formulas, breaks conditional scoring tabs, or writes prose into a strict picklist cell—causing the buyer&apos;s intake macro to reject your file. Production automation must parse the OOXML workbook AST in place and write strictly to unlocked target answer cells.
+                </p>
+              </div>
+
+              <div className="p-6 rounded-xl bg-[#EBF3EF]/40 border border-[#C2DDD0] shadow-sm">
+                <h3 className="font-sans text-base font-semibold text-[#074E34] mb-2 flex items-center gap-2">
+                  <GitBranch className="w-5 h-5 text-[#28664A] shrink-0" />
+                  3. The 3-Path Triage Rubric: Automate vs. Deflect vs. Answer Honestly by Deal ACV
+                </h3>
+                <p className="text-xs sm:text-sm text-[#1A1C19] leading-relaxed mb-3">
+                  Not every inbound spreadsheet deserves full custom engineering review. Pair automation with a clear ACV-based triage rubric so sales and security teams focus effort where it closes revenue—a workflow we break down further in our guide on how to <Link href="/resources/speed-up-security-reviews" className="text-[#074E34] underline underline-offset-2 font-medium hover:text-[#28664A]">speed up security reviews from weeks to under 24 hours</Link>:
+                </p>
+                <ul className="space-y-2 text-xs sm:text-sm text-[#1A1C19]">
+                  <li>
+                    <strong>Deflect (&lt; $15k ACV):</strong> Send your Trust Center, latest SOC 2 Type II report, and pre-completed CAIQ v4 / SIG Lite packet instead of staffing a custom 200-row workbook.
+                  </li>
+                  <li>
+                    <strong>Automate ($15k–$75k ACV):</strong> Run grounded document retrieval to pre-fill 85–90% of the buyer&apos;s spreadsheet with page citations, then spend 30–60 minutes on human verification.
+                  </li>
+                  <li>
+                    <strong>Answer Honestly with Compensating Controls (&gt; $75k ACV or flagged gaps):</strong> Whenever the engine flags missing evidence or an unsupported control, never bluff—document the exact compensating control, risk mitigation, and roadmap timeline for the buyer&apos;s CISO team.
+                  </li>
+                </ul>
               </div>
             </div>
           </section>
@@ -744,15 +878,6 @@ export default function SecurityQuestionnaireAutomationPage() {
                 </h3>
                 <p className="text-xs text-[#566155] leading-relaxed">
                   No. The goal is not to eliminate human oversight, but to eliminate manual clerical work. Human reviewers transition from writing answers from scratch to acting as authorizers, validating verified citations in a fraction of the time.
-                </p>
-              </div>
-
-              <div className="border-b border-[#E7E5DE]/60 pb-5">
-                <h3 className="font-semibold text-[#1A1C19] mb-2">
-                  Can we automate questionnaires without a completed SOC 2 Type II report?
-                </h3>
-                <p className="text-xs text-[#566155] leading-relaxed">
-                  Yes. You can index internal information security policies, ISO 27001 documentation, penetration testing summary letters, privacy policies, and live trust center URLs. The engine utilizes whatever verified evidence you provide.
                 </p>
               </div>
 

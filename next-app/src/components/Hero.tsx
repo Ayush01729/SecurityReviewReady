@@ -71,19 +71,17 @@ export function Hero() {
     <section className="pt-28 pb-12 md:pt-36 md:pb-16 overflow-hidden">
       <div className="max-w-[1240px] mx-auto px-6">
         <div className="max-w-3xl flex flex-col items-start gap-5">
-          {/* Main Title — keyword-first for SEO, emotional hook as subtitle */}
+          {/* Main Title — keyword-first for SEO & exact category definition */}
           <h1 className="font-sans text-[36px] sm:text-[46px] md:text-[56px] leading-[1.12] font-medium text-[#1A1C19] tracking-[-0.03em]">
             Security Questionnaire Automation for B2B&nbsp;SaaS
           </h1>
 
-          <p className="font-sans text-[22px] sm:text-[26px] leading-[1.3] font-medium text-[#1A1C19] -mt-1">
-            Questionnaires shouldn&apos;t slow down a deal.
+          <p className="font-sans text-[20px] sm:text-[23px] leading-[1.35] font-medium text-[#1A1C19] -mt-1">
+            Security Review Ready is security questionnaire automation software that drafts page-cited answers for CAIQ, SIG, DDQ, and custom Excel sheets from your SOC 2 reports and policies for B2B SaaS teams and fractional CISOs.
           </p>
 
-          <p className="font-sans text-[17px] sm:text-[19px] leading-[1.58] text-[#566155] max-w-2xl">
-            Feed in your security documentation once. Our engine ingests policies, live
-            trust center URLs, and SOC 2 audits to continuously fill customer questionnaires for
-            all enterprise buyers.
+          <p className="font-sans text-[16px] sm:text-[18px] leading-[1.58] text-[#566155] max-w-2xl">
+            Built for engineering, sales engineering, and vCISO teams clearing inbound enterprise assessments with 1-click human sign-off—not continuous GRC monitoring (use Vanta/Drata) or external attack surface scanning (use Panorays).
           </p>
 
           {/* Action Area: Unified Input + Secondary Discovery Link */}

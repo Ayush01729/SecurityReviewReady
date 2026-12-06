@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 375" width="1040" height="375" role="img">
+  <defs>
+    <style>
+      .title { font: 600 18px system-ui, -apple-system, sans-serif; fill: #1A1C19; }
+      .sub { font: 500 13px system-ui, -apple-system, sans-serif; fill: #566155; }
+      .box-title { font: 600 14px system-ui, -apple-system, sans-serif; fill: #1A1C19; }
+      .box-text { font: 400 12px system-ui, -apple-system, sans-serif; fill: #566155; }
+      .mono { font: 600 11px ui-monospace, SFMono-Regular, monospace; fill: #074E34; }
+      .mono-red { font: 600 11px ui-monospace, SFMono-Regular, monospace; fill: #BA1A1A; }
+      .white { font: 600 13px system-ui, -apple-system, sans-serif; fill: #FFFFFF; }
+    </style>
+  </defs>
+  <rect width="1040" height="375" rx="16" fill="#FAF9F6" stroke="#E7E5DE" stroke-width="2"/>
+  
+  <text x="36" y="42" class="title">SaaS Cloud Security Questionnaire: Citing Shared Responsibility Correctly</text>
+  <text x="36" y="64" class="sub">Do not answer "N/A" for Datacenter Physical Security — cite Cloud Provider (AWS/GCP) + Your App Controls</text>
+
+  <rect x="36" y="96" width="468" height="250" rx="12" fill="#FFFFFF" stroke="#E7E5DE"/>
+  <text x="58" y="126" class="mono">CLOUD PROVIDER INHERITED (AWS / GCP / AZURE)</text>
+  <text x="58" y="150" class="box-title">Physical Datacenter &amp; Hypervisor Layer</text>
+  <text x="58" y="180" class="box-text">• Biometric datacenter badges, CCTV, power/HVAC</text>
+  <text x="58" y="204" class="box-text">• Hardware destruction (NIST SP 800-88)</text>
+  <text x="58" y="228" class="box-text">• Physical network perimeter &amp; DDoS edge</text>
+  <rect x="58" y="256" width="424" height="66" rx="8" fill="#EBF3EF"/>
+  <text x="74" y="282" class="mono">PROPER CITATION TO WRITE:</text>
+  <text x="74" y="302" class="box-text">"Inherited via AWS (SOC 2 Type II / ISO 27001); SOC 2 § III Carve-out"</text>
+
+  <rect x="536" y="96" width="468" height="250" rx="12" fill="#F0F7F4" stroke="#28664A" stroke-width="1.8"/>
+  <text x="558" y="126" class="mono">SAAS VENDOR OWNED (YOUR RESPONSIBILITY)</text>
+  <text x="558" y="150" class="box-title">Tenant Isolation, KMS, IAM &amp; AppSec</text>
+  <text x="558" y="180" class="box-text">• Multi-tenant logical DB isolation (RLS / tenant_id)</text>
+  <text x="558" y="204" class="box-text">• Encryption keys (AWS KMS AES-256) &amp; TLS 1.3</text>
+  <text x="558" y="228" class="box-text">• Annual gray-box pen test &amp; WebAuthn production IAM</text>
+  <rect x="558" y="256" width="424" height="66" rx="8" fill="#28664A"/>
+  <text x="574" y="282" class="white">PROPER CITATION TO WRITE:</text>
+  <text x="574" y="302" style="font:400 12px system-ui,sans-serif;fill:#EBF3EF">"SOC 2 CC6.1–CC6.7 + InfoSec Policy §4.2 + Annual Pen Test Letter"</text>
+
+</svg>

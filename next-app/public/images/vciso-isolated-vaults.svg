@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 380" width="1040" height="380" role="img">
+  <defs>
+    <style>
+      .title { font: 600 18px system-ui, -apple-system, sans-serif; fill: #1A1C19; }
+      .sub { font: 500 13px system-ui, -apple-system, sans-serif; fill: #566155; }
+      .box-title { font: 600 14px system-ui, -apple-system, sans-serif; fill: #1A1C19; }
+      .box-text { font: 400 12px system-ui, -apple-system, sans-serif; fill: #566155; }
+      .mono { font: 600 11px ui-monospace, SFMono-Regular, monospace; fill: #074E34; }
+      .mono-red { font: 600 11px ui-monospace, SFMono-Regular, monospace; fill: #BA1A1A; }
+      .white { font: 600 13px system-ui, -apple-system, sans-serif; fill: #FFFFFF; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#28664A"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#BA1A1A"/>
+    </marker>
+  </defs>
+  <rect width="1040" height="380" rx="16" fill="#FAF9F6" stroke="#E7E5DE" stroke-width="2"/>
+  
+  <text x="36" y="42" class="title">vCISO Multi-Client Workspace Architecture: Zero Cross-Tenant Leakage</text>
+  <text x="36" y="64" class="sub">Each advisory client gets a cryptographically isolated evidence vault with dedicated AES-256 KMS boundaries</text>
+
+  <rect x="36" y="96" width="306" height="260" rx="12" fill="#FFFFFF" stroke="#28664A" stroke-width="1.5"/>
+  <text x="56" y="124" class="mono">CLIENT A VAULT (FINTECH)</text>
+  <text x="56" y="148" class="box-title">AWS KMS + SOC 2 + PCI-DSS</text>
+  <text x="56" y="176" class="box-text">• Isolated vector &amp; keyword index</text>
+  <text x="56" y="198" class="box-text">• Client-specific pen test report</text>
+  <text x="56" y="220" class="box-text">• Answers bank SIG Core sheets</text>
+  <rect x="56" y="254" width="266" height="80" rx="8" fill="#EBF3EF"/>
+  <text x="70" y="280" class="mono">BOUNDARY ENFORCED:</text>
+  <text x="70" y="302" class="box-text">Only Client A PDFs retrieved</text>
+  <text x="70" y="320" class="box-text">Zero cross-client prompt mixing</text>
+
+  <rect x="367" y="96" width="306" height="260" rx="12" fill="#FFFFFF" stroke="#28664A" stroke-width="1.5"/>
+  <text x="387" y="124" class="mono">CLIENT B VAULT (HEALTHTECH)</text>
+  <text x="387" y="148" class="box-title">GCP IAM + HIPAA BAA + SOC 2</text>
+  <text x="387" y="176" class="box-text">• Dedicated PHI handling policies</text>
+  <text x="387" y="198" class="box-text">• Customer-specific breach SLAs</text>
+  <text x="387" y="220" class="box-text">• Answers hospital DDQ forms</text>
+  <rect x="387" y="254" width="266" height="80" rx="8" fill="#EBF3EF"/>
+  <text x="401" y="280" class="mono">CAPACITY GAIN:</text>
+  <text x="401" y="302" class="box-text">Manual: 3–4 clients max / vCISO</text>
+  <text x="401" y="320" class="box-text">Isolated Vaults: 10–15 clients</text>
+
+  <rect x="698" y="96" width="306" height="260" rx="12" fill="#FFFFFF" stroke="#28664A" stroke-width="1.5"/>
+  <text x="718" y="124" class="mono">CLIENT C VAULT (B2B AI SAAS)</text>
+  <text x="718" y="148" class="box-title">Azure + ISO 27001 + Zero-Train DPA</text>
+  <text x="718" y="176" class="box-text">• Dedicated LLM sub-processor list</text>
+  <text x="718" y="198" class="box-text">• CAIQ v4 + custom RFP responses</text>
+  <text x="718" y="220" class="box-text">• 1-click executive vCISO approval</text>
+  <rect x="718" y="254" width="266" height="80" rx="8" fill="#28664A"/>
+  <text x="732" y="280" style="font:600 11px ui-monospace,monospace;fill:#DAE6D6">MARGIN PROTECTED:</text>
+  <text x="732" y="302" style="font:400 12px system-ui,sans-serif;fill:#FFFFFF">15 hrs/review -> 45 min verify</text>
+  <text x="732" y="320" style="font:400 12px system-ui,sans-serif;fill:#FFFFFF">Defensible audit trail per export</text>
+
+</svg>

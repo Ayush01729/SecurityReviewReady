@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 375" width="1040" height="375" role="img">
+  <defs>
+    <style>
+      .title { font: 600 18px system-ui, -apple-system, sans-serif; fill: #1A1C19; }
+      .sub { font: 500 13px system-ui, -apple-system, sans-serif; fill: #566155; }
+      .box-title { font: 600 14px system-ui, -apple-system, sans-serif; fill: #1A1C19; }
+      .box-text { font: 400 12px system-ui, -apple-system, sans-serif; fill: #566155; }
+      .mono { font: 600 11px ui-monospace, SFMono-Regular, monospace; fill: #074E34; }
+      .mono-red { font: 600 11px ui-monospace, SFMono-Regular, monospace; fill: #BA1A1A; }
+      .white { font: 600 13px system-ui, -apple-system, sans-serif; fill: #FFFFFF; }
+    </style>
+  </defs>
+  <rect width="1040" height="375" rx="16" fill="#FAF9F6" stroke="#E7E5DE" stroke-width="2"/>
+  
+  <text x="36" y="42" class="title">Why Enterprise Spreadsheets Fail with Naive Text-Injection Tools</text>
+  <text x="36" y="64" class="sub">Preserving cross-sheet VLOOKUP scoring formulas, dropdown validations, and hidden macro tabs during automation</text>
+
+  <rect x="36" y="96" width="468" height="250" rx="12" fill="#FFF8F8" stroke="#E5BABA"/>
+  <text x="58" y="126" class="mono-red">GENERIC CSV / LLM PARSER OVERWRITE</text>
+  <text x="58" y="150" class="box-title">Breaks Enterprise Scoring Workbooks</text>
+  <text x="58" y="180" class="box-text">✗ Strips strict Yes/No/Partial data validation dropdowns</text>
+  <text x="58" y="204" class="box-text">✗ Overwrites =IF(C12="Yes",10,0) weighted score cells</text>
+  <text x="58" y="228" class="box-text">✗ Corrupts cross-tab Summary Rollup formulas (#REF!)</text>
+  <rect x="58" y="256" width="424" height="66" rx="8" fill="#FFFFFF" stroke="#E5BABA"/>
+  <text x="74" y="282" class="box-title">Result: Buyer Procurement Rejects File</text>
+  <text x="74" y="302" class="box-text">Vendor wastes 4 hours manually copying text back into template</text>
+
+  <rect x="536" y="96" width="468" height="250" rx="12" fill="#F0F7F4" stroke="#28664A" stroke-width="1.8"/>
+  <text x="558" y="126" class="mono">SECURITY REVIEW READY CELL-LEVEL INJECTION</text>
+  <text x="558" y="150" class="box-title">100% Native .XLSX Structure Preservation</text>
+  <text x="558" y="180" class="box-text">✓ Writes exclusively into target answer &amp; evidence cells</text>
+  <text x="558" y="204" class="box-text">✓ Respects exact Excel dropdown enum constraints</text>
+  <text x="558" y="228" class="box-text">✓ Leaves all conditional formatting &amp; scoring macros intact</text>
+  <rect x="558" y="256" width="424" height="66" rx="8" fill="#28664A"/>
+  <text x="574" y="282" class="white">Result: Buyer-Ready Workbook Export</text>
+  <text x="574" y="302" style="font:400 12px system-ui,sans-serif;fill:#EBF3EF">CAIQ v4, SIG Lite, and custom 300-row sheets pass cleanly</text>
+
+</svg>

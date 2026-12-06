@@ -3,6 +3,7 @@ import Link from "@/components/Link";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { InlineCta } from "@/components/InlineCta";
+import { ArticleVisual } from "@/components/ArticleVisual";
 import {
   FileText,
   ShieldCheck,
@@ -18,18 +19,16 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title:
-    "Vendor Security Questionnaire: 30 Questions & Answers",
+  title: "Vendor Security Questionnaire: 30 Questions [2026]",
   description:
-    "Complete vendor security questionnaire guide with 30 real questions, audit-proof answers, and evidence requirements. Covers buyer-side evaluation, vendor tiering, and scoring rubrics.",
+    "Master the vendor security questionnaire with 30 core questions, audit-ready sample answers, risk tiering rubrics, and red flags to avoid.",
   alternates: {
     canonical: "/resources/vendor-security-questionnaire-guide",
   },
   openGraph: {
-    title:
-      "Vendor Security Questionnaire: 30 Questions with Answers + Template (2026 Guide)",
+    title: "Vendor Security Questionnaire: 30 Questions [2026]",
     description:
-      "Complete vendor security questionnaire guide with 30 real questions, audit-proof answers, and evidence requirements. Covers buyer-side evaluation, vendor tiering, and scoring rubrics.",
+      "Master the vendor security questionnaire with 30 core questions, audit-ready sample answers, risk tiering rubrics, and red flags to avoid.",
     url: "https://securityreviewready.com/resources/vendor-security-questionnaire-guide",
     siteName: "Security Review Ready",
     type: "article",
@@ -64,13 +63,12 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  "headline":
-    "Vendor Security Questionnaire: 30 Questions with Answers + Template (2026 Guide)",
+  "headline": "Vendor Security Questionnaire: 30 Questions [2026]",
   "description":
-    "Complete vendor security questionnaire guide with 30 real questions, audit-proof answers, evidence requirements, buyer-side evaluation methodology, vendor tiering, and scoring rubrics.",
+    "Master the vendor security questionnaire with 30 core questions, audit-ready sample answers, risk tiering rubrics, and red flags to avoid.",
   "author": {
-    "@type": "Organization",
-    "name": "Security Review Ready Research Team",
+    "@type": "Person",
+    "name": "Security Review Ready Team",
     "url": "https://securityreviewready.com",
   },
   "publisher": {
@@ -80,7 +78,7 @@ const articleSchema = {
     "logo": "https://securityreviewready.com/icon.svg",
   },
   "datePublished": "2026-10-25T08:00:00+00:00",
-  "dateModified": "2026-11-08T08:00:00+00:00",
+  "dateModified": "2026-12-06T00:00:00Z",
   "mainEntityOfPage":
     "https://securityreviewready.com/resources/vendor-security-questionnaire-guide",
 };
@@ -281,6 +279,141 @@ const CORE_QUESTIONS = [
     answer:
       "Yes. Our sub-processor list is publicly maintained at [trust.yourcompany.com/subprocessors] and updated within 30 days of any addition or removal. Customers receive 30-day advance email notice of changes per our DPA, Section 11.",
   },
+  {
+    id: "GOV-04",
+    domain: "Information Security Governance",
+    question:
+      "Do all employees and contractors complete mandatory security awareness training upon hire and annually thereafter?",
+    evidence: "Training completion dashboard export or HR compliance policy",
+    answer:
+      "Yes. All full-time employees and contractors complete role-based security and privacy training within 14 days of onboarding and annually via Vanta/KnowBe4. Completion is 100% tracked in our HRIS and audited under SOC 2 CC1.4.",
+  },
+  {
+    id: "ACC-04",
+    domain: "Access Control & Identity",
+    question:
+      "Does your application support enterprise Single Sign-On (SSO) via SAML 2.0 or OIDC and SCIM provisioning?",
+    evidence: "Product SSO configuration guide or IdP integration documentation",
+    answer:
+      "Yes. Our Enterprise plan supports SAML 2.0 and OIDC SSO (tested with Okta, Microsoft Entra ID, and Google Workspace) along with SCIM 2.0 automated user provisioning and deprovisioning. See: SSO-Setup-Guide.pdf.",
+  },
+  {
+    id: "ACC-05",
+    domain: "Access Control & Identity",
+    question:
+      "How are API keys, database credentials, and production secrets stored and rotated?",
+    evidence: "Secrets management standard and KMS/Vault policy excerpt",
+    answer:
+      "All application secrets are stored in AWS Secrets Manager with KMS envelope encryption—never in source code or environment files. Database credentials rotate automatically every 30 days, and service tokens use short-lived IAM OIDC roles.",
+  },
+  {
+    id: "DAT-04",
+    domain: "Data Protection & Encryption",
+    question:
+      "What is your customer data retention schedule and secure deletion SLA upon contract termination?",
+    evidence: "Data Retention & Disposal Policy and DPA deletion clause",
+    answer:
+      "Customer production data is logically deleted within 7 calendar days of written termination notice and permanently purged from encrypted backups within 30 days via cryptographic erasure. Written deletion certification is available on request.",
+  },
+  {
+    id: "DAT-05",
+    domain: "Data Protection & Encryption",
+    question:
+      "Where is customer data hosted, and what safeguards govern cross-border data transfers?",
+    evidence: "Sub-processor residency table and signed Standard Contractual Clauses (SCCs)",
+    answer:
+      "Primary production workloads run in AWS us-east-1 (Virginia) with an optional eu-central-1 (Frankfurt) data residency region. International transfers are governed by our DPA incorporating EU Standard Contractual Clauses (Module 2) and the UK IDTA.",
+  },
+  {
+    id: "DAT-06",
+    domain: "Data Protection & Encryption",
+    question:
+      "Do you support Customer-Managed Keys (CMK / BYOK), or what key isolation controls protect tenant data?",
+    evidence: "Encryption key management architecture or AWS KMS IAM policy",
+    answer:
+      "Customer data is encrypted at rest under dedicated per-service AWS KMS keys managed in an isolated security AWS account with strict IAM least-privilege policies and CloudTrail key-usage auditing. Dedicated CMK/BYOK is available on Enterprise Dedicated deployments.",
+  },
+  {
+    id: "OPS-03",
+    domain: "Vulnerability Management",
+    question:
+      "Do you enforce peer code review, branch protection, and separation of duties before deploying to production?",
+    evidence: "SDLC Change Management Policy and GitHub branch protection screenshot",
+    answer:
+      "Yes. Production branches enforce mandatory pull requests with at least one peer approval from an engineer other than the author, passing CI security checks, and signed commits. Developers cannot merge or deploy directly to production.",
+  },
+  {
+    id: "OPS-04",
+    domain: "Vulnerability Management",
+    question:
+      "Are all corporate endpoints managed via MDM with full-disk encryption and Endpoint Detection and Response (EDR)?",
+    evidence: "MDM compliance report (Jamf/Kandji/Intune) and EDR deployment log",
+    answer:
+      "Yes. 100% of company-issued laptops are enrolled in MDM (Kandji/Intune) enforcing FileVault/BitLocker full-disk encryption, screen lock after 5 minutes, automated OS patching, and CrowdStrike Falcon EDR monitored 24/7.",
+  },
+  {
+    id: "LOG-01",
+    domain: "Logging & Monitoring",
+    question:
+      "Do you maintain immutable audit logs for administrative actions and customer data access, and how long are they retained?",
+    evidence: "Logging & Monitoring Policy and SIEM retention configuration",
+    answer:
+      "Yes. Authentication events, privilege changes, API calls, and database admin queries are streamed in real time to an append-only centralized log archive (AWS CloudTrail + Datadog) with WORM object lock and retained for 365 days.",
+  },
+  {
+    id: "LOG-02",
+    domain: "Logging & Monitoring",
+    question:
+      "Do you operate continuous intrusion detection and 24/7 security alerting for anomalous production behavior?",
+    evidence: "SIEM/IDS architecture summary and on-call escalation runbook",
+    answer:
+      "Yes. AWS GuardDuty, VPC Flow Logs, and Datadog Cloud SIEM evaluate production telemetry continuously. High-severity alerts page the on-call Security Engineer via PagerDuty with a 15-minute acknowledgment SLA.",
+  },
+  {
+    id: "NET-01",
+    domain: "Network & Cloud Security",
+    question:
+      "How are production networks segmented, and how do you protect public endpoints against DDoS and OWASP Top 10 attacks?",
+    evidence: "Cloud network topology diagram and WAF/Cloudflare configuration",
+    answer:
+      "Production runs in isolated AWS VPCs with private subnets for databases and compute, accessible only via zero-trust bastion/SSM—never public SSH. Public APIs sit behind Cloudflare WAF with managed OWASP rulesets and automated L3/L4/L7 DDoS mitigation.",
+  },
+  {
+    id: "BCP-02",
+    domain: "Business Continuity & Disaster Recovery",
+    question:
+      "What are your documented Recovery Point Objective (RPO) and Recovery Time Objective (RTO) commitments?",
+    evidence: "Business Continuity Plan (BCP) SLA table and failover test log",
+    answer:
+      "For Tier 1 production services, our documented RPO is 15 minutes (via continuous WAL archiving) and our RTO is 4 hours across multi-AZ deployments, validated during annual cross-region failover testing.",
+  },
+  {
+    id: "HRS-01",
+    domain: "Human Resources Security",
+    question:
+      "Do you conduct criminal and employment background checks on personnel prior to granting access to customer data?",
+    evidence: "HR Screening Policy and anonymized verification attestation",
+    answer:
+      "Yes. All employees and contractors with potential access to production infrastructure or customer data undergo third-party background and identity verification prior to start date, in compliance with local employment law.",
+  },
+  {
+    id: "SUB-02",
+    domain: "Third-Party Risk Management",
+    question:
+      "How do you assess the security posture of your downstream sub-processors before onboarding and annually thereafter?",
+    evidence: "Vendor Risk Management Policy and annual sub-processor review log",
+    answer:
+      "Every sub-processor handling customer data must hold a current SOC 2 Type II or ISO 27001 certification, execute a DPA with equivalent security obligations, and pass an annual security re-assessment tracked in our TPRM register.",
+  },
+  {
+    id: "AIM-01",
+    domain: "AI & Data Governance",
+    question:
+      "If your product uses third-party LLM or AI APIs, is customer data excluded from model training and zero-retention enforced?",
+    evidence: "AI Vendor Enterprise Addendum / zero-data-retention (ZDR) confirmation",
+    answer:
+      "Yes. Customer prompts, documents, and outputs are never used to train foundation models. Where AI features invoke external enterprise APIs, requests route exclusively through contractual Zero Data Retention (ZDR) endpoints.",
+  },
 ];
 
 export default function VendorQuestionnaireGuidePage() {
@@ -325,23 +458,26 @@ export default function VendorQuestionnaireGuidePage() {
                 <Clock className="w-3.5 h-3.5" />
                 14 min read
               </span>
-              <span>Updated November 2026</span>
+              <span>Updated December 2026</span>
             </div>
             <h1 className="font-sans text-3xl sm:text-4xl lg:text-[42px] font-semibold tracking-tight text-[#1A1C19] leading-tight mb-4">
-              Vendor Security Questionnaire: 30 Questions with Answers + Template (2026 Guide)
+              Vendor Security Questionnaire: 30 Questions [2026]
             </h1>
+            <p className="text-base sm:text-lg text-[#566155] leading-relaxed mb-4">
+              A vendor security questionnaire is a formal assessment sent by enterprise procurement and InfoSec teams to evaluate a software supplier&apos;s encryption, access controls, incident response, and compliance posture before signing a contract. Questionnaires range from 20-row spreadsheets to 261-control CSA CAIQ v4 and 850-question SIG Core workbooks.
+            </p>
             <p className="text-base sm:text-lg text-[#566155] leading-relaxed">
-              Whether you are a vendor completing your hundredth questionnaire or a buyer building a third-party risk program from scratch, this guide covers both sides: the 30 core questions enterprise teams ask, real sample answers with evidence references, buyer scoring rubrics, and the red flags that get vendors rejected on the spot.
+              To clear a vendor security questionnaire quickly without triggering follow-up audits, pair every answer with an independent proof artifact—typically your SOC 2 Type II report, ISO 27001 certificate, penetration test summary, and internal policy sections. Below are the 30 core questions every buyer asks, sample answers, and scoring rubrics.
             </p>
           </header>
 
           {/* Quotable GEO Definition Block */}
-          <section className="bg-white p-6 sm:p-7 rounded-xl border border-[#E7E5DE] shadow-sm mb-12">
+          <section className="bg-white p-6 sm:p-7 rounded-xl border border-[#E7E5DE] shadow-sm mb-8">
             <h2 className="text-xs font-mono uppercase tracking-wider text-[#074E34] font-semibold mb-2">
-              Definition: Vendor Security Questionnaire
+              Standards Reference: SIG Core, SIG Lite &amp; CSA CAIQ v4
             </h2>
             <p className="font-sans text-[15px] text-[#1A1C19] leading-relaxed">
-              A <strong>vendor security questionnaire</strong> (also called a vendor risk assessment or third-party risk review) is a structured evaluation sent by enterprise procurement and IT security departments to prospective software vendors. Its purpose is to verify that the supplier maintains adequate data encryption, access controls, regulatory compliance, and incident response procedures before integrating with corporate systems. Questionnaires range from lightweight 20-question spreadsheets to 800-question{" "}
+              Most enterprise vendor risk assessments normalize around two industry frameworks: the{" "}
               <a
                 href="https://sharedassessments.org/sig/"
                 target="_blank"
@@ -350,7 +486,7 @@ export default function VendorQuestionnaireGuidePage() {
               >
                 SIG (Standardized Information Gathering)
               </a>{" "}
-              documents published by{" "}
+              questionnaire published by{" "}
               <a
                 href="https://sharedassessments.org"
                 target="_blank"
@@ -359,9 +495,31 @@ export default function VendorQuestionnaireGuidePage() {
               >
                 Shared Assessments
               </a>
-              , the industry body that sets the standard for third-party risk management.
+              , and the Cloud Security Alliance CAIQ v4. Before dispatching a workbook, procurement teams scope vendor depth by data sensitivity—see our{" "}
+              <Link
+                href="/resources/third-party-risk-assessment-questionnaire"
+                className="text-[#28664A] underline underline-offset-2 hover:text-[#074E34]"
+              >
+                third-party risk assessment questionnaire guide
+              </Link>{" "}
+              and{" "}
+              <Link
+                href="/resources/due-diligence-questionnaire-checklist"
+                className="text-[#28664A] underline underline-offset-2 hover:text-[#074E34]"
+              >
+                due diligence questionnaire checklist
+              </Link>{" "}
+              for scoping templates.
             </p>
           </section>
+
+          <ArticleVisual
+            src="/images/vendor-risk-tiering-tree.svg"
+            width={1040}
+            height={395}
+            alt="Decision tree showing Tier 1 Critical, Tier 2 High, and Tier 3 Low vendor questionnaire scoping"
+            caption="Figure 1: Buyer vendor risk tiering decision tree mapping data sensitivity to questionnaire depth."
+          />
 
           {/* Body Section 1: The 6 Core Domains */}
           <section className="mb-12">
@@ -478,7 +636,21 @@ export default function VendorQuestionnaireGuidePage() {
               </table>
             </div>
             <p className="text-xs text-[#566155] italic">
-              This table covers 15 of the most critical controls. A full 30-question template covering GDPR data transfer, HR security, physical access, and change management is available via the form below.
+              All 30 core questions above span governance, access control, encryption, vulnerability management, logging, network isolation, business continuity, HR security, sub-processors, and AI data governance. For expanded compliance checklists, see our{" "}
+              <Link
+                href="/resources/due-diligence-questionnaire-checklist"
+                className="text-[#28664A] underline underline-offset-2 hover:text-[#074E34]"
+              >
+                due diligence questionnaire checklist
+              </Link>{" "}
+              and{" "}
+              <Link
+                href="/resources/third-party-risk-assessment-questionnaire"
+                className="text-[#28664A] underline underline-offset-2 hover:text-[#074E34]"
+              >
+                third-party risk assessment questionnaire
+              </Link>
+              .
             </p>
           </section>
 
@@ -506,14 +678,67 @@ export default function VendorQuestionnaireGuidePage() {
               >
                 NIST SP 800-161r1 C-SCRM framework
               </a>
-              . Here is how the standard 0-to-2 point scale works in practice:
+              . The table below summarizes the Buyer Scoring Rubric procurement analysts apply before issuing a contract sign-off:
             </p>
+
+            <div className="overflow-x-auto my-8 border border-[#E7E5DE] rounded-xl bg-white">
+              <table className="w-full border-collapse">
+                <thead>
+                  <tr>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      Rating
+                    </th>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      Condition
+                    </th>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      Procurement Outcome
+                    </th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top font-semibold">
+                      2 — Verified Pass
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      Control is fully implemented (&ldquo;Yes&rdquo;) and backed by independent audit evidence (SOC 2 Type II, ISO 27001, CREST pentest letter, or named policy section).
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      Full points awarded; advances directly toward security approval with zero follow-up questions.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top font-semibold">
+                      1 — Conditional Pass
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      Primary control is absent (&ldquo;Partial&rdquo; or &ldquo;No&rdquo;), but a verifiable compensating control is documented in writing (e.g., AWS IAM + KMS key isolation instead of CMK).
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      Triggers a security exception review or DPA remediation addendum; deal proceeds once InfoSec logs risk acceptance.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top font-semibold">
+                      0 — Unmitigated Fail
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      Control is missing with no compensating mechanism, answer is vague (&ldquo;industry best practices&rdquo;), or response contradicts evidence.
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      Hard block on Tier 1 critical controls (MFA, encryption, breach SLA) or drops total score below the 60% approval floor.
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
 
             <div className="space-y-4 mb-6">
               <div className="p-4 rounded-lg border border-[#E7E5DE] bg-white flex items-start gap-4">
                 <span className="mt-0.5 shrink-0 w-8 h-8 rounded-full bg-[#FBEAE8] text-[#C53929] flex items-center justify-center font-mono font-bold text-sm">0</span>
                 <div>
-                  <p className="font-semibold text-sm text-[#1A1C19] mb-1">"No" with no compensating control documented</p>
+                  <p className="font-semibold text-sm text-[#1A1C19] mb-1">&ldquo;No&rdquo; with no compensating control documented</p>
                   <p className="text-xs text-[#566155] leading-relaxed">
                     The vendor does not have the control in place and cannot describe any alternative measure. This is a hard failure on critical-weight questions (access control, encryption, breach notification) and typically blocks deal progression until remediated.
                   </p>
@@ -523,7 +748,7 @@ export default function VendorQuestionnaireGuidePage() {
               <div className="p-4 rounded-lg border border-[#E7E5DE] bg-white flex items-start gap-4">
                 <span className="mt-0.5 shrink-0 w-8 h-8 rounded-full bg-[#FEF3D6] text-[#8F6B00] flex items-center justify-center font-mono font-bold text-sm">1</span>
                 <div>
-                  <p className="font-semibold text-sm text-[#1A1C19] mb-1">"Partial" - compensating control documented</p>
+                  <p className="font-semibold text-sm text-[#1A1C19] mb-1">&ldquo;Partial&rdquo; - compensating control documented</p>
                   <p className="text-xs text-[#566155] leading-relaxed">
                     The vendor lacks the ideal control but has a documented compensating measure (for example, no MFA enforced at the IdP level, but hardware tokens are issued to all production users). The compensating control must be in writing and verifiable.
                   </p>
@@ -533,7 +758,7 @@ export default function VendorQuestionnaireGuidePage() {
               <div className="p-4 rounded-lg border border-[#E7E5DE] bg-white flex items-start gap-4">
                 <span className="mt-0.5 shrink-0 w-8 h-8 rounded-full bg-[#EBF3EF] text-[#074E34] flex items-center justify-center font-mono font-bold text-sm">2</span>
                 <div>
-                  <p className="font-semibold text-sm text-[#1A1C19] mb-1">"Yes" with certified audit evidence</p>
+                  <p className="font-semibold text-sm text-[#1A1C19] mb-1">&ldquo;Yes&rdquo; with certified audit evidence</p>
                   <p className="text-xs text-[#566155] leading-relaxed">
                     The control is fully implemented and independently verified - ideally referenced in a current SOC 2 Type II report, ISO 27001 audit finding, or external penetration test letter. This is the only score that reliably advances the review for high-weight controls.
                   </p>
@@ -585,6 +810,118 @@ export default function VendorQuestionnaireGuidePage() {
                 </p>
               </div>
             </div>
+          </section>
+
+          {/* Practitioner Playbook: Conditional Approvals, Deal Stalls & Contradictions */}
+          <section className="mb-12">
+            <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-4">
+              Practitioner Playbook: Conditional Approvals, 4-Week Stalls &amp; Contradictions
+            </h2>
+            <p className="text-sm sm:text-base text-[#566155] leading-relaxed mb-6">
+              Passing an enterprise security review rarely fails on basic hygiene; deals stall on edge-case architecture gaps, internal handoff bottlenecks, and contradictory answers across tabs. Use these three field playbooks to keep reviews moving—whether you are answering a{" "}
+              <Link
+                href="/resources/third-party-risk-assessment-questionnaire"
+                className="text-[#28664A] underline underline-offset-2 hover:text-[#074E34]"
+              >
+                third-party risk assessment questionnaire
+              </Link>{" "}
+              or auditing a vendor against a{" "}
+              <Link
+                href="/resources/due-diligence-questionnaire-checklist"
+                className="text-[#28664A] underline underline-offset-2 hover:text-[#074E34]"
+              >
+                due diligence questionnaire checklist
+              </Link>
+              .
+            </p>
+
+            <div className="space-y-6">
+              <div className="bg-white border border-[#E7E5DE] rounded-xl p-6">
+                <h3 className="font-sans text-lg font-semibold text-[#1A1C19] mb-2">
+                  1. The Conditional Approval Playbook (Compensating Controls)
+                </h3>
+                <p className="text-sm text-[#566155] leading-relaxed mb-3">
+                  When a buyer asks for a feature your architecture does not yet support—such as Customer-Managed Keys (CMK / BYOK) on a multi-tenant SaaS database—answering a flat &ldquo;No&rdquo; scores zero and triggers a procurement hold. Instead, document the verifiable compensating controls already enforced in production:
+                </p>
+                <ul className="list-disc list-inside text-sm text-[#566155] space-y-2">
+                  <li>
+                    <strong className="text-[#1A1C19]">Dedicated KMS + Strict IAM Boundaries:</strong> Explain that customer data is encrypted with AES-256-GCM using dedicated per-service AWS KMS keys managed in an isolated security account, where compute roles have <code className="text-xs font-mono bg-[#FAF9F6] px-1.5 py-0.5 rounded border border-[#E7E5DE]">kms:Decrypt</code> scoped strictly to runtime services and human engineers have zero direct key-export access.
+                  </li>
+                  <li>
+                    <strong className="text-[#1A1C19]">Immutable Key-Usage Auditing:</strong> Cite CloudTrail KMS audit logs streamed to your SIEM with 365-day retention and automated alerts on anomalous decrypt calls.
+                  </li>
+                  <li>
+                    <strong className="text-[#1A1C19]">Logical Tenant Isolation:</strong> Pair key management with PostgreSQL Row-Level Security (RLS) or dedicated tenant schemas so cross-tenant reads are impossible even at the database layer.
+                  </li>
+                </ul>
+              </div>
+
+              <div className="bg-white border border-[#E7E5DE] rounded-xl p-6">
+                <h3 className="font-sans text-lg font-semibold text-[#1A1C19] mb-2">
+                  2. The 4-Week Deal Stall Breakdown
+                </h3>
+                <p className="text-sm text-[#566155] leading-relaxed mb-3">
+                  Most B2B SaaS teams assume a 150-row SIG workbook takes four weeks because of volume. In practice, roughly <strong>70% of the elapsed delay</strong> comes from chasing DevOps, Security Engineering, and Legal in Slack over just <strong>4 edge-case questions</strong> while the other 146 rows covering{" "}
+                  <Link href="/resources/soc-2-security-questionnaire" className="text-[#074E34] underline underline-offset-2 font-medium hover:text-[#28664A]">SOC 2 security questionnaire controls and sample answers</Link>{" "}
+                  sit completed:
+                </p>
+                <ul className="list-disc list-inside text-sm text-[#566155] space-y-1.5">
+                  <li>Exact sub-processor regional data residency and EU Standard Contractual Clauses (SCCs) transfer scope.</li>
+                  <li>Whether customer payloads touch third-party LLM endpoints without contractual Zero Data Retention (ZDR).</li>
+                  <li>Specific cryptographic cipher suites, TLS termination boundaries, and KMS rotation cadence.</li>
+                  <li>Breach notification window conflicts between your standard DPA (72 hours) and the buyer&apos;s custom MSA (24 hours).</li>
+                </ul>
+              </div>
+
+              <div className="bg-white border border-[#E7E5DE] rounded-xl p-6">
+                <h3 className="font-sans text-lg font-semibold text-[#1A1C19] mb-2">
+                  3. Real Contradiction Red Flags Buyers Catch Immediately
+                </h3>
+                <p className="text-sm text-[#566155] leading-relaxed mb-3">
+                  Enterprise TPRM analysts cross-check questionnaire answers against your Trust Center, DNS/TLS posture, and DPA. Contradictions destroy credibility faster than a missing control:
+                </p>
+                <ul className="list-disc list-inside text-sm text-[#566155] space-y-2">
+                  <li>
+                    <strong className="text-[#1A1C19]">Claiming zero sub-processors while hosting on AWS + Auth0:</strong> Writing &ldquo;N/A — we do not share data with third parties&rdquo; on row 42 while your login redirects to Auth0 and your Trust Center lists AWS, Datadog, and OpenAI flags the entire submission for manual audit.
+                  </li>
+                  <li>
+                    <strong className="text-[#1A1C19]">SOC 2 report scope mismatch:</strong> Attaching a SOC 2 Type II report that only covers the corporate office or legacy product while pitching a brand-new AI module that was excluded from the audit window.
+                  </li>
+                  <li>
+                    <strong className="text-[#1A1C19]">Conflicting backup and deletion SLAs:</strong> Promising &ldquo;immediate deletion upon request&rdquo; in the privacy tab while stating &ldquo;90-day immutable backup retention&rdquo; in the disaster recovery tab without explaining cryptographic erasure.
+                  </li>
+                </ul>
+              </div>
+            </div>
+          </section>
+
+          {/* Body Section 4: Response Strategy (vendor side) + Figure 2 */}
+          <section className="mb-12">
+            <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-4">
+              How to Complete Questionnaires in Hours, Not Weeks
+            </h2>
+            <p className="text-sm text-[#566155] leading-relaxed mb-4">
+              The traditional approach of assigning engineers to search old shared folders creates deal fatigue and dangerous inaccuracies. Modern B2B SaaS teams streamline vendor reviews by adopting three foundational principles:
+            </p>
+            <ol className="list-decimal list-inside text-sm text-[#566155] space-y-3 mb-6">
+              <li>
+                <strong className="text-[#1A1C19]">Centralize Evidence Upfront:</strong> Keep current copies of your SOC 2 audit, pentest executive letter, and policies indexed in one searchable repository. Every answer in a questionnaire should trace to a named document, section, and page number.
+              </li>
+              <li>
+                <strong className="text-[#1A1C19]">Enforce 100% Grounded Source Citations:</strong> Never allow an AI tool to write answers without referencing an exact document paragraph and page number. If an answer cannot be proven by your evidence, it must be flagged for human clarification - not filled in with a plausible-sounding claim.
+              </li>
+              <li>
+                <strong className="text-[#1A1C19]">Preserve Complex Spreadsheet Formats:</strong> Enterprise procurement teams evaluate custom multi-tab Excel files. Overwriting formulas, macros, or dropdown validation values often triggers immediate rejection - or at minimum, forces a re-submission that adds weeks to the timeline.
+              </li>
+            </ol>
+
+            <ArticleVisual
+              src="/images/excel-formula-preservation.svg"
+              width={1040}
+              height={375}
+              alt="Diagram showing multi-tab procurement Excel workbook formulas and dropdown validation preserved on export"
+              caption="Figure 2: Preserving conditional buyer scoring formulas and restricted dropdown cells during automated export."
+            />
           </section>
 
           {/* NEW: Red Flags Section */}
@@ -720,27 +1057,6 @@ export default function VendorQuestionnaireGuidePage() {
                 </p>
               </div>
             </div>
-          </section>
-
-          {/* Body Section 4: Response Strategy (vendor side) */}
-          <section className="mb-12">
-            <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-4">
-              How to Complete Questionnaires in Hours, Not Weeks
-            </h2>
-            <p className="text-sm text-[#566155] leading-relaxed mb-4">
-              The traditional approach of assigning engineers to search old shared folders creates deal fatigue and dangerous inaccuracies. Modern B2B SaaS teams streamline vendor reviews by adopting three foundational principles:
-            </p>
-            <ol className="list-decimal list-inside text-sm text-[#566155] space-y-3 mb-6">
-              <li>
-                <strong className="text-[#1A1C19]">Centralize Evidence Upfront:</strong> Keep current copies of your SOC 2 audit, pentest executive letter, and policies indexed in one searchable repository. Every answer in a questionnaire should trace to a named document, section, and page number.
-              </li>
-              <li>
-                <strong className="text-[#1A1C19]">Enforce 100% Grounded Source Citations:</strong> Never allow an AI tool to write answers without referencing an exact document paragraph and page number. If an answer cannot be proven by your evidence, it must be flagged for human clarification - not filled in with a plausible-sounding claim.
-              </li>
-              <li>
-                <strong className="text-[#1A1C19]">Preserve Complex Spreadsheet Formats:</strong> Enterprise procurement teams evaluate custom multi-tab Excel files. Overwriting formulas, macros, or dropdown validation values often triggers immediate rejection - or at minimum, forces a re-submission that adds weeks to the timeline.
-              </li>
-            </ol>
           </section>
 
           {/* FAQ Section */}

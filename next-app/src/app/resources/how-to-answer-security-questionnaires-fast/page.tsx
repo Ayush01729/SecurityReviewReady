@@ -3,6 +3,7 @@ import Link from "@/components/Link";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { InlineCta } from "@/components/InlineCta";
+import { ArticleVisual } from "@/components/ArticleVisual";
 import {
   Zap,
   ShieldCheck,
@@ -18,16 +19,16 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "How to Answer Security Questionnaires Fast [Playbook]",
+  title: "How to Answer Security Questionnaires Fast [5 Steps]",
   description:
-    "An operational playbook for B2B SaaS teams to complete customer security questionnaires in hours without deal delays, hallucinations, or broken spreadsheet macros.",
+    "Learn how to answer security questionnaires fast using our 5-step playbook, 6-document evidence stack, and macro-safe citation automation.",
   alternates: {
     canonical: "/resources/how-to-answer-security-questionnaires-fast",
   },
   openGraph: {
-    title: "How to Complete Security Questionnaires Fast: 5-Step Playbook (2026)",
+    title: "How to Answer Security Questionnaires Fast [5 Steps]",
     description:
-      "Stop losing 3 weeks per enterprise deal. Learn the 5-step response playbook for fast, accurate security reviews with verified citations and zero hallucinations.",
+      "Learn how to answer security questionnaires fast using our 5-step playbook, 6-document evidence stack, and macro-safe citation automation.",
     url: "https://securityreviewready.com/resources/how-to-answer-security-questionnaires-fast",
     siteName: "Security Review Ready",
     type: "article",
@@ -53,7 +54,7 @@ const breadcrumbSchema = {
     {
       "@type": "ListItem",
       "position": 3,
-      "name": "How to Complete Security Questionnaires Fast",
+      "name": "How to Answer Security Questionnaires Fast",
       "item": "https://securityreviewready.com/resources/how-to-answer-security-questionnaires-fast",
     },
   ],
@@ -62,12 +63,12 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  "headline": "How to Complete Enterprise Security Questionnaires in Minutes Without Hallucinations (2026)",
+  "headline": "How to Answer Security Questionnaires Fast [5 Steps]",
   "description":
-    "Step-by-step operational guide for B2B SaaS engineering and sales teams to accelerate vendor security reviews using source-grounded evidence and automated pipelines.",
+    "Learn how to answer security questionnaires fast using our 5-step playbook, 6-document evidence stack, and macro-safe citation automation.",
   "author": {
-    "@type": "Organization",
-    "name": "Security Review Ready Research Team",
+    "@type": "Person",
+    "name": "Security Review Ready Team",
     "url": "https://securityreviewready.com",
   },
   "publisher": {
@@ -77,7 +78,7 @@ const articleSchema = {
     "logo": "https://securityreviewready.com/icon.svg",
   },
   "datePublished": "2026-10-22T08:00:00+00:00",
-  "dateModified": "2026-11-09T12:00:00+00:00",
+  "dateModified": "2026-12-06T00:00:00Z",
   "mainEntityOfPage": "https://securityreviewready.com/resources/how-to-answer-security-questionnaires-fast",
 };
 
@@ -128,6 +129,39 @@ const faqSchema = {
   ],
 };
 
+const EVIDENCE_STACK_COVERAGE = [
+  {
+    document: "SOC 2 Type II Audit Report",
+    coverage: "40%",
+    rows: "IAM & RBAC, MFA enforcement, audit logging, SDLC change management, encryption at rest/in transit, periodic access reviews.",
+  },
+  {
+    document: "Information Security Policy (ISP)",
+    coverage: "20%",
+    rows: "Data classification tiers, endpoint MDM controls, acceptable use, background screening, annual security awareness training.",
+  },
+  {
+    document: "Business Continuity & Disaster Recovery Plan (BCP/DR)",
+    coverage: "12%",
+    rows: "RTO/RPO SLAs, multi-AZ failover topology, automated snapshot schedules, annual tabletop recovery test dates.",
+  },
+  {
+    document: "Independent Penetration Test Summary",
+    coverage: "10%",
+    rows: "OWASP Top 10 coverage, third-party assessor attestation, remediation SLAs for critical and high vulnerabilities.",
+  },
+  {
+    document: "Data Processing Addendum (DPA)",
+    coverage: "8%",
+    rows: "GDPR/CCPA transfer mechanisms (SCCs), breach notification timelines (24–72 hours), customer data deletion SLAs.",
+  },
+  {
+    document: "ISO 27001 Certificate & Subprocessor Register",
+    coverage: "5%",
+    rows: "ISMS scope boundaries, certification expiry, fourth-party cloud hosting regions, vetted vendor inventory.",
+  },
+];
+
 const EVIDENCE_DOCS = [
   {
     name: "SOC 2 Type II Audit Report",
@@ -155,9 +189,9 @@ const EVIDENCE_DOCS = [
     mandatoryFor: "Privacy, regulatory compliance, data subject deletion requests.",
   },
   {
-    name: "Subprocessor Directory & Vendor Register",
-    purpose: "Lists every third party hosting or processing customer records with hosting regions and security ratings.",
-    mandatoryFor: "Fourth-party risk evaluation, supply chain transparency.",
+    name: "ISO 27001 Certificate & Subprocessor Directory",
+    purpose: "Verifies certified ISMS scope and lists every third party hosting or processing customer records with hosting regions.",
+    mandatoryFor: "Fourth-party risk evaluation, international compliance, supply chain transparency.",
   },
 ];
 
@@ -190,28 +224,39 @@ export default function FastQuestionnaireGuidePage() {
               Resources
             </Link>
             <span>/</span>
-            <span className="text-[#074E34] font-medium">Fast Questionnaire Playbook</span>
+            <span className="text-[#074E34] font-medium">How to Answer Security Questionnaires Fast</span>
           </nav>
 
           {/* Article Header */}
           <header className="border-b border-[#E7E5DE] pb-8 mb-10">
             <div className="flex items-center gap-3 text-xs font-mono text-[#566155] mb-3">
               <span className="px-2.5 py-0.5 rounded bg-[#EBF3EF] text-[#074E34] font-medium">
-                Playbooks & Operations
+                Playbooks &amp; Operations
               </span>
               <span className="flex items-center gap-1">
                 <Clock className="w-3.5 h-3.5" />
                 14 min read
               </span>
-              <span>Updated November 2026</span>
+              <span>Updated December 2026</span>
             </div>
             <h1 className="font-sans text-3xl sm:text-4xl lg:text-[42px] font-semibold tracking-tight text-[#1A1C19] leading-tight mb-4">
-              How to Complete Enterprise Security Questionnaires in Minutes Without Hallucinations
+              How to Answer Security Questionnaires Fast [5-Step Playbook]
             </h1>
+            <p className="text-base sm:text-lg text-[#566155] leading-relaxed mb-4">
+              To answer security questionnaires fast without risking legal misstatements, consolidate your 6 core evidence documents (SOC 2, ISO 27001, pen test, DPA, BCP, InfoSec policy) once and run citation-grounded retrieval to draft answers with exact page references—cutting turnaround from 3 weeks to under 24 hours.
+            </p>
             <p className="text-base sm:text-lg text-[#566155] leading-relaxed">
-              For B2B SaaS teams, customer security reviews represent the final operational hurdle before contract signature. Here is the operational playbook to complete questionnaires in minutes while maintaining complete citation proof.
+              Skip manual Q&amp;A spreadsheets that rot every quarter. Instead, parse incoming Excel or portal workbooks directly against living compliance artifacts, isolate true evidence gaps upfront, and run 1-click human sign-off on every row.
             </p>
           </header>
+
+          <ArticleVisual
+            src="/images/srr-parallel-pipeline.png"
+            width={2384}
+            height={1458}
+            alt="5-step parallel workflow ingesting 6 core compliance docs and drafting cited Excel questionnaire answers"
+            caption="Figure 1: Consolidating 6 core evidence documents to populate incoming spreadsheets simultaneously."
+          />
 
           {/* Quotable Definition Block */}
           <section className="bg-white p-6 sm:p-7 rounded-xl border border-[#E7E5DE] shadow-sm mb-12">
@@ -219,17 +264,22 @@ export default function FastQuestionnaireGuidePage() {
               The Rapid Security Review Principle
             </h2>
             <p className="font-sans text-[15px] text-[#1A1C19] leading-relaxed">
-              Completing customer security questionnaires rapidly requires a single source of verified compliance evidence paired with citation-grounded retrieval. By eliminating manual file searches and providing exact paragraph and page citations for every claim, B2B SaaS teams cut review cycles from three weeks to under 24 hours without legal or compliance risk.
+              Answering enterprise security questionnaires rapidly requires indexing verified compliance evidence once and pairing it with citation-grounded retrieval. By eliminating manual PDF searches and linking every claim to an exact section and page number, B2B SaaS teams compress vendor security reviews from three weeks to under 24 hours with zero hallucination risk.
             </p>
           </section>
 
           {/* Section 1: The Problem */}
           <section className="mb-12">
-            <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-4">
+            <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-4 flex items-center gap-2">
+              <Zap className="w-5 h-5 text-[#28664A]" />
               Why Security Reviews Cause Deal Slippage
             </h2>
             <p className="text-sm sm:text-base text-[#566155] leading-relaxed mb-4">
-              In enterprise B2B sales cycles, the security review occurs at the most sensitive moment: after the commercial terms are agreed upon, but before the contract can be signed. Three flaws make this process unnecessarily slow:
+              In enterprise B2B sales cycles, the security review lands right after commercial terms are agreed upon and right before signature. Teams looking to{" "}
+              <Link href="/resources/speed-up-security-reviews" className="text-[#074E34] underline underline-offset-2 font-medium hover:text-[#28664A]">
+                complete enterprise security reviews 10x faster
+              </Link>{" "}
+              usually stall on three operational bottlenecks:
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
               <div className="bg-white p-4 rounded-lg border border-[#E7E5DE]">
@@ -245,7 +295,7 @@ export default function FastQuestionnaireGuidePage() {
                   2. Cross-Functional Drag
                 </h3>
                 <p className="text-xs text-[#566155] leading-relaxed">
-                  Questions are routed piecemeal via Slack or email to busy DevOps engineers and legal counsels, causing days of idle turnaround time.
+                  Questions are routed piecemeal via Slack or email to busy DevOps engineers and legal counsel, causing days of idle queue time per control domain.
                 </p>
               </div>
               <div className="bg-white p-4 rounded-lg border border-[#E7E5DE]">
@@ -253,20 +303,62 @@ export default function FastQuestionnaireGuidePage() {
                   3. Inflexible Spreadsheet Formats
                 </h3>
                 <p className="text-xs text-[#566155] leading-relaxed">
-                  Enterprise buyers enforce proprietary multi-tab workbooks. Copying answers between tools frequently breaks formulas and column validation.
+                  Enterprise buyers enforce proprietary multi-tab workbooks. Copying answers between tools frequently breaks formulas, hidden scoring macros, and dropdown validation.
                 </p>
               </div>
             </div>
           </section>
 
-          {/* Pre-Review Evidence Checklist */}
+          {/* Angle 1: The 6-Core-Docs-Cover-95% Rule + Table */}
           <section className="mb-12">
-            <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-4">
-              The Pre-Review Evidence Checklist (6 Core Documents)
+            <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-4 flex items-center gap-2">
+              <FileSearch className="w-5 h-5 text-[#28664A]" />
+              The 6-Core-Docs-Cover-95% Rule
             </h2>
-            <p className="text-sm text-[#566155] leading-relaxed mb-6">
-              Before accelerating your questionnaire turnaround, consolidate these six compliance assets into an indexed knowledge base. Over 95 percent of enterprise questions pull evidence directly from this stack:
+            <p className="text-sm sm:text-base text-[#566155] leading-relaxed mb-4">
+              Most teams build a static Q&amp;A spreadsheet first—and watch it rot within two quarters as subprocessors, encryption keys, or RTO targets change. Instead, build a document-backed{" "}
+              <Link href="/resources/security-questionnaire-knowledge-base" className="text-[#074E34] font-medium underline decoration-[#C2DDD0] hover:decoration-[#074E34]">
+                security questionnaire knowledge base
+              </Link>{" "}
+              around six living compliance artifacts. Across SIG, CAIQ, and custom enterprise workbooks, 95% of buyer questions map directly to explicit paragraphs inside these six files; the remaining 5% are buyer-specific architectural edge cases best escalated directly to engineering.
             </p>
+
+            <h3 className="font-sans text-lg font-semibold text-[#1A1C19] mt-6 mb-3">
+              6-Document Evidence Stack Coverage
+            </h3>
+            <div className="overflow-x-auto my-8 border border-[#E7E5DE] rounded-xl bg-white">
+              <table className="w-full border-collapse">
+                <thead>
+                  <tr>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      Document
+                    </th>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      Percent of Questions Answered
+                    </th>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      Common Buyer Rows
+                    </th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {EVIDENCE_STACK_COVERAGE.map((item) => (
+                    <tr key={item.document}>
+                      <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top font-medium">
+                        {item.document}
+                      </td>
+                      <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top font-mono font-semibold text-[#074E34]">
+                        {item.coverage}
+                      </td>
+                      <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                        {item.rows}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
+            </div>
+
             <div className="space-y-4">
               {EVIDENCE_DOCS.map((doc) => (
                 <div key={doc.name} className="bg-white p-5 rounded-xl border border-[#E7E5DE] shadow-sm">
@@ -288,7 +380,8 @@ export default function FastQuestionnaireGuidePage() {
 
           {/* Section 2: The 5-Step Playbook */}
           <section className="mb-12">
-            <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-4">
+            <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-4 flex items-center gap-2">
+              <UserCheck className="w-5 h-5 text-[#28664A]" />
               The 5-Step Modern Questionnaire Response Playbook
             </h2>
             <div className="space-y-4 mb-6">
@@ -297,43 +390,120 @@ export default function FastQuestionnaireGuidePage() {
                   Step 1: Index Verified Compliance Evidence Once
                 </span>
                 <p className="text-sm text-[#566155] leading-relaxed">
-                  Consolidate your latest SOC 2 Type II audit, ISO 27001 certificate, application penetration test letter, and internal policies into a dedicated, searchable workspace. Re-index automatically whenever new policies are approved.
+                  Consolidate your latest SOC 2 Type II audit, ISO 27001 certificate, application penetration test letter, DPA, BCP/DR plan, and InfoSec policy into a single searchable repository. Re-index only when underlying policies or audit cycles refresh.
                 </p>
               </div>
 
               <div className="p-5 rounded-lg border border-[#E7E5DE] bg-white">
                 <span className="font-mono text-xs font-semibold text-[#074E34] uppercase tracking-wider block mb-1">
-                  Step 2: Ingest the Raw Buyer Questionnaire
+                  Step 2: Parse the Raw Buyer Workbook and Isolate Gaps Upfront
                 </span>
                 <p className="text-sm text-[#566155] leading-relaxed">
-                  Upload the customer workbook directly in its native format (.xlsx, .csv, or portal text). The system parses individual question cells while mapping cross-sheet dependencies and dropdown response options.
+                  Ingest the customer spreadsheet in its native format (.xlsx, .csv, or portal extract). Map question columns, response dropdown constraints, and cross-sheet conditional logic before drafting a single word.
                 </p>
               </div>
 
               <div className="p-5 rounded-lg border border-[#E7E5DE] bg-white">
                 <span className="font-mono text-xs font-semibold text-[#074E34] uppercase tracking-wider block mb-1">
-                  Step 3: Ground Every Answer in Explicit Citations
+                  Step 3: Run Citation-Grounded Drafting With Exact Page References
                 </span>
                 <p className="text-sm text-[#566155] leading-relaxed">
-                  The artificial intelligence engine matches each question against your indexed evidence. Crucially, every drafted answer must cite the exact document name, section title, and page number. If an answer cannot be proven by your evidence, it must be flagged for human clarification.
+                  Match every row strictly against your six indexed documents. Every generated response must carry the exact document title, section heading, and page number—and any unsupported control must fail loudly into an explicit human-review queue.
                 </p>
               </div>
 
               <div className="p-5 rounded-lg border border-[#E7E5DE] bg-white">
                 <span className="font-mono text-xs font-semibold text-[#074E34] uppercase tracking-wider block mb-1">
-                  Step 4: Rapid Human-in-the-Loop Approval
+                  Step 4: Execute 1-Click Human-in-the-Loop Sign-Off
                 </span>
                 <p className="text-sm text-[#566155] leading-relaxed">
-                  Reviewers do not draft copy from scratch. Instead, they inspect the cited evidence snippet and approve with a single click. This guarantees speed without sacrificing human oversight or legal safety.
+                  Security and solutions engineers never write boilerplate from scratch. Reviewers inspect the side-by-side source citation snippet, verify edge-case gaps, and approve rows in a single pass.
                 </p>
               </div>
 
               <div className="p-5 rounded-lg border border-[#E7E5DE] bg-white">
                 <span className="font-mono text-xs font-semibold text-[#074E34] uppercase tracking-wider block mb-1">
-                  Step 5: Export Native Excel Without Broken Formulas
+                  Step 5: Inject Answers Back Into Native Excel Without Breaking Macros
                 </span>
                 <p className="text-sm text-[#566155] leading-relaxed">
-                  Export directly into the customer original workbook file, preserving all formatting, macros, and evaluation formulas. Deliver back to the enterprise procurement team ahead of deadline.
+                  Write approved responses directly into the buyer&apos;s original workbook XML cells, preserving hidden scoring formulas, data-validation dropdowns, and VBA macros before returning to procurement.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          {/* Angle 2: Formula-Safe Cell Injection */}
+          <section className="mb-12">
+            <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-4 flex items-center gap-2">
+              <FileSpreadsheet className="w-5 h-5 text-[#28664A]" />
+              Formula-Safe Cell Injection for Enterprise Workbooks
+            </h2>
+            <p className="text-sm sm:text-base text-[#566155] leading-relaxed mb-4">
+              The fastest way to trigger a rejected vendor submission is to export a CSV or overwrite a customer&apos;s multi-tab Excel workbook using a generic spreadsheet writer. Enterprise procurement workbooks (such as custom bank SIG derivatives and Fortune 500 intake sheets) rely on three fragile workbook mechanics:
+            </p>
+            <ul className="text-sm text-[#566155] space-y-2.5 mb-6">
+              <li className="flex items-start gap-2">
+                <CheckCircle2 className="w-4 h-4 text-[#28664A] shrink-0 mt-0.5" />
+                <span><strong>Hidden Risk-Scoring Tabs:</strong> Summary sheets calculate weighted compliance scores using cross-sheet <code className="text-xs font-mono bg-[#EBF3EF] text-[#074E34] px-1.5 py-0.5 rounded">COUNTIFS</code> and <code className="text-xs font-mono bg-[#EBF3EF] text-[#074E34] px-1.5 py-0.5 rounded">XLOOKUP</code> formulas tied to exact dropdown strings.</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle2 className="w-4 h-4 text-[#28664A] shrink-0 mt-0.5" />
+                <span><strong>Strict Data Validation Enumerations:</strong> Answer columns frequently enforce locked lists (<code className="text-xs font-mono bg-[#EBF3EF] text-[#074E34] px-1.5 py-0.5 rounded">Yes / No / Partial / N/A</code>) where injecting prose breaks downstream formulas.</span>
+              </li>
+              <li className="flex items-start gap-2">
+                <CheckCircle2 className="w-4 h-4 text-[#28664A] shrink-0 mt-0.5" />
+                <span><strong>Cell-Level OOXML Preservation:</strong> True formula-safe injection modifies only target response cell values inside the original workbook archive, leaving conditional formatting, VBA macros, merged headers, and formula ASTs untouched.</span>
+              </li>
+            </ul>
+
+            <ArticleVisual
+              src="/images/excel-formula-preservation.svg"
+              width={1040}
+              height={375}
+              alt="Formula-safe cell injection into multi-tab customer spreadsheets"
+              caption="Figure 2: Exporting buyer-ready Excel files without breaking hidden conditional scoring macros."
+            />
+          </section>
+
+          {/* Angle 3: The Transparent 'No + Compensating Control' Response Formula */}
+          <section className="mb-12">
+            <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-4 flex items-center gap-2">
+              <AlertOctagon className="w-5 h-5 text-[#28664A]" />
+              The Transparent &ldquo;No + Compensating Control&rdquo; Response Formula
+            </h2>
+            <p className="text-sm sm:text-base text-[#566155] leading-relaxed mb-4">
+              Nothing slows down a security review more than dodging an unsupported control with vague marketing language. Buyers audit contradictory answers during contract redlines. When your product does not support a requested control, apply this three-part structure (see our full{" "}
+              <Link href="/resources/security-questionnaire-response-template" className="text-[#074E34] font-medium underline decoration-[#C2DDD0] hover:decoration-[#074E34]">
+                security questionnaire response template
+              </Link>{" "}
+              library for more copy-ready patterns):
+            </p>
+            <div className="bg-[#EBF3EF]/60 border border-[#C2DDD0] rounded-xl p-5 mb-6">
+              <p className="font-mono text-xs sm:text-sm text-[#074E34] font-semibold">
+                [Direct Status: No / Not Applicable] + [Architectural Scope Boundary] + [Compensating Control + Source Citation]
+              </p>
+            </div>
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div className="bg-white p-5 rounded-xl border border-[#E7E5DE]">
+                <span className="font-mono text-xs font-semibold text-[#074E34] uppercase tracking-wider block mb-2">
+                  Example 1: Customer-Managed Keys (BYOK)
+                </span>
+                <p className="text-xs text-[#566155] leading-relaxed">
+                  <strong className="text-[#1A1C19]">Buyer Question:</strong> Do you support customer-managed encryption keys (BYOK) in AWS KMS?
+                </p>
+                <p className="text-xs text-[#1A1C19] leading-relaxed mt-2 bg-[#FAF9F6] p-3 rounded border border-[#E7E5DE]">
+                  &ldquo;No. All customer tenant data is encrypted at rest using AES-256 via platform-managed AWS KMS envelope keys rotated annually. Strict logical tenant isolation and KMS key access controls are verified in SOC 2 Type II (Control CC6.1, p. 28).&rdquo;
+                </p>
+              </div>
+              <div className="bg-white p-5 rounded-xl border border-[#E7E5DE]">
+                <span className="font-mono text-xs font-semibold text-[#074E34] uppercase tracking-wider block mb-2">
+                  Example 2: Quarterly Penetration Testing
+                </span>
+                <p className="text-xs text-[#566155] leading-relaxed">
+                  <strong className="text-[#1A1C19]">Buyer Question:</strong> Do you perform independent manual penetration tests every quarter?
+                </p>
+                <p className="text-xs text-[#1A1C19] leading-relaxed mt-2 bg-[#FAF9F6] p-3 rounded border border-[#E7E5DE]">
+                  &ldquo;No. An independent CREST-accredited third party conducts full grey-box application and API penetration testing annually (Penetration Test Executive Summary, p. 2). As a compensating control, automated SAST/DAST and dependency vulnerability scans execute on every pull request in CI/CD (ISP Section 7.4, p. 14).&rdquo;
                 </p>
               </div>
             </div>
@@ -341,36 +511,39 @@ export default function FastQuestionnaireGuidePage() {
 
           {/* Section 3: Hallucination Prevention */}
           <section className="mb-12">
-            <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-4">
+            <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-4 flex items-center gap-2">
+              <ShieldCheck className="w-5 h-5 text-[#28664A]" />
               How to Guarantee Zero AI Hallucinations in Compliance Reviews
             </h2>
             <p className="text-sm text-[#566155] leading-relaxed mb-4">
-              Hallucinations in customer security reviews can void enterprise contracts or expose a SaaS startup to severe liability. Ensure your automation tool adheres to three technical constraints:
+              Hallucinations in customer security reviews can void enterprise contracts or expose a SaaS startup to severe liability. Ensure your automation pipeline enforces three strict engineering constraints:
             </p>
             <ul className="text-sm text-[#566155] space-y-2.5 mb-6">
               <li className="flex items-start gap-2">
                 <CheckCircle2 className="w-4 h-4 text-[#28664A] shrink-0 mt-0.5" />
-                <span><strong>Closed-World Assumption:</strong> The model is constrained to know only what is present in your uploaded documents.</span>
+                <span><strong>Closed-World Assumption:</strong> Retrieval is constrained strictly to your six uploaded compliance artifacts—never open-web training priors.</span>
               </li>
               <li className="flex items-start gap-2">
                 <CheckCircle2 className="w-4 h-4 text-[#28664A] shrink-0 mt-0.5" />
-                <span><strong>Verifiable Sentence Attribution:</strong> Every claim in the draft response must highlight the corresponding sentence in your source audit report.</span>
+                <span><strong>Verifiable Sentence Attribution:</strong> Every claim in the draft response maps back to an exact section and page number in your source audit report or policy.</span>
               </li>
               <li className="flex items-start gap-2">
                 <CheckCircle2 className="w-4 h-4 text-[#28664A] shrink-0 mt-0.5" />
-                <span><strong>Zero Outbox Automation:</strong> Responses remain local drafts until a human reviewer authorizes export.</span>
+                <span><strong>Zero Outbox Automation:</strong> Responses remain staged drafts until a named human reviewer verifies gaps and authorizes export.</span>
               </li>
             </ul>
           </section>
 
           {/* Related Links */}
           <section className="mb-12">
-            <h2 className="font-sans text-lg font-semibold text-[#1A1C19] mb-4">Related Guides & Resources</h2>
+            <h2 className="font-sans text-lg font-semibold text-[#1A1C19] mb-4">Related Guides &amp; Resources</h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
               {[
+                { href: "/resources/speed-up-security-reviews", label: "How to Speed Up Security Reviews", desc: "Tactical workflow changes that eliminate deal bottlenecks." },
+                { href: "/resources/security-questionnaire-knowledge-base", label: "Building a Questionnaire Knowledge Base", desc: "Why document-grounded indexing beats brittle Q&A tables." },
+                { href: "/resources/security-questionnaire-response-template", label: "Security Questionnaire Response Templates", desc: "Copy-ready answers for IAM, encryption, and compensating controls." },
                 { href: "/resources/security-questionnaire-examples", label: "50 Security Questionnaire Examples & Answers", desc: "Detailed breakdown of the most common vendor questions." },
                 { href: "/resources/best-security-questionnaire-automation-software", label: "Top 8 Automation Software Compared", desc: "Honest evaluation of market leaders and pricing." },
-                { href: "/resources/vendor-security-questionnaire-guide", label: "Complete Vendor Risk Assessment Guide", desc: "30 questions, risk tiering, and red flags." },
                 { href: "/resources/sig-vs-sig-lite", label: "Shared Assessments SIG vs SIG Lite", desc: "Full SIG vs SIG Lite scope and negotiation script." },
               ].map((link) => (
                 <Link key={link.href} href={link.href} className="group bg-white p-4 rounded-lg border border-[#E7E5DE] hover:border-[#28664A]/40 transition-colors flex items-start gap-3">
@@ -432,7 +605,7 @@ export default function FastQuestionnaireGuidePage() {
                   How should a vendor handle questions about controls they do not currently support?
                 </h3>
                 <p className="text-xs text-[#566155] leading-relaxed">
-                  Answer transparently with 'No' or 'Compensating Control.' Explain your alternative risk mitigation strategy honestly. Attempting to disguise an unsupported control with vague marketing text creates contractual breach risk during formal customer audits.
+                  Answer transparently with &apos;No&apos; or &apos;Compensating Control.&apos; Explain your alternative risk mitigation strategy honestly. Attempting to disguise an unsupported control with vague marketing text creates contractual breach risk during formal customer audits.
                 </p>
               </div>
             </div>

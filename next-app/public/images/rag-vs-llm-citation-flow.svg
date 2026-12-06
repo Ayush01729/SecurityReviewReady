@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 440" width="1040" height="440" role="img">
+  <defs>
+    <style>
+      .title { font: 600 18px system-ui, -apple-system, sans-serif; fill: #1A1C19; }
+      .sub { font: 500 13px system-ui, -apple-system, sans-serif; fill: #566155; }
+      .box-title { font: 600 14px system-ui, -apple-system, sans-serif; fill: #1A1C19; }
+      .box-text { font: 400 12px system-ui, -apple-system, sans-serif; fill: #566155; }
+      .mono { font: 600 11px ui-monospace, SFMono-Regular, monospace; fill: #074E34; }
+      .mono-red { font: 600 11px ui-monospace, SFMono-Regular, monospace; fill: #BA1A1A; }
+      .white { font: 600 13px system-ui, -apple-system, sans-serif; fill: #FFFFFF; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#28664A"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#BA1A1A"/>
+    </marker>
+  </defs>
+  <rect width="1040" height="440" rx="16" fill="#FAF9F6" stroke="#E7E5DE" stroke-width="2"/>
+  
+  <text x="36" y="42" class="title">Raw LLM Chatbots vs. Deterministic Grounded Citation Engine</text>
+  <text x="36" y="64" class="sub">Why ungrounded AI creates MSA/DPA liability while citation-locked RAG flags missing proof explicitly</text>
+
+  <!-- Top lane: Raw LLM -->
+  <rect x="36" y="92" width="968" height="136" rx="12" fill="#FFF8F8" stroke="#F0C7C7" stroke-width="1.5"/>
+  <text x="56" y="118" class="mono-red">UNSAFE PATH: RAW LLM / GENERIC CHATBOT</text>
+  <rect x="56" y="136" width="195" height="68" rx="8" fill="#FFFFFF" stroke="#E7E5DE"/>
+  <text x="72" y="162" class="box-title">1. Buyer Question</text>
+  <text x="72" y="182" class="box-text">"Do you use HSM keys?"</text>
+  <line x1="255" y1="170" x2="295" y2="170" stroke="#BA1A1A" stroke-width="2" marker-end="url(#arrow-red)"/>
+
+  <rect x="300" y="136" width="215" height="68" rx="8" fill="#FFFFFF" stroke="#E7E5DE"/>
+  <text x="316" y="162" class="box-title">2. Parametric Memory</text>
+  <text x="316" y="182" class="box-text">Guesses common SaaS answer</text>
+  <line x1="519" y1="170" x2="559" y2="170" stroke="#BA1A1A" stroke-width="2" marker-end="url(#arrow-red)"/>
+
+  <rect x="564" y="136" width="215" height="68" rx="8" fill="#FFFFFF" stroke="#E7E5DE"/>
+  <text x="580" y="162" class="box-title">3. Confident Hallucination</text>
+  <text x="580" y="182" class="box-text">"Yes, FIPS 140-3 HSM enabled"</text>
+  <line x1="783" y1="170" x2="818" y2="170" stroke="#BA1A1A" stroke-width="2" marker-end="url(#arrow-red)"/>
+
+  <rect x="822" y="136" width="164" height="68" rx="8" fill="#BA1A1A"/>
+  <text x="838" y="164" class="white">Contractual Breach</text>
+  <text x="838" y="184" style="font:400 11px system-ui,sans-serif;fill:#FFE5E5">Zero page proof; audit fail</text>
+
+  <!-- Bottom lane: SRR -->
+  <rect x="36" y="252" width="968" height="156" rx="12" fill="#F0F7F4" stroke="#C2DDD0" stroke-width="1.5"/>
+  <text x="56" y="278" class="mono">AUDIT-SAFE PATH: SECURITY REVIEW READY GROUNDED ENGINE</text>
+  <rect x="56" y="296" width="175" height="86" rx="8" fill="#FFFFFF" stroke="#C2DDD0"/>
+  <text x="70" y="322" class="box-title">1. Parse Question</text>
+  <text x="70" y="342" class="box-text">Excel / CAIQ / Portal</text>
+  <text x="70" y="360" class="box-text">preserves formulas</text>
+  <line x1="235" y1="339" x2="268" y2="339" stroke="#28664A" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="272" y="296" width="195" height="86" rx="8" fill="#FFFFFF" stroke="#C2DDD0"/>
+  <text x="286" y="322" class="box-title">2. Evidence Retrieval</text>
+  <text x="286" y="342" class="box-text">SOC 2 PDF, ISO 27001,</text>
+  <text x="286" y="360" class="box-text">Security Policy §4.2</text>
+  <line x1="471" y1="339" x2="504" y2="339" stroke="#28664A" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="508" y="296" width="240" height="86" rx="8" fill="#FFFFFF" stroke="#28664A" stroke-width="1.5"/>
+  <text x="522" y="320" class="box-title">3. Citation OR Gap Refusal</text>
+  <text x="522" y="340" class="box-text">Match -> Exact PDF page + quote</text>
+  <text x="522" y="358" class="box-text">No proof -> Explicit [GAP FLAG]</text>
+  <line x1="752" y1="339" x2="786" y2="339" stroke="#28664A" stroke-width="2" marker-end="url(#arrow)"/>
+
+  <rect x="790" y="296" width="196" height="86" rx="8" fill="#28664A"/>
+  <text x="806" y="324" class="white">4. Human Approval</text>
+  <text x="806" y="344" style="font:400 11px system-ui,sans-serif;fill:#EBF3EF">1-click verify + audit trail</text>
+  <text x="806" y="362" style="font:400 11px system-ui,sans-serif;fill:#EBF3EF">Zero unvetted exports</text>
+
+</svg>

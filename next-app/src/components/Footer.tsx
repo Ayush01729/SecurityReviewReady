@@ -35,8 +35,7 @@ export function Footer() {
               </span>
             </Link>
             <p className="font-sans text-[13.5px] text-[#566155] max-w-sm leading-relaxed">
-              A simpler, dependable way to handle customer security reviews. Grounded in your verified
-              evidence, approved by your team.
+              Security Review Ready is security questionnaire automation software that drafts page-cited answers for CAIQ, SIG, DDQ, and custom Excel sheets from your SOC 2 reports and policies for B2B SaaS teams and fractional CISOs.
             </p>
             <div className="flex items-center gap-3 pt-1">
               <a
@@ -67,6 +66,9 @@ export function Footer() {
               </Link>
               <Link href="/security" className="hover:text-[#1A1C19] transition-colors">
                 Security & Governance
+              </Link>
+              <Link href="/about" className="hover:text-[#1A1C19] transition-colors">
+                About &amp; Scope
               </Link>
               <Link href="/#calculator" className="hover:text-[#1A1C19] transition-colors">
                 ROI Calculator

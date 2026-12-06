@@ -3,6 +3,7 @@ import Link from "@/components/Link";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { InlineCta } from "@/components/InlineCta";
+import { ArticleVisual } from "@/components/ArticleVisual";
 import {
   FileText,
   ShieldCheck,
@@ -19,16 +20,16 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "How It Works: AI Security Questionnaire Engine | Security Review Ready",
+  title: "How It Works: Grounded Questionnaire AI [2026]",
   description:
-    "Explore how Security Review Ready ingests your SOC 2 reports, policies, and trust documentation to auto-complete enterprise security questionnaires with 100% verified citations.",
+    "See how Security Review Ready ingests SOC 2 reports and policies, drafts cited answers, and preserves Excel macros with human sign-off. Try free.",
   alternates: {
     canonical: "/how-it-works",
   },
   openGraph: {
-    title: "How It Works: AI Security Questionnaire Engine | Security Review Ready",
+    title: "How It Works: Grounded Questionnaire AI [2026]",
     description:
-      "A deep dive into our 3-stage architecture: verified evidence ingestion, grounded citation matching, and human-in-the-loop review.",
+      "A 3-stage architecture: verified evidence ingestion, grounded citation matching, and human-in-the-loop review.",
     url: "https://securityreviewready.com/how-it-works",
     siteName: "Security Review Ready",
     type: "website",
@@ -189,9 +190,17 @@ export default function HowItWorksPage() {
               How Security Review Ready Works
             </h1>
             <p className="mt-4 text-base sm:text-lg text-[#566155] max-w-2xl leading-relaxed">
-              A 3-stage grounded workflow designed to turn days of repetitive security spreadsheet work into minutes of verified human verification.
+              A 3-stage grounded workflow designed to turn days of repetitive security spreadsheet work into minutes of human verification with exact page citations.
             </p>
           </div>
+
+          <ArticleVisual
+            src="/images/srr-parallel-pipeline.png"
+            alt="Security Review Ready parallel ingestion pipeline connecting SOC 2 Type II PDFs, trust centers, and Terraform docs to concurrent buyer queues"
+            caption="Live workspace view: single evidence ingestion feeding four concurrent customer security review queues with 0.12s grounded matching."
+            width={1360}
+            height={850}
+          />
 
           {/* 3-Stage Architecture Cards */}
           <section className="space-y-10 mb-16">
@@ -244,6 +253,14 @@ export default function HowItWorksPage() {
           </section>
 
           {/* Comparison Callout: Grounded vs Generic AI */}
+          <ArticleVisual
+            src="/images/srr-evidence-inspector.png"
+            alt="Verified Evidence Inspector showing REQ-042 answer grounded in Security & Encryption Policy Section 4.2 with 98% match and human approval button"
+            caption="Human-in-the-loop verification: reviewers validate exact quoted evidence from Security Policy §4.2 before approving any response."
+            width={1360}
+            height={620}
+          />
+
           <section className="bg-white rounded-xl border border-[#E7E5DE] p-6 sm:p-8 mb-16 shadow-sm">
             <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-4">
               Why Grounded Citations Beat Generic AI
@@ -320,6 +337,17 @@ export default function HowItWorksPage() {
           </section>
 
           {/* Inline CTA */}
+          <p className="text-sm text-[#566155] mb-6 text-center">
+            Review our{" "}
+            <Link href="/about" className="text-[#074E34] underline underline-offset-2 font-medium">
+              product scope and team architecture
+            </Link>{" "}
+            or inspect{" "}
+            <Link href="/security" className="text-[#074E34] underline underline-offset-2 font-medium">
+              AES-256 and zero-training security controls
+            </Link>
+            .
+          </p>
           <InlineCta
             source="How It Works Page"
             badge="Try the Workflow Free"

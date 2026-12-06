@@ -1,0 +1,57 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 395" width="1040" height="395" role="img">
+  <defs>
+    <style>
+      .title { font: 600 18px system-ui, -apple-system, sans-serif; fill: #1A1C19; }
+      .sub { font: 500 13px system-ui, -apple-system, sans-serif; fill: #566155; }
+      .box-title { font: 600 14px system-ui, -apple-system, sans-serif; fill: #1A1C19; }
+      .box-text { font: 400 12px system-ui, -apple-system, sans-serif; fill: #566155; }
+      .mono { font: 600 11px ui-monospace, SFMono-Regular, monospace; fill: #074E34; }
+      .mono-red { font: 600 11px ui-monospace, SFMono-Regular, monospace; fill: #BA1A1A; }
+      .white { font: 600 13px system-ui, -apple-system, sans-serif; fill: #FFFFFF; }
+    </style>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#28664A"/>
+    </marker>
+    <marker id="arrow-red" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#BA1A1A"/>
+    </marker>
+  </defs>
+  <rect width="1040" height="395" rx="16" fill="#FAF9F6" stroke="#E7E5DE" stroke-width="2"/>
+  
+  <text x="36" y="42" class="title">Vendor Inherent Risk Tiering Matrix: Choosing the Right Questionnaire Depth</text>
+  <text x="36" y="64" class="sub">Enterprise TPRM programs calibrate questionnaire scope to data sensitivity, network access, and business criticality</text>
+
+  <rect x="36" y="96" width="306" height="270" rx="12" fill="#FFF8F8" stroke="#E5BABA"/>
+  <text x="56" y="126" class="mono-red">TIER 1: CRITICAL / HIGH RISK</text>
+  <text x="56" y="150" class="box-title">PII, PHI, PCI, or Prod Access</text>
+  <text x="56" y="180" class="box-text">• Core SaaS, Payroll, AI Assistants</text>
+  <text x="56" y="202" class="box-text">• Direct SSO / API customer data</text>
+  <text x="56" y="224" class="box-text">• Regulated under HIPAA / DORA / SEC</text>
+  <rect x="56" y="256" width="266" height="90" rx="8" fill="#FFFFFF" stroke="#E5BABA"/>
+  <text x="70" y="280" class="mono-red">ASSESSMENT REQUIRED:</text>
+  <text x="70" y="302" class="box-text">SIG Core (850+ Qs) or Custom DDQ</text>
+  <text x="70" y="322" class="box-text">+ SOC 2 Type II + Annual Pen Test</text>
+
+  <rect x="367" y="96" width="306" height="270" rx="12" fill="#F0F7F4" stroke="#28664A" stroke-width="1.5"/>
+  <text x="387" y="126" class="mono">TIER 2: MODERATE / IMPORTANT</text>
+  <text x="387" y="150" class="box-title">Internal Business &amp; Telemetry Data</text>
+  <text x="387" y="180" class="box-text">• Analytics, Marketing, Ops SaaS</text>
+  <text x="387" y="202" class="box-text">• Corporate employee logins only</text>
+  <text x="387" y="224" class="box-text">• Limited non-sensitive customer records</text>
+  <rect x="387" y="256" width="266" height="90" rx="8" fill="#FFFFFF" stroke="#C2DDD0"/>
+  <text x="401" y="280" class="mono">ASSESSMENT REQUIRED:</text>
+  <text x="401" y="302" class="box-text">SIG Lite (125 Qs) or CAIQ v4 (261)</text>
+  <text x="401" y="322" class="box-text">+ SOC 2 / ISO 27001 Verification</text>
+
+  <rect x="698" y="96" width="306" height="270" rx="12" fill="#FFFFFF" stroke="#E7E5DE"/>
+  <text x="718" y="126" class="mono">TIER 3: LOW RISK</text>
+  <text x="718" y="150" class="box-title">Public Data or No System Access</text>
+  <text x="718" y="180" class="box-text">• Design agencies, PR, public tools</text>
+  <text x="718" y="202" class="box-text">• Zero corporate network integration</text>
+  <text x="718" y="224" class="box-text">• Easily replaceable within 7 days</text>
+  <rect x="718" y="256" width="266" height="90" rx="8" fill="#FAF9F6" stroke="#E7E5DE"/>
+  <text x="732" y="280" class="mono">ASSESSMENT REQUIRED:</text>
+  <text x="732" y="302" class="box-text">Lightweight 25–30 Q Checklist</text>
+  <text x="732" y="322" class="box-text">+ Standard DPA / Terms Check</text>
+
+</svg>

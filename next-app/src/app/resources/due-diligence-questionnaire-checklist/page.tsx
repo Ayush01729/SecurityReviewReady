@@ -3,6 +3,7 @@ import Link from "@/components/Link";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { InlineCta } from "@/components/InlineCta";
+import { ArticleVisual } from "@/components/ArticleVisual";
 import {
   ShieldCheck,
   Lock,
@@ -22,14 +23,14 @@ import {
 export const metadata: Metadata = {
   title: "Due Diligence Checklist: 50-Point DDQ Guide [2026]",
   description:
-    "50-point due diligence questionnaire checklist across 7 risk domains, complete with required evidence artifacts, a 1-5 DDQ scoring model, and common pitfalls.",
+    "Use this 50-point due diligence questionnaire checklist across 7 risk domains with exact evidence artifacts and a 1–5 DDQ maturity scoring rubric.",
   alternates: {
     canonical: "/resources/due-diligence-questionnaire-checklist",
   },
   openGraph: {
     title: "Due Diligence Checklist: 50-Point DDQ Guide [2026]",
     description:
-      "50-point due diligence questionnaire checklist (DDQ checklist) covering Security Controls, Data Privacy, Compliance, Business Continuity, Access Management, Incident Response, and Sub-Processing.",
+      "Use this 50-point due diligence questionnaire checklist across 7 risk domains with exact evidence artifacts and a 1–5 DDQ maturity scoring rubric.",
     url: "https://securityreviewready.com/resources/due-diligence-questionnaire-checklist",
     siteName: "Security Review Ready",
     type: "article",
@@ -67,9 +68,9 @@ const articleSchema = {
   "@id": "https://securityreviewready.com/resources/due-diligence-questionnaire-checklist#article",
   "headline": "Due Diligence Questionnaire Checklist: 50 Essential Questions for Vendor Assessment",
   "description":
-    "A 50-point due diligence questionnaire checklist (DDQ checklist) organized across 7 vendor risk domains, including required evidence artifacts, a 1-5 maturity scoring rubric, and common assessment pitfalls.",
+    "Use this 50-point due diligence questionnaire checklist across 7 risk domains with exact evidence artifacts and a 1–5 DDQ maturity scoring rubric.",
   "datePublished": "2026-11-27T00:00:00Z",
-  "dateModified": "2026-11-27T00:00:00Z",
+  "dateModified": "2026-12-06T00:00:00Z",
   "author": {
     "@type": "Person",
     "name": "Security Review Ready Team",
@@ -86,7 +87,7 @@ const articleSchema = {
   },
   "mainEntityOfPage":
     "https://securityreviewready.com/resources/due-diligence-questionnaire-checklist",
-  "wordCount": 2650,
+  "wordCount": 3200,
 };
 
 const faqSchema = {
@@ -671,7 +672,7 @@ export default function DueDiligenceQuestionnaireChecklistPage() {
           <header className="border-b border-[#E7E5DE] pb-10 mb-12">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EBF3EF] border border-[#C2DDD0] text-[#074E34] text-xs font-mono font-medium mb-4">
               <ClipboardCheck className="w-3.5 h-3.5" />
-              50-Point DDQ Checklist · Updated November 2026
+              50-Point DDQ Checklist · Updated December 2026
             </div>
 
             <h1 className="font-sans text-3xl sm:text-4xl font-semibold text-[#1A1C19] mb-4 leading-tight">
@@ -698,6 +699,14 @@ export default function DueDiligenceQuestionnaireChecklistPage() {
               </p>
             </div>
           </header>
+
+          <ArticleVisual
+            src="/images/srr-evidence-inspector.png"
+            width={2384}
+            height={1090}
+            alt="50-point due diligence checklist item linked to exact SOC 2 Type II evidence inside Security Review Ready"
+            caption="Figure 1: Auditing every DDQ checklist control against verifiable document excerpts before submission."
+          />
 
           {/* Section 2: What is a Due Diligence Questionnaire Checklist? */}
           <section className="mb-14">
@@ -848,6 +857,14 @@ export default function DueDiligenceQuestionnaireChecklistPage() {
             </div>
           </section>
 
+          <ArticleVisual
+            src="/images/enterprise-review-6-step-timeline.svg"
+            width={1040}
+            height={390}
+            alt="6-step enterprise security review flow showing where DDQ checklists unlock fast sign-off"
+            caption="Figure 2: Preparing your 50-point packet upfront cuts enterprise diligence back-and-forth from weeks to days."
+          />
+
           {/* Section 4: How to Score DDQ Responses */}
           <section className="mb-14">
             <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-4 flex items-center gap-2">
@@ -870,33 +887,47 @@ export default function DueDiligenceQuestionnaireChecklistPage() {
               .
             </p>
 
-            <div className="space-y-4 mb-6">
-              {MATURITY_LEVELS.map((lvl) => (
-                <div
-                  key={lvl.score}
-                  className="bg-white border border-[#E7E5DE] rounded-xl p-5 shadow-sm flex flex-col sm:flex-row gap-4"
-                >
-                  <div className="sm:w-52 shrink-0">
-                    <span
-                      className={`inline-block font-mono text-xs font-semibold px-2.5 py-1 rounded ${lvl.badgeClass}`}
-                    >
-                      Score {lvl.score}: {lvl.label}
-                    </span>
-                  </div>
-                  <div className="flex-1 space-y-1.5 text-xs text-[#566155] leading-relaxed">
-                    <p>
-                      <strong className="text-[#1A1C19]">Control Maturity:</strong> {lvl.criteria}
-                    </p>
-                    <p>
-                      <strong className="text-[#1A1C19]">Evidence Standard:</strong>{" "}
-                      {lvl.evidenceStrength}
-                    </p>
-                    <p>
-                      <strong className="text-[#074E34]">Procurement Action:</strong> {lvl.action}
-                    </p>
-                  </div>
-                </div>
-              ))}
+            <div className="overflow-x-auto my-8 border border-[#E7E5DE] rounded-xl bg-white">
+              <table className="w-full border-collapse">
+                <thead>
+                  <tr>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      Score
+                    </th>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      Maturity Definition
+                    </th>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      Required Evidence
+                    </th>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      Procurement Outcome
+                    </th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {MATURITY_LEVELS.map((lvl) => (
+                    <tr key={lvl.score}>
+                      <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top whitespace-nowrap">
+                        <span
+                          className={`inline-block font-mono text-xs font-semibold px-2.5 py-1 rounded ${lvl.badgeClass}`}
+                        >
+                          Score {lvl.score}: {lvl.label}
+                        </span>
+                      </td>
+                      <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                        {lvl.criteria}
+                      </td>
+                      <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                        {lvl.evidenceStrength}
+                      </td>
+                      <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                        {lvl.action}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
             </div>
 
             <div className="p-5 rounded-xl bg-[#F0F7F4] border border-[#C2DDD0] text-sm">
@@ -917,7 +948,155 @@ export default function DueDiligenceQuestionnaireChecklistPage() {
             </div>
           </section>
 
-          {/* Section 5: Common DDQ Mistakes to Avoid */}
+          {/* Section 5: Practitioner Execution: AI Subprocessors, Conditional Approval & Trust Center Parity */}
+          <section className="mb-14">
+            <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-4 flex items-center gap-2">
+              <ShieldCheck className="w-6 h-6 text-[#28664A]" />
+              Practitioner Field Notes: AI Subprocessors, Conditional Thresholds &amp; Trust Center Parity
+            </h2>
+            <p className="text-[#566155] leading-relaxed mb-6">
+              Completing or grading the 50 controls above is only half the workflow. Enterprise GRC
+              teams reject or delay deals when surface-level answers contradict downstream AI data
+              flows, miss conditional approval thresholds, or drift from public Trust Center
+              commitments. Apply these three engineering checks before signing off on any DDQ packet:
+            </p>
+
+            <div className="space-y-6">
+              <div className="bg-white border border-[#E7E5DE] rounded-xl p-6 shadow-sm">
+                <h3 className="font-sans text-base sm:text-lg font-semibold text-[#1A1C19] mb-2">
+                  1. Fourth-Party AI Subprocessor Audit Checks
+                </h3>
+                <p className="text-sm text-[#566155] leading-relaxed mb-3">
+                  Modern SaaS products route customer payloads through foundation model APIs, vector
+                  stores, embedding pipelines, and LLM observability tracers that rarely appear in
+                  older SOC 2 system descriptions. When auditing{" "}
+                  <strong className="text-[#1A1C19]">PRV-07</strong> and{" "}
+                  <strong className="text-[#1A1C19]">SUB-01 through SUB-06</strong>, verify the
+                  technical boundary rather than relying on broad &ldquo;we do not train on customer
+                  data&rdquo; claims:
+                </p>
+                <ul className="list-disc pl-5 space-y-1.5 text-sm text-[#566155] leading-relaxed mb-3">
+                  <li>
+                    Confirm inference endpoints operate under enforceable{" "}
+                    <strong className="text-[#1A1C19]">Zero Data Retention (ZDR)</strong> or
+                    enterprise API agreements that disable abuse-monitoring prompt retention, not
+                    standard consumer or developer-tier workspaces.
+                  </li>
+                  <li>
+                    Verify cross-region failover behavior: if a vendor commits to EU data residency
+                    (<strong className="text-[#1A1C19]">PRV-04</strong>), check whether regional
+                    rate-limit fallbacks spill inference or embedding jobs into US endpoints.
+                  </li>
+                  <li>
+                    Inspect logging and evaluation fourth parties (APM, error trackers, prompt eval
+                    tools) to confirm PII and secret redaction executes inside the vendor VPC before
+                    telemetry egress.
+                  </li>
+                </ul>
+                <p className="text-sm text-[#566155] leading-relaxed">
+                  For deeper supply-chain tiering, combine these checks with our{" "}
+                  <Link
+                    href="/resources/third-party-risk-assessment-questionnaire"
+                    className="text-[#28664A] font-medium underline underline-offset-2 hover:text-[#074E34]"
+                  >
+                    third-party risk assessment questionnaire
+                  </Link>{" "}
+                  scoring model.
+                </p>
+              </div>
+
+              <div className="bg-white border border-[#E7E5DE] rounded-xl p-6 shadow-sm">
+                <h3 className="font-sans text-base sm:text-lg font-semibold text-[#1A1C19] mb-2">
+                  2. The 1–5 Maturity Threshold Buyers Require for Conditional Approval
+                </h3>
+                <p className="text-sm text-[#566155] leading-relaxed mb-3">
+                  Enterprise buyers do not expect Score 5 across every line item on day one. Instead,
+                  security reviewers distinguish <strong className="text-[#1A1C19]">conditional approval bands</strong>{" "}
+                  from non-negotiable pass/fail gates:
+                </p>
+                <ul className="list-disc pl-5 space-y-1.5 text-sm text-[#566155] leading-relaxed mb-3">
+                  <li>
+                    <strong className="text-[#1A1C19]">Conditional approval band (3.2–3.7 weighted average):</strong>{" "}
+                    Tier 1 vendors with Score 2 or Score 3 on operational-automation rows—such as
+                    lacking automated SCIM deprovisioning (<strong className="text-[#1A1C19]">ACC-02</strong>)
+                    or formal quarterly restoration test logs (<strong className="text-[#1A1C19]">BCP-04</strong>)—typically
+                    win conditional sign-off when backed by a signed{" "}
+                    <strong className="text-[#1A1C19]">30-to-90-day Security Remediation Rider</strong>{" "}
+                    and interim compensating controls (for example, SAML SSO enforcement plus manual
+                    monthly access recertification).
+                  </li>
+                  <li>
+                    <strong className="text-[#1A1C19]">Hard Score &lt; 3 disqualifiers:</strong>{" "}
+                    Buyers routinely block onboarding regardless of overall score if{" "}
+                    <strong className="text-[#1A1C19]">SEC-01</strong> (AES-256 at rest),{" "}
+                    <strong className="text-[#1A1C19]">SEC-03</strong> (TLS 1.2+),{" "}
+                    <strong className="text-[#1A1C19]">ACC-01</strong> (workforce MFA),{" "}
+                    <strong className="text-[#1A1C19]">PRV-05</strong> (tenant isolation), or{" "}
+                    <strong className="text-[#1A1C19]">INC-02</strong> (24–72 hour breach notice)
+                    fall below Score 3.
+                  </li>
+                </ul>
+                <p className="text-sm text-[#566155] leading-relaxed">
+                  When a control sits at Level 2 or Level 3, structure the remediation commitment
+                  using a clean{" "}
+                  <Link
+                    href="/resources/security-questionnaire-response-template"
+                    className="text-[#28664A] font-medium underline underline-offset-2 hover:text-[#074E34]"
+                  >
+                    security questionnaire response template
+                  </Link>{" "}
+                  so buyer GRC and legal teams can approve the compensating control without extra
+                  follow-up cycles.
+                </p>
+              </div>
+
+              <div className="bg-white border border-[#E7E5DE] rounded-xl p-6 shadow-sm">
+                <h3 className="font-sans text-base sm:text-lg font-semibold text-[#1A1C19] mb-2">
+                  3. Cross-Checking DDQ Checklist Rows Against Live Trust Center Terms
+                </h3>
+                <p className="text-sm text-[#566155] leading-relaxed mb-3">
+                  The fastest way to trigger a protracted legal redline—or fail a buyer audit—is a
+                  mismatch between the spreadsheet DDQ and the vendor&apos;s public Trust Center or
+                  DPA. Before exporting your final responses, run a three-way parity check:
+                </p>
+                <ul className="list-disc pl-5 space-y-1.5 text-sm text-[#566155] leading-relaxed mb-3">
+                  <li>
+                    <strong className="text-[#1A1C19]">Subprocessor registry parity:</strong> Verify
+                    that every vendor listed under <strong className="text-[#1A1C19]">SUB-01</strong>{" "}
+                    matches the live Trust Center subprocessor table and DPA annex, including
+                    recently added AI infrastructure providers.
+                  </li>
+                  <li>
+                    <strong className="text-[#1A1C19]">Audit boundary &amp; bridge letter parity:</strong>{" "}
+                    Confirm the system name and product SKUs in your SOC 2 Type II report (
+                    <strong className="text-[#1A1C19]">CMP-01</strong>) cover the exact service
+                    being procured and that the Trust Center hosts a current bridge letter if the
+                    audit period closed over 90 days ago.
+                  </li>
+                  <li>
+                    <strong className="text-[#1A1C19]">SLA &amp; retention parity:</strong> Reconcile
+                    breach notification windows (<strong className="text-[#1A1C19]">INC-02</strong>),
+                    vulnerability remediation timelines (<strong className="text-[#1A1C19]">SEC-06</strong>),
+                    and post-termination deletion SLAs (<strong className="text-[#1A1C19]">PRV-06</strong>)
+                    across the DDQ file, Trust Center FAQs, and Master Services Agreement.
+                  </li>
+                </ul>
+                <p className="text-sm text-[#566155] leading-relaxed">
+                  Keeping spreadsheet rows, legal annexes, and Trust Center summaries pinned to one
+                  evidence index via{" "}
+                  <Link
+                    href="/resources/ddq-automation"
+                    className="text-[#28664A] font-medium underline underline-offset-2 hover:text-[#074E34]"
+                  >
+                    source-grounded DDQ automation
+                  </Link>{" "}
+                  eliminates version drift across concurrent enterprise reviews.
+                </p>
+              </div>
+            </div>
+          </section>
+
+          {/* Section 6: Common DDQ Mistakes to Avoid */}
           <section className="mb-14">
             <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-4 flex items-center gap-2">
               <XCircle className="w-6 h-6 text-[#C53929]" />
@@ -949,7 +1128,7 @@ export default function DueDiligenceQuestionnaireChecklistPage() {
             </div>
           </section>
 
-          {/* Section 6: FAQ */}
+          {/* Section 7: FAQ */}
           <section className="bg-white rounded-xl border border-[#E7E5DE] p-6 sm:p-8 mb-14 shadow-sm">
             <h2 className="font-sans text-xl font-semibold text-[#1A1C19] mb-5 flex items-center gap-2">
               <HelpCircle className="w-5 h-5 text-[#28664A]" />
@@ -968,7 +1147,7 @@ export default function DueDiligenceQuestionnaireChecklistPage() {
             </div>
           </section>
 
-          {/* Section 7: Related Guides */}
+          {/* Section 8: Related Guides */}
           <section className="mb-14">
             <h2 className="font-sans text-lg font-semibold text-[#1A1C19] mb-4">Related Guides</h2>
             <div className="grid sm:grid-cols-2 gap-4">
@@ -977,6 +1156,18 @@ export default function DueDiligenceQuestionnaireChecklistPage() {
                   href: "/resources/ddq-automation",
                   label: "DDQ Automation: Complete Guide",
                   desc: "Automate vendor and investor DDQs with verified source citations",
+                  spanFull: false,
+                },
+                {
+                  href: "/resources/third-party-risk-assessment-questionnaire",
+                  label: "Third-Party Risk Assessment Questionnaire",
+                  desc: "TPRM vendor tiering, fourth-party checks, and continuous monitoring",
+                  spanFull: false,
+                },
+                {
+                  href: "/resources/security-questionnaire-response-template",
+                  label: "Security Questionnaire Response Template",
+                  desc: "Standardized response formats and compensating control phrasing",
                   spanFull: false,
                 },
                 {

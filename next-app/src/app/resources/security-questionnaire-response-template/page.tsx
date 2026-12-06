@@ -3,6 +3,7 @@ import Link from "@/components/Link";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { InlineCta } from "@/components/InlineCta";
+import { ArticleVisual } from "@/components/ArticleVisual";
 import {
   FileText,
   ShieldCheck,
@@ -22,17 +23,16 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Security Questionnaire Response Template [Free 2026]",
+  title: "Security Questionnaire Response Template [30 Q&As]",
   description:
-    "Free security questionnaire response template with 30 ready-to-use answers across 6 control domains, bracketed customization fields, and SOC 2/ISO 27001 evidence citations.",
+    "Copy 30 ready-to-use security questionnaire response templates across 6 control domains, complete with bracketed variables and SOC 2 citations.",
   alternates: {
     canonical: "/resources/security-questionnaire-response-template",
   },
   openGraph: {
-    title:
-      "Security Questionnaire Response Template: 30 Ready-to-Use Answers by Control Domain",
+    title: "Security Questionnaire Response Template [30 Q&As]",
     description:
-      "Copy-and-customize vendor questionnaire response template covering Access Control, Data Encryption, Incident Response, Business Continuity, Compliance, and Vendor Management.",
+      "Copy 30 ready-to-use security questionnaire response templates across 6 control domains, complete with bracketed variables and SOC 2 citations.",
     url: "https://securityreviewready.com/resources/security-questionnaire-response-template",
     siteName: "Security Review Ready",
     type: "article",
@@ -87,7 +87,7 @@ const articleSchema = {
     },
   },
   "datePublished": "2026-11-27",
-  "dateModified": "2026-11-27",
+  "dateModified": "2026-12-06",
   "mainEntityOfPage":
     "https://securityreviewready.com/resources/security-questionnaire-response-template",
 };
@@ -504,6 +504,65 @@ const RESPONSE_DOMAINS: DomainGroup[] = [
   },
 ];
 
+const VARIABLE_CHEAT_SHEET = [
+  {
+    variable: "[ENCRYPTION_KEY_SERVICE]",
+    whatToFillIn:
+      "Exact KMS/HSM service, FIPS validation level, and key rotation cadence (e.g., AWS KMS with FIPS 140-3 HSMs, 365-day auto-rotation; Template 08).",
+    sourceDocument:
+      "Cryptographic Key Management Policy, Terraform/KMS IAM config, and SOC 2 Type II Section III",
+  },
+  {
+    variable: "[BREACH_SLA_HOURS]",
+    whatToFillIn:
+      "Contractual maximum hours to notify customers after confirming a data breach (e.g., 24, 48, or 72 hours; Template 12).",
+    sourceDocument:
+      "Signed Customer Data Processing Addendum (DPA) & Master Services Agreement (MSA) Security Exhibit",
+  },
+  {
+    variable: "[SOC2_AUDIT_PERIOD]",
+    whatToFillIn:
+      "Exact start/end observation dates, Trust Services Criteria in scope, CPA firm name, and bridge letter status (Template 21).",
+    sourceDocument:
+      "SOC 2 Type II Report Cover Page, Independent Service Auditor Report, and Bridge Letter",
+  },
+  {
+    variable: "[PEN_TEST_VENDOR]",
+    whatToFillIn:
+      "Independent testing firm name, assessment date, scope (web app, API, cloud), and remediation status of Critical/High findings (Template 15).",
+    sourceDocument:
+      "Annual Third-Party Penetration Test Executive Attestation Letter & Remediation Tracker",
+  },
+  {
+    variable: "[BACKUP_RPO_RTO]",
+    whatToFillIn:
+      "Tier-1 Recovery Time Objective and Recovery Point Objective validated in testing (e.g., RTO < 4 hours, RPO < 15 minutes; Template 17).",
+    sourceDocument:
+      "Business Continuity & Disaster Recovery (BC/DR) Plan & Latest Failover Exercise Report",
+  },
+  {
+    variable: "[IDP_PROVIDER]",
+    whatToFillIn:
+      "Corporate SSO/IdP platform and enforced MFA factor types (e.g., Okta with FIDO2/WebAuthn for production; Template 01).",
+    sourceDocument:
+      "Access Control Policy, Corporate IdP MFA Policy Export, and SOC 2 Type II CC6.1",
+  },
+  {
+    variable: "[CRITICAL_CVE_SLA]",
+    whatToFillIn:
+      "Maximum remediation window by CVSS tier (e.g., Critical 9.0–10.0 within 7 days, High within 30 days; Template 14).",
+    sourceDocument:
+      "Vulnerability & Patch Management Policy and CI/CD Container/Dependency Scan Gate Logs",
+  },
+  {
+    variable: "[SUBPROCESSOR_URL]",
+    whatToFillIn:
+      "Public trust portal URL listing subprocessor names, purposes, hosting regions, and notice subscription mechanism (Template 27).",
+    sourceDocument:
+      "Trust Center Subprocessor Register, Executed Vendor DPAs, and SOC 2 Type II CC9.2",
+  },
+];
+
 const CUSTOMIZATION_VARIABLES = [
   {
     variable: "[Okta / Entra ID / Google Workspace]",
@@ -553,9 +612,19 @@ const FAQS = [
 
 const RELATED_GUIDES = [
   {
+    href: "/resources/security-questionnaire-template",
+    label: "Security Questionnaire Template (Blank Framework)",
+    desc: "Compare blank question templates with ready-to-use response copy across domains.",
+  },
+  {
     href: "/resources/security-questionnaire-examples",
     label: "50 Security Questionnaire Examples & Answers",
     desc: "35 vendor Q&As with auditor intent plus 20 buyer-side evaluation questions.",
+  },
+  {
+    href: "/resources/templates/vendor-security-questionnaire-excel",
+    label: "Vendor Security Questionnaire Excel Template",
+    desc: "Downloadable spreadsheet structure with status dropdowns and evidence columns.",
   },
   {
     href: "/resources/how-to-answer-security-questionnaires-fast",
@@ -571,11 +640,6 @@ const RELATED_GUIDES = [
     href: "/resources/vendor-security-questionnaire-guide",
     label: "Vendor Security Questionnaire Guide",
     desc: "Control domains, buyer scoring rubrics, and red flags that stall deals.",
-  },
-  {
-    href: "/resources/security-questionnaire-automation",
-    label: "Security Questionnaire Automation Guide",
-    desc: "Time breakdowns, tool evaluation checklist, and Excel formula preservation.",
   },
 ];
 
@@ -693,6 +757,14 @@ export default function SecurityQuestionnaireResponseTemplatePage() {
             </section>
           </header>
 
+          <ArticleVisual
+            src="/images/srr-evidence-inspector.png"
+            width={2384}
+            height={1090}
+            alt="Pre-approved security questionnaire response template matched to exact SOC 2 paragraph evidence"
+            caption="Figure 1: Pairing reusable response templates with live paragraph citations so answers stay audit-accurate."
+          />
+
           {/* Section 2: Why You Need a Security Questionnaire Response Template */}
           <section className="bg-white p-6 sm:p-8 rounded-xl border border-[#E7E5DE] mb-12 shadow-sm">
             <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-3 flex items-center gap-2">
@@ -754,6 +826,138 @@ export default function SecurityQuestionnaireResponseTemplatePage() {
                   and policy section numbers passes third-party risk reviews on
                   the first pass.
                 </span>
+              </div>
+            </div>
+          </section>
+
+          {/* Section 2.5: 3 Practitioner Rules for Response Templates */}
+          <section className="bg-white p-6 sm:p-8 rounded-xl border border-[#E7E5DE] mb-12 shadow-sm space-y-6">
+            <div>
+              <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-3 flex items-center gap-2">
+                <ShieldCheck className="w-5 h-5 text-[#28664A]" />
+                Three Practitioner Rules Before You Copy Any Template
+              </h2>
+              <p className="text-sm sm:text-base text-[#566155] leading-relaxed">
+                Most teams treat a questionnaire library like static marketing
+                copy. Experienced security engineers structure their{" "}
+                <strong className="text-[#1A1C19]">
+                  security questionnaire response template
+                </strong>{" "}
+                around three operational guardrails so answers hold up under
+                enterprise TPRM scrutiny and legal review.
+              </p>
+            </div>
+
+            <div className="space-y-4 text-xs sm:text-sm text-[#566155]">
+              <div className="p-5 rounded-xl bg-[#FAF9F6] border border-[#E7E5DE]">
+                <h3 className="font-sans text-base font-semibold text-[#1A1C19] mb-2">
+                  1. Pre-Written Bracketed Answers vs. Blank Templates
+                </h3>
+                <p className="leading-relaxed mb-2">
+                  A blank{" "}
+                  <Link
+                    href="/resources/security-questionnaire-template"
+                    className="text-[#28664A] underline underline-offset-2 font-medium"
+                  >
+                    security questionnaire template
+                  </Link>{" "}
+                  or{" "}
+                  <Link
+                    href="/resources/templates/vendor-security-questionnaire-excel"
+                    className="text-[#28664A] underline underline-offset-2 font-medium"
+                  >
+                    vendor security questionnaire Excel sheet
+                  </Link>{" "}
+                  gives you the rows to ask—not the prose to answer. Starting
+                  from empty cells forces engineers to rewrite the same MFA,
+                  KMS, and backup explanations from scratch on every deal.
+                </p>
+                <p className="leading-relaxed">
+                  Pre-written bracketed answers solve the opposite risk: they
+                  standardize auditor-friendly sentence structure while forcing
+                  explicit verification of mutable parameters (such as{" "}
+                  <code className="px-1 py-0.5 rounded bg-white border border-[#E7E5DE] font-mono text-xs text-[#074E34]">
+                    [BREACH_SLA_HOURS]
+                  </code>{" "}
+                  or{" "}
+                  <code className="px-1 py-0.5 rounded bg-white border border-[#E7E5DE] font-mono text-xs text-[#074E34]">
+                    [SOC2_AUDIT_PERIOD]
+                  </code>
+                  ). If you want to compare phrasing across buyer intents, pair
+                  these templates with our{" "}
+                  <Link
+                    href="/resources/security-questionnaire-examples"
+                    className="text-[#28664A] underline underline-offset-2 font-medium"
+                  >
+                    50 security questionnaire examples
+                  </Link>
+                  .
+                </p>
+              </div>
+
+              <div className="p-5 rounded-xl bg-[#FAF9F6] border border-[#E7E5DE]">
+                <h3 className="font-sans text-base font-semibold text-[#1A1C19] mb-2">
+                  2. Mandatory Evidence Citations Attached to Every Reply
+                </h3>
+                <p className="leading-relaxed mb-2">
+                  An uncited &ldquo;Yes&rdquo; is the #1 cause of follow-up
+                  clarification loops. Enterprise risk analysts validate claims
+                  by cross-checking your spreadsheet against your{" "}
+                  <strong className="text-[#1A1C19]">
+                    SOC 2 Type II report
+                  </strong>
+                  , ISO 27001 Statement of Applicability, and signed DPA.
+                </p>
+                <p className="leading-relaxed">
+                  Attach a specific control ID and internal artifact to every
+                  template reply (for example,{" "}
+                  <code className="px-1 py-0.5 rounded bg-white border border-[#E7E5DE] font-mono text-xs text-[#074E34]">
+                    SOC 2 Type II CC6.6 &middot; Cryptography Policy Section 3.2
+                  </code>
+                  ). When a buyer&rsquo;s workbook separates Column C
+                  (&ldquo;Yes / No / Partial&rdquo;) from Column D
+                  (&ldquo;Comments / Evidence&rdquo;), put the direct compliance
+                  status in Column C and the citation-backed template text in
+                  Column D.
+                </p>
+              </div>
+
+              <div className="p-5 rounded-xl bg-[#FAF9F6] border border-[#E7E5DE]">
+                <h3 className="font-sans text-base font-semibold text-[#1A1C19] mb-2">
+                  3. How to Phrase Unsupported Controls Transparently Without Failing Procurement
+                </h3>
+                <p className="leading-relaxed mb-3">
+                  Never stretch a &ldquo;Yes&rdquo; for a capability you do not
+                  yet operate—such as customer-managed encryption keys (BYOK),
+                  dedicated single-tenant hosting, or a 12-hour breach
+                  notification SLA when your DPA commits to 48 hours. False
+                  affirmatives surface during SOC 2 review or MSA redlines and
+                  destroy buyer trust.
+                </p>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+                  <div className="p-3.5 rounded-lg bg-white border border-[#E7E5DE]">
+                    <span className="font-mono text-[11px] uppercase tracking-wider text-[#566155] block mb-1">
+                      Avoid (Fails Audit Cross-Check)
+                    </span>
+                    <p className="text-[#1A1C19] leading-relaxed">
+                      &ldquo;Yes, we support customer-managed encryption keys
+                      and isolate every enterprise customer.&rdquo;
+                    </p>
+                  </div>
+                  <div className="p-3.5 rounded-lg bg-[#EBF3EF]/40 border border-[#C2DDD0]">
+                    <span className="font-mono text-[11px] uppercase tracking-wider text-[#074E34] font-semibold block mb-1">
+                      Use (Compensating Control Pattern)
+                    </span>
+                    <p className="text-[#1A1C19] leading-relaxed">
+                      &ldquo;Not currently supported for BYOK. Compensating
+                      control: tenant records are logically isolated via
+                      PostgreSQL RLS and encrypted at rest using dedicated
+                      per-environment KMS keys in AWS KMS (FIPS 140-3 HSMs;
+                      SOC 2 CC6.6). Customer-managed KMS keys are targeted for{" "}
+                      [Q3 2027].&rdquo;
+                    </p>
+                  </div>
+                </div>
               </div>
             </div>
           </section>
@@ -842,59 +1046,117 @@ export default function SecurityQuestionnaireResponseTemplatePage() {
             {/* Domain Groups & 30 Template Cards */}
             <div className="space-y-12">
               {RESPONSE_DOMAINS.map((domain) => (
-                <div key={domain.id} id={domain.id} className="scroll-mt-24">
-                  <div className="border-b border-[#E7E5DE] pb-3 mb-6">
-                    <h3 className="font-sans text-xl sm:text-2xl font-semibold text-[#1A1C19]">
-                      {domain.title}
-                    </h3>
-                    <p className="text-xs sm:text-sm text-[#566155] mt-1 leading-relaxed">
-                      {domain.summary}
-                    </p>
-                  </div>
+                <div key={domain.id}>
+                  <div id={domain.id} className="scroll-mt-24">
+                    <div className="border-b border-[#E7E5DE] pb-3 mb-6">
+                      <h3 className="font-sans text-xl sm:text-2xl font-semibold text-[#1A1C19]">
+                        {domain.title}
+                      </h3>
+                      <p className="text-xs sm:text-sm text-[#566155] mt-1 leading-relaxed">
+                        {domain.summary}
+                      </p>
+                    </div>
 
-                  <div className="space-y-6">
-                    {domain.items.map((item) => (
-                      <div
-                        key={item.code}
-                        className="bg-white rounded-xl border border-[#E7E5DE] p-6 sm:p-7 shadow-sm"
-                      >
-                        <div className="flex flex-wrap items-center gap-3 mb-2">
-                          <span className="font-mono text-xs font-bold text-[#074E34] px-2 py-0.5 rounded bg-[#EBF3EF] border border-[#C2DDD0]">
-                            Item {item.num}
-                          </span>
-                          <span className="font-mono text-xs text-[#566155] uppercase tracking-wider">
-                            {domain.shortTitle} &middot; {item.code}
-                          </span>
-                        </div>
-
-                        <h4 className="font-sans text-base sm:text-lg font-semibold text-[#1A1C19] mb-4">
-                          &ldquo;{item.question}&rdquo;
-                        </h4>
-
-                        <div className="space-y-3 text-xs sm:text-sm">
-                          <div className="p-4 rounded-lg bg-[#EBF3EF]/40 border border-[#C2DDD0]">
-                            <strong className="text-[#074E34] block mb-1 font-mono text-xs uppercase tracking-wider">
-                              Template Answer (Customize Bracketed Fields):
-                            </strong>
-                            <p className="text-xs sm:text-sm text-[#1A1C19] leading-relaxed">
-                              {item.answer}
-                            </p>
-                          </div>
-
-                          <div className="p-3 rounded bg-[#FAF9F6] border border-[#E7E5DE]">
-                            <strong className="text-[#1A1C19] block mb-0.5 text-xs">
-                              Evidence to Cite:
-                            </strong>
-                            <span className="text-[#074E34] font-mono text-xs leading-relaxed">
-                              {item.evidence}
+                    <div className="space-y-6">
+                      {domain.items.map((item) => (
+                        <div
+                          key={item.code}
+                          className="bg-white rounded-xl border border-[#E7E5DE] p-6 sm:p-7 shadow-sm"
+                        >
+                          <div className="flex flex-wrap items-center gap-3 mb-2">
+                            <span className="font-mono text-xs font-bold text-[#074E34] px-2 py-0.5 rounded bg-[#EBF3EF] border border-[#C2DDD0]">
+                              Item {item.num}
+                            </span>
+                            <span className="font-mono text-xs text-[#566155] uppercase tracking-wider">
+                              {domain.shortTitle} &middot; {item.code}
                             </span>
                           </div>
+
+                          <h4 className="font-sans text-base sm:text-lg font-semibold text-[#1A1C19] mb-4">
+                            &ldquo;{item.question}&rdquo;
+                          </h4>
+
+                          <div className="space-y-3 text-xs sm:text-sm">
+                            <div className="p-4 rounded-lg bg-[#EBF3EF]/40 border border-[#C2DDD0]">
+                              <strong className="text-[#074E34] block mb-1 font-mono text-xs uppercase tracking-wider">
+                                Template Answer (Customize Bracketed Fields):
+                              </strong>
+                              <p className="text-xs sm:text-sm text-[#1A1C19] leading-relaxed">
+                                {item.answer}
+                              </p>
+                            </div>
+
+                            <div className="p-3 rounded bg-[#FAF9F6] border border-[#E7E5DE]">
+                              <strong className="text-[#1A1C19] block mb-0.5 text-xs">
+                                Evidence to Cite:
+                              </strong>
+                              <span className="text-[#074E34] font-mono text-xs leading-relaxed">
+                                {item.evidence}
+                              </span>
+                            </div>
+                          </div>
                         </div>
-                      </div>
-                    ))}
+                      ))}
+                    </div>
                   </div>
+                  {domain.id === "incident-response" && (
+                    <ArticleVisual
+                      src="/images/soc2-sections-mapping.svg"
+                      width={1040}
+                      height={420}
+                      alt="SOC 2 report section map showing which section populates each response template domain"
+                      caption="Figure 2: Attaching exact SOC 2 section references to standard encryption, IAM, and IR template responses."
+                    />
+                  )}
                 </div>
               ))}
+            </div>
+          </section>
+
+          {/* Section 3.5: Variable Cheat Sheet */}
+          <section className="mb-12">
+            <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-3 flex items-center gap-2">
+              <FileText className="w-5 h-5 text-[#28664A]" />
+              Template Variable Cheat Sheet
+            </h2>
+            <p className="text-sm sm:text-base text-[#566155] leading-relaxed">
+              Before exporting any workbook, resolve every bracketed field
+              against its canonical source of truth below so engineering,
+              security, and legal commitments never drift across deals.
+            </p>
+            <div className="overflow-x-auto my-8 border border-[#E7E5DE] rounded-xl bg-white">
+              <table className="w-full text-left border-collapse">
+                <thead>
+                  <tr>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      Placeholder Variable
+                    </th>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      What to Fill In
+                    </th>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      Source Document Where It Lives
+                    </th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {VARIABLE_CHEAT_SHEET.map((row) => (
+                    <tr key={row.variable}>
+                      <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                        <code className="font-mono text-xs font-semibold text-[#074E34] bg-[#EBF3EF]/60 px-1.5 py-0.5 rounded whitespace-nowrap">
+                          {row.variable}
+                        </code>
+                      </td>
+                      <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                        {row.whatToFillIn}
+                      </td>
+                      <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                        {row.sourceDocument}
+                      </td>
+                    </tr>
+                  ))}
+                </tbody>
+              </table>
             </div>
           </section>
 

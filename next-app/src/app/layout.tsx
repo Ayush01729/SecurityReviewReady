@@ -26,38 +26,14 @@ export const viewport: Viewport = {
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: "Security Questionnaire Automation for B2B SaaS | Security Review Ready",
-  description:
-    "Security Review Ready automates security questionnaires for B2B SaaS teams. Complete CAIQ, SIG, DDQ, and custom vendor assessments in minutes with 100% verified source citations and zero hallucinations.",
-  keywords: [
-    "Security Questionnaire Automation",
-    "Security Questionnaire Software",
-    "vCISO Security Questionnaire",
-    "Fractional CISO Questionnaire Automation",
-    "AI Security Questionnaire",
-    "Vendor Security Assessment Automation",
-    "Vendor Risk Questionnaire Automation",
-    "DDQ Automation",
-    "Security Review Automation",
-    "SOC 2 Vendor Assessment",
-    "CAIQ v4",
-    "SIG Questionnaire",
-    "Enterprise Security Review",
-    "B2B SaaS Compliance",
-    "Conveyor Alternative",
-    "Whistic Alternative",
-    "Wolfia Alternative",
-    "Vanta Questionnaire Alternative",
-  ],
-  authors: [{ name: "Security Review Ready" }],
-  alternates: {
-    canonical: "/",
+  title: {
+    default: "Security Questionnaire Automation | Security Review Ready",
+    template: "%s",
   },
+  description:
+    "Automate B2B SaaS security questionnaires (CAIQ, SIG, DDQ) in minutes with 100% verified source citations and human sign-off. Try your first sheet free.",
+  authors: [{ name: "Security Review Ready Team" }],
   openGraph: {
-    title: "Security Questionnaire Automation for B2B SaaS | Security Review Ready",
-    description:
-      "Complete CAIQ, SIG, DDQ, and custom vendor security questionnaires in minutes. 100% verified source citations, zero hallucinations, human-in-the-loop review.",
-    url: siteUrl,
     siteName: "Security Review Ready",
     locale: "en_US",
     type: "website",
@@ -73,9 +49,6 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Security Questionnaire Automation for B2B SaaS | Security Review Ready",
-    description:
-      "Complete CAIQ, SIG, DDQ, and custom vendor security questionnaires in minutes. 100% verified source citations, zero hallucinations.",
     images: ["/og-image.png"],
   },
   icons: {
@@ -140,6 +113,13 @@ const jsonLd = {
           "url": "https://securityreviewready.com/security",
           "name": "Security and Governance",
           "description": "SOC 2 Type II audit, AES-256 KMS encryption, and zero public AI model training architecture."
+        },
+        {
+          "@type": "AboutPage",
+          "@id": "https://securityreviewready.com/about",
+          "url": "https://securityreviewready.com/about",
+          "name": "About Security Review Ready",
+          "description": "Security Review Ready is security questionnaire automation software that drafts page-cited answers for CAIQ, SIG, DDQ, and custom Excel sheets from your SOC 2 reports and policies for B2B SaaS teams and fractional CISOs."
         }
       ]
     },
@@ -150,7 +130,7 @@ const jsonLd = {
       "url": "https://securityreviewready.com/",
       "logo": "https://securityreviewready.com/icon.svg",
       "description":
-        "Enterprise vendor security assessment automation and questionnaire workspace for B2B SaaS teams.",
+        "Security Review Ready is security questionnaire automation software that drafts page-cited answers for CAIQ, SIG, DDQ, and custom Excel sheets from your SOC 2 reports and policies for B2B SaaS teams and fractional CISOs.",
       "email": "team@securityreviewready.com",
       "sameAs": [
         "https://twitter.com/securityreviewready",
@@ -191,7 +171,7 @@ const jsonLd = {
         "Vendor Portal Helper for OneTrust, Whistic, Conveyor, and ServiceNow"
       ],
       "description":
-        "AI security questionnaire automation engine that ingests SOC 2 reports, ISO 27001 certificates, and trust center documentation to draft verified, source-cited responses to CAIQ, SIG, DDQ, and custom vendor security assessments.",
+        "Security Review Ready is security questionnaire automation software that drafts page-cited answers for CAIQ, SIG, DDQ, and custom Excel sheets from your SOC 2 reports and policies for B2B SaaS teams and fractional CISOs.",
       "category": "Security Questionnaire Automation Software",
       "releaseNotes": "Free pilot tier: submit your first customer security questionnaire and receive source-cited responses in under 24 hours.",
     },

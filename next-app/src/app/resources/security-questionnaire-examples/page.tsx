@@ -3,6 +3,7 @@ import Link from "@/components/Link";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { InlineCta } from "@/components/InlineCta";
+import { ArticleVisual } from "@/components/ArticleVisual";
 import {
   FileText,
   ShieldCheck,
@@ -22,14 +23,14 @@ import {
 export const metadata: Metadata = {
   title: "50 Security Questionnaire Examples + Answers [2026]",
   description:
-    "50 real security questionnaire examples with verified answers. Covers vendor responses (access control, encryption, incident response) and 20 buyer questions to ask vendors.",
+    "Browse 50 real security questionnaire examples with audit-proof answers, evidence docs, and 20 buyer red-flag checks. Copy or automate yours today.",
   alternates: {
     canonical: "/resources/security-questionnaire-examples",
   },
   openGraph: {
-    title: "50 Security Questionnaire Examples: Questions & Answers (2026 Guide)",
+    title: "50 Security Questionnaire Examples + Answers [2026]",
     description:
-      "A complete guide to security questionnaire questions: 35 vendor responses with audit evidence and 20 questions enterprise buyers should ask vendors.",
+      "Browse 50 real security questionnaire examples with audit-proof answers, evidence docs, and 20 buyer red-flag checks. Copy or automate yours today.",
     url: "https://securityreviewready.com/resources/security-questionnaire-examples",
     siteName: "Security Review Ready",
     type: "article",
@@ -64,9 +65,9 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  "headline": "50 Security Questionnaire Examples: Questions and Answers for Vendors and Buyers (2026)",
+  "headline": "50 Security Questionnaire Examples + Answers [2026]",
   "description":
-    "Real-world examples of enterprise vendor security questionnaire questions, dissecting auditor intent, evidence requirements, and verified answer wording for both vendors and buyers.",
+    "Browse 50 real security questionnaire examples with audit-proof answers, evidence docs, and 20 buyer red-flag checks. Copy or automate yours today.",
   "author": {
     "@type": "Person",
     "name": "Security Review Ready Team",
@@ -81,7 +82,7 @@ const articleSchema = {
     },
   },
   "datePublished": "2026-10-31",
-  "dateModified": "2026-11-24",
+  "dateModified": "2026-12-06",
 };
 
 const faqSchema = {
@@ -555,16 +556,143 @@ export default function SecurityQuestionnaireExamplesPage() {
               <span className="px-2.5 py-0.5 rounded bg-[#EBF3EF] text-[#074E34] font-medium">
                 Control Matrix Reference
               </span>
-              <span>Updated November 2026</span>
-              <span>22 min read</span>
+              <span>Updated December 2026</span>
+              <span>24 min read</span>
             </div>
             <h1 className="font-sans text-3xl sm:text-4xl lg:text-[44px] font-semibold tracking-tight text-[#1A1C19] leading-tight">
-              50 Security Questionnaire Examples: Questions & Answers for Vendors & Buyers
+              50 Security Questionnaire Examples: Questions &amp; Answers for Vendors &amp; Buyers
             </h1>
             <p className="mt-4 text-base sm:text-lg text-[#566155] leading-relaxed">
-              A comprehensive guide to enterprise security questionnaires. Dissects 35 real vendor security questions with auditor intent, evidence requirements, and verified answer wording, plus 20 questions enterprise buyers should ask suppliers.
+              Security questionnaire examples cluster around 6 high-scrutiny domains: encryption (AES-256 at rest, TLS 1.3 in transit), identity access (SSO/MFA enforcement), vulnerability management (annual third-party pen tests), incident response (breach notification SLAs), business continuity (RTO/RPO targets), and sub-processor governance. Below are verified vendor questions with auditor intent and model answers, plus red-flag buyer checks.
+            </p>
+            <p className="mt-4 text-base sm:text-lg text-[#566155] leading-relaxed">
+              Enterprise procurement teams reject vague answers like &apos;Yes, data is encrypted.&apos; Every high-scoring response states the exact control mechanism, scope, cadence, and supporting proof document (for example, SOC 2 Type II Control CC6.7 or Security Policy §4.2).
             </p>
           </header>
+
+          {/* Side-by-Side Comparison Table */}
+          <section className="mb-10">
+            <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] tracking-tight mb-2">
+              Rejected Vague Answer vs Audit-Proof Cited Answer
+            </h2>
+            <p className="text-sm text-[#566155] leading-relaxed mb-4">
+              Enterprise Third-Party Risk Management (TPRM) reviewers score answers on specificity and verifiability. Compare the vague responses that trigger follow-up audit holds against cited answers that pass on first pass:
+            </p>
+            <div className="overflow-x-auto my-8 border border-[#E7E5DE] rounded-xl bg-white">
+              <table className="w-full border-collapse">
+                <thead>
+                  <tr>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      Domain
+                    </th>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      Question
+                    </th>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      Rejected Vague Answer
+                    </th>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
+                      Audit-Proof Cited Answer
+                    </th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top font-semibold">
+                      Encryption
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      How is customer data encrypted at rest and in transit?
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      &ldquo;Yes, data is encrypted using industry-standard encryption.&rdquo;
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      &ldquo;AES-256 via AWS KMS (annual rotation) at rest across RDS, S3, and EBS; TLS 1.3 (TLS 1.2 min) in transit. Per SOC 2 Type II CC6.7 &amp; Security Policy §4.2.&rdquo;
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top font-semibold">
+                      Identity Access
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      Is MFA enforced for production infrastructure access?
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      &ldquo;Yes, our engineers use MFA on company accounts.&rdquo;
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      &ldquo;Mandatory FIDO2/WebAuthn or TOTP MFA enforced via Okta SSO for 100% of AWS, GitHub, and prod DB access; SMS disabled. Per SOC 2 CC6.1.&rdquo;
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top font-semibold">
+                      Vulnerability Management
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      How often do you run pen tests and patch critical CVEs?
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      &ldquo;We scan regularly and patch critical bugs quickly.&rdquo;
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      &ldquo;Annual third-party grey-box pen test (executive summary under NDA); CVSS 9.0–10.0 patched within 48–72 hours. Per Vulnerability Policy §5.1.&rdquo;
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top font-semibold">
+                      Incident Response
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      What is your breach notification SLA for confirmed incidents?
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      &ldquo;We notify affected customers as soon as reasonably possible.&rdquo;
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      &ldquo;Written notice within 48 hours of confirming a customer-data incident, backed by annual tabletop testing and DPA §6. Per SOC 2 CC7.3–CC7.4.&rdquo;
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top font-semibold">
+                      Business Continuity
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      What are your RTO/RPO targets and backup verification cadence?
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      &ldquo;Daily cloud backups run automatically with high availability.&rdquo;
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      &ldquo;RTO under 4 hours, RPO under 1 hour via multi-AZ replication; isolated staging backup restore tested quarterly. Per SOC 2 CC9.1 &amp; BC/DR Plan §2.1.&rdquo;
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top font-semibold">
+                      Sub-Processor Governance
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      How do you vet subprocessors and notify buyers of additions?
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      &ldquo;We only partner with reputable cloud infrastructure providers.&rdquo;
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      &ldquo;Annual SOC 2 Type II / ISO 27001 review prior to onboarding; public Trust Center register with 30-day advance subscription alerts. Per Vendor Policy §3.2.&rdquo;
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </section>
+
+          <ArticleVisual
+            src="/images/srr-evidence-inspector.png"
+            width={2384}
+            height={1090}
+            alt="Screenshot showing security question matched against exact Security Policy section paragraph"
+            caption="Figure 1: Side-by-side mapping between a buyer encryption question and the exact cited policy excerpt."
+          />
 
           {/* Context Overview */}
           <section className="bg-white p-6 rounded-xl border border-[#E7E5DE] mb-12 shadow-sm">
@@ -647,6 +775,80 @@ export default function SecurityQuestionnaireExamplesPage() {
                 </div>
               </div>
             ))}
+          </section>
+
+          <ArticleVisual
+            src="/images/soc2-sections-mapping.svg"
+            width={1040}
+            height={420}
+            alt="Diagram mapping SOC 2 Sections I through V to buyer security questionnaire domains"
+            caption="Figure 2: How enterprise procurement maps SOC 2 report sections to vendor questionnaire proof."
+          />
+
+          {/* Practitioner Nuance: Rejection Triggers, Auditor Intent & Pre-SOC 2 Scoping */}
+          <section className="bg-white rounded-xl border border-[#E7E5DE] p-6 sm:p-8 mb-12 shadow-sm space-y-6">
+            <div>
+              <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] tracking-tight mb-2">
+                Why Procurement Rejects Technically Accurate Answers
+              </h2>
+              <p className="text-sm text-[#566155] leading-relaxed">
+                Most deal stalls happen because an engineering team treats a security questionnaire as a yes/no form rather than a risk-verification artifact. Three recurring patterns trigger manual TPRM escalation even when the underlying infrastructure is sound:
+              </p>
+            </div>
+
+            <div className="space-y-4">
+              <div className="p-4 rounded-lg bg-[#FAF9F6] border border-[#E7E5DE]">
+                <h3 className="font-sans text-base font-semibold text-[#1A1C19] mb-1.5 flex items-center gap-2">
+                  <AlertTriangle className="w-4 h-4 text-[#074E34]" />
+                  1. Real Rejection Triggers: Unexplained &ldquo;N/A&rdquo; &amp; Conflated Encryption Layers
+                </h3>
+                <p className="text-xs sm:text-sm text-[#566155] leading-relaxed">
+                  Entering a bare &ldquo;N/A&rdquo; on physical security, media sanitization, or backup encryption rows signals an incomplete review—analysts expect an explicit inheritance statement (for example, &ldquo;Inherited from AWS us-east-1 SOC 2 Type II data center controls&rdquo;). Equally common is answering a database column-level encryption question by citing TLS 1.3 in transit or disk-level EBS encryption without distinguishing transport encryption, storage-volume encryption, and application-layer field encryption.
+                </p>
+              </div>
+
+              <div className="p-4 rounded-lg bg-[#FAF9F6] border border-[#E7E5DE]">
+                <h3 className="font-sans text-base font-semibold text-[#1A1C19] mb-1.5 flex items-center gap-2">
+                  <ShieldCheck className="w-4 h-4 text-[#074E34]" />
+                  2. Auditor Intent vs. Procurement Checkbox (SOC 2 CC6.2 Offboarding)
+                </h3>
+                <p className="text-xs sm:text-sm text-[#566155] leading-relaxed">
+                  A procurement checkbox asks &ldquo;Do you revoke terminated user access within 24 hours?&rdquo; Answering &ldquo;Yes&rdquo; misses the auditor intent behind SOC 2 CC6.2: verifying that an automated SCIM deprovisioning trigger revokes SSO sessions, cloud IAM keys, GitHub tokens, and VPN certificates synchronously so an offboarded engineer cannot retain orphaned API credentials. Stating the identity provider (Okta/Google Workspace), SCIM workflow, and ticket audit trail closes the check immediately.
+                </p>
+              </div>
+
+              <div className="p-4 rounded-lg bg-[#FAF9F6] border border-[#E7E5DE]">
+                <h3 className="font-sans text-base font-semibold text-[#1A1C19] mb-1.5 flex items-center gap-2">
+                  <CheckCircle2 className="w-4 h-4 text-[#074E34]" />
+                  3. Scope-Scoping Nuance for Pre-SOC 2 Startups Using Compensating Controls
+                </h3>
+                <p className="text-xs sm:text-sm text-[#566155] leading-relaxed">
+                  Seed and Series A vendors without a completed SOC 2 Type II report pass enterprise due diligence by bounding scope clearly and presenting verifiable compensating controls. Define the exact production boundary (such as an isolated AWS VPC with zero customer data in staging), cite inherited cloud provider SOC 2 Type II certifications, and attach concrete proof: an accredited annual penetration test executive summary, signed DPA, automated CI/CD SAST/dependency logs, and your active SOC 2 observation window start and target issuance dates.
+                </p>
+              </div>
+            </div>
+
+            <div className="pt-2 border-t border-[#E7E5DE] flex flex-col sm:flex-row sm:items-center justify-between gap-3 text-xs sm:text-sm text-[#566155]">
+              <span>
+                Need a reusable spreadsheet structure or pre-written policy blocks?
+              </span>
+              <div className="flex flex-wrap items-center gap-4">
+                <Link
+                  href="/resources/security-questionnaire-template"
+                  className="inline-flex items-center gap-1 font-medium text-[#074E34] hover:text-[#28664A] underline underline-offset-2"
+                >
+                  Security Questionnaire Template
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+                <Link
+                  href="/resources/security-questionnaire-response-template"
+                  className="inline-flex items-center gap-1 font-medium text-[#074E34] hover:text-[#28664A] underline underline-offset-2"
+                >
+                  Response Template Library
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+              </div>
+            </div>
           </section>
 
           {/* Buyer Perspective Section */}

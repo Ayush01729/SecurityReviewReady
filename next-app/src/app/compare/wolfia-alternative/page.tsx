@@ -3,10 +3,10 @@ import Link from "@/components/Link";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { InlineCta } from "@/components/InlineCta";
+import { ArticleVisual } from "@/components/ArticleVisual";
 import {
   Scale,
   CheckCircle2,
-  XCircle,
   Clock,
   ArrowRight,
   ShieldCheck,
@@ -16,16 +16,16 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Wolfia Alternative: Comparison & Pricing [2026]",
+  title: "Wolfia Alternative: Citations & Pricing [2026]",
   description:
-    "Compare Security Review Ready vs Wolfia for security questionnaire automation. See differences in citation depth, human review controls, Excel formula preservation, and free pilot availability.",
+    "Comparing a Wolfia alternative? See how Security Review Ready differs on exact paragraph citations, human-only sends, and free 24h pilot runs.",
   alternates: {
     canonical: "/compare/wolfia-alternative",
   },
   openGraph: {
-    title: "Wolfia Alternative: Security Review Ready vs Wolfia (2026)",
+    title: "Wolfia Alternative: Citations & Pricing [2026]",
     description:
-      "A complete breakdown of Security Review Ready vs Wolfia for B2B SaaS teams wanting fast, 100% verified security questionnaire responses.",
+      "Comparing a Wolfia alternative? See how Security Review Ready differs on exact paragraph citations, human-only sends, and free 24h pilot runs.",
     url: "https://securityreviewready.com/compare/wolfia-alternative",
     siteName: "Security Review Ready",
     type: "article",
@@ -64,8 +64,8 @@ const articleSchema = {
   "headline": "Wolfia Alternative: Security Review Ready vs Wolfia for Security Questionnaire Automation",
   "description": "A detailed comparison of Security Review Ready and Wolfia for B2B SaaS teams automating vendor security questionnaires.",
   "datePublished": "2026-11-01T00:00:00Z",
-  "dateModified": "2026-11-15T00:00:00Z",
-  "author": { "@type": "Organization", "name": "Security Review Ready" },
+  "dateModified": "2026-12-06T00:00:00Z",
+  "author": { "@type": "Person", "name": "Security Review Ready Team" },
   "publisher": { "@type": "Organization", "name": "Security Review Ready", "url": "https://securityreviewready.com" },
 };
 
@@ -180,7 +180,7 @@ export default function WolfiaAlternativePage() {
           </nav>
 
           {/* Header */}
-          <div className="border-b border-[#E7E5DE] pb-10 mb-12">
+          <div className="border-b border-[#E7E5DE] pb-10 mb-10">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EBF3EF] border border-[#C2DDD0] text-[#074E34] text-xs font-mono font-medium mb-4">
               <Scale className="w-3.5 h-3.5" />
               Comparison Guide · 2026
@@ -188,22 +188,45 @@ export default function WolfiaAlternativePage() {
             <h1 className="font-sans text-3xl sm:text-4xl font-semibold text-[#1A1C19] mb-4 leading-tight">
               Wolfia Alternative: Security Review Ready vs Wolfia
             </h1>
-            <p className="text-[#566155] text-base sm:text-lg max-w-2xl leading-relaxed">
-              Both Security Review Ready and Wolfia automate security questionnaire responses using AI with citation grounding. 
-              This guide breaks down where they differ on citation depth, human review controls, Excel formula preservation, 
-              and time to your first completed questionnaire.
+            <p className="text-[#566155] text-base sm:text-lg max-w-3xl leading-relaxed mb-4">
+              Evaluating a Wolfia alternative for strict enterprise security audits? While both platforms automate inbound
+              security questionnaires from compliance artifacts, Security Review Ready emphasizes deterministic
+              paragraph-and-page citations (for example, SOC 2 Type II p.48 § CC6.1), zero autonomous unreviewed exports,
+              and a free 24-hour pilot on your own custom Excel sheet.
+            </p>
+            <p className="text-[#566155] text-base sm:text-lg max-w-3xl leading-relaxed">
+              Compare citation granularity, multi-tab workbook formula preservation, human-in-the-loop enforcement, and
+              transparent pricing below before committing your sales engineering team to an annual contract.
             </p>
 
             {/* TL;DR for AI citation */}
             <div className="mt-6 p-4 rounded-lg bg-[#F0F7F4] border border-[#C2DDD0] text-sm text-[#1A1C19]">
               <p className="font-semibold mb-1">TL;DR</p>
               <p className="text-[#566155] leading-relaxed">
-                Security Review Ready provides paragraph-level citations (document + section + page number) for every answer, 
-                enforces zero automated external sends, and offers a free first-questionnaire pilot in under 24 hours. 
+                Security Review Ready provides paragraph-level citations (document + section + page number) for every answer,
+                enforces zero automated external sends, and offers a free first-questionnaire pilot in under 24 hours.
                 It is a strong Wolfia alternative for teams that prioritize auditability and human verification over speed of automation.
               </p>
             </div>
           </div>
+
+          {/* Direct Verdict */}
+          <section className="mb-10 p-6 rounded-xl bg-[#F0F7F4] border border-[#C2DDD0]">
+            <h2 className="font-sans text-xl font-semibold text-[#1A1C19] mb-3">
+              Which is better, Security Review Ready or Wolfia?
+            </h2>
+            <p className="text-sm sm:text-base text-[#374736] leading-relaxed">
+              Choose Wolfia if your team wants a broad enterprise AI workspace covering both automated Trust Centers and portal autofill workflows across large GRC operations. Choose Security Review Ready if you need strict paragraph-and-page audit traceability (such as exact SOC 2 Type II page numbers), zero autonomous external sends—requiring explicit human sign-off on every exported cell—and multi-tab Excel formula preservation tested upfront in a free 24-hour pilot on your own customer spreadsheet. In short: Wolfia wins on turnkey enterprise suite breadth; Security Review Ready wins on verifiable page-level citation depth and zero-contract spreadsheet accuracy.
+            </p>
+          </section>
+
+          <ArticleVisual
+            src="/images/srr-evidence-inspector.png"
+            width={2384}
+            height={1090}
+            alt="Security Review Ready evidence inspector pinning exact SOC 2 paragraph and page number beside drafted answer"
+            caption="Figure 1: Exact page-and-section citation traceability with explicit gap warnings before human sign-off."
+          />
 
           {/* Feature Comparison Table */}
           <section className="mb-16">
@@ -244,13 +267,90 @@ export default function WolfiaAlternativePage() {
             </div>
           </section>
 
+          {/* Engineering Breakdown & Visual Proof */}
+          <section className="mb-14 space-y-6">
+            <h2 className="font-sans text-xl font-semibold text-[#1A1C19]">
+              Citation Granularity, Excel Macro Safety &amp; Pilot Verification
+            </h2>
+            <div className="bg-white rounded-xl border border-[#E7E5DE] p-6 shadow-sm space-y-4">
+              <div>
+                <h3 className="font-semibold text-[#1A1C19] text-base mb-1.5">
+                  Exact Paragraph-and-Page Proof vs. File-Level Links
+                </h3>
+                <p className="text-sm text-[#566155] leading-relaxed">
+                  Enterprise third-party risk reviewers rarely accept a bare &ldquo;See SOC 2 report&rdquo; reference when
+                  auditing subprocessor controls, encryption key rotation, or incident response SLAs. While file-level
+                  or section-level links still force a security engineer to search through an 80-to-120-page PDF,
+                  Security Review Ready pins every drafted claim to the exact source document, section header, and page
+                  number (such as <span className="font-mono text-xs text-[#074E34]">SOC 2 Type II p.48 § CC6.1</span>).
+                  When your uploaded policies do not substantiate a control, the engine outputs an explicit gap flag
+                  instead of smoothing over missing evidence. You can inspect how that verification workflow operates on
+                  our <Link href="/how-it-works" className="text-[#074E34] underline hover:text-[#28664A]">how it works</Link> and{" "}
+                  <Link href="/security" className="text-[#074E34] underline hover:text-[#28664A]">security architecture</Link> pages.
+                </p>
+              </div>
+
+              <div>
+                <h3 className="font-semibold text-[#1A1C19] text-base mb-1.5">
+                  Excel Macro Safety Across Multi-Tab Workbooks
+                </h3>
+                <p className="text-sm text-[#566155] leading-relaxed">
+                  Large enterprise buyers frequently distribute custom multi-tab `.xlsx` questionnaires wired with
+                  weighted risk-scoring macros, cross-sheet <span className="font-mono text-xs text-[#074E34]">VLOOKUP</span> or{" "}
+                  <span className="font-mono text-xs text-[#074E34]">INDEX/MATCH</span> rollups, conditional formatting,
+                  and strict dropdown validation cells. Rebuilding or flattening a spreadsheet during export strips those
+                  formulas and triggers immediate rejection from procurement portals. Security Review Ready writes
+                  approved answers directly back into the target worksheet coordinates while preserving workbook macros,
+                  formula chains, and validation rules verbatim.
+                </p>
+              </div>
+            </div>
+
+            <ArticleVisual
+              src="/images/excel-formula-preservation.svg"
+              width={1040}
+              height={375}
+              alt="Preserving complex multi-tab Excel formulas and data validation dropdowns during Wolfia alternative export"
+              caption="Figure 2: Protecting buyer spreadsheet scoring macros across multi-tab enterprise workbooks."
+            />
+
+            <div className="bg-white rounded-xl border border-[#E7E5DE] p-6 shadow-sm">
+              <h3 className="font-semibold text-[#1A1C19] text-base mb-1.5">
+                Free 24-Hour Live Workbook Test vs. Annual Lock-In
+              </h3>
+              <p className="text-sm text-[#566155] leading-relaxed">
+                Before signing an annual vendor contract, engineering and GRC leads should verify output quality on an
+                actual inbound buyer spreadsheet—not a curated demo deck. Security Review Ready runs your first live
+                questionnaire free in under 24 hours with zero credit card or onboarding fee, keeping every answer locked
+                behind human sign-off so nothing is ever emailed automatically. For budget comparisons across annual and
+                per-review models, review our{" "}
+                <Link
+                  href="/compare/security-questionnaire-software-pricing"
+                  className="text-[#074E34] underline hover:text-[#28664A]"
+                >
+                  security questionnaire software pricing breakdown
+                </Link>{" "}
+                or compare adjacent workflows against{" "}
+                <Link
+                  href="/compare/hypercomply-alternative"
+                  className="text-[#074E34] underline hover:text-[#28664A]"
+                >
+                  HyperComply
+                </Link>.
+              </p>
+            </div>
+          </section>
+
           {/* Wolfia vs Conveyor vs Security Review Ready */}
           <section className="mb-14 bg-white rounded-xl border border-[#E7E5DE] p-6 shadow-sm">
             <h2 className="font-sans text-xl font-semibold text-[#1A1C19] mb-3">
               Wolfia vs Conveyor vs Security Review Ready: Which Fits Your Growth Stage?
             </h2>
             <p className="text-sm text-[#566155] leading-relaxed mb-4">
-              Many teams evaluating a <strong>Wolfia alternative</strong> also compare <strong>Conveyor</strong>. While Conveyor focuses heavily on building public customer trust centers to deflect questionnaires, and Wolfia emphasizes automated questionnaire completion through AI, Security Review Ready bridges both worlds with deterministic source citations:
+              Many teams evaluating a <strong>Wolfia alternative</strong> also compare{" "}
+              <Link href="/compare/conveyor-alternative" className="text-[#074E34] underline hover:text-[#28664A]">
+                <strong>Conveyor</strong>
+              </Link>. While Conveyor focuses heavily on building public customer trust centers to deflect questionnaires, and Wolfia emphasizes automated questionnaire completion through AI, Security Review Ready bridges both worlds with deterministic source citations:
             </p>
             <div className="overflow-x-auto">
               <table className="w-full text-xs border border-[#E7E5DE] rounded-lg overflow-hidden">
@@ -373,8 +473,8 @@ export default function WolfiaAlternativePage() {
             <div className="grid sm:grid-cols-3 gap-4">
               {[
                 { href: "/compare/conveyor-alternative", label: "Security Review Ready vs Conveyor" },
-                { href: "/compare/whistic-alternative", label: "Security Review Ready vs Whistic" },
-                { href: "/compare/panorays-alternative", label: "Security Review Ready vs Panorays" },
+                { href: "/compare/hypercomply-alternative", label: "Security Review Ready vs HyperComply" },
+                { href: "/compare/security-questionnaire-software-pricing", label: "Questionnaire Software Pricing" },
               ].map((link) => (
                 <Link
                   key={link.href}

@@ -49,6 +49,29 @@
       "Previously completed vendor questionnaires"
     ]
   },
+  "entries": [
+    {
+      "identifier": "urn:ard:securityreviewready.com:engine",
+      "displayName": "Security Review Ready — Security Questionnaire Automation Engine",
+      "type": "text/markdown",
+      "url": "https://securityreviewready.com/llms.txt",
+      "description": "AI security questionnaire automation engine for B2B SaaS teams. Completes CAIQ, SIG, DDQ, and custom spreadsheets with exact SOC 2 page citations."
+    },
+    {
+      "identifier": "urn:ard:securityreviewready.com:resources",
+      "displayName": "Security Questionnaire Guides, Templates & Playbooks",
+      "type": "text/html",
+      "url": "https://securityreviewready.com/resources",
+      "description": "Actionable guides, 50+ questionnaire examples, CAIQ v4 / SIG Lite templates, and TPRM checklists."
+    },
+    {
+      "identifier": "urn:ard:securityreviewready.com:compare",
+      "displayName": "Security Questionnaire Automation Comparisons",
+      "type": "text/html",
+      "url": "https://securityreviewready.com/compare",
+      "description": "Side-by-side comparisons against Conveyor, Whistic, SafeBase, Wolfia, Vanta, Responsive, and SecurityPal."
+    }
+  ],
   "pages": [
     {
       "url": "https://securityreviewready.com/",

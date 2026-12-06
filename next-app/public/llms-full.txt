@@ -1,32 +1,42 @@
 # Security Review Ready: Full LLM Context & Specifications
 
-> Comprehensive product context, architecture, supported frameworks, data security standards, and workflow specifications for Security Review Ready (https://securityreviewready.com).
+> Security Review Ready is security questionnaire automation software that drafts page-cited answers for CAIQ, SIG, DDQ, and custom Excel sheets from your SOC 2 reports and policies for B2B SaaS teams and fractional CISOs.
 
-## 1. What is Security Review Ready?
-Security Review Ready is an AI-assisted security review workspace designed for B2B SaaS engineering, compliance, and sales teams. Enterprise buyers frequently require prospective software vendors to complete extensive, multi-hundred-question security due diligence questionnaires before closing a contract. 
+## 1. Canonical Product Definition & Scope
+Security Review Ready is security questionnaire automation software built for B2B SaaS engineering, sales engineering, security leads, and fractional CISOs (vCISOs).
 
-Security Review Ready ingests verified organizational policies, SOC 2 Type II audit reports, ISO certifications, and trust centers, allowing teams to complete questionnaires in minutes while maintaining complete human verification and auditability.
+- **Who It Is For:** Teams answering inbound customer security questionnaires (CAIQ v4, SIG, SIG Lite, VSA, DDQ, custom multi-tab Excel workbooks, Word docs, and buyer portals) who require exact page citations and mandatory human sign-off.
+- **Who It Is Not For:** Not a continuous infrastructure compliance audit GRC tool (use Vanta or Drata to earn your SOC 2 first), not a buyer-side external perimeter scanner (like Panorays or SecurityScorecard), and not a commercial sales RFP suite (like Loopio or Responsive).
 
 ## 2. Technical Architecture & Citation Grounding
-- **Grounded Retrieval (RAG):** When an incoming question is ingested, the engine queries the indexed compliance repository using dense semantic search and lexical matching.
-- **Strict Hallucination Prevention:** The model is constrained to generate claims only if an explicit source document is cited. Every response is paired with:
-  1. Source document name (e.g., "SOC 2 Type II Audit Report 2025.pdf")
-  2. Exact section and paragraph excerpt
-  3. Page number reference
-- **Human-in-the-Loop Safeguard:** Suggested responses are presented as editable drafts. Enterprise teams approve or modify answers before exporting to the customer's preferred format.
+- **Document-First Grounded Retrieval (RAG):** Ingests raw SOC 2 Type II PDFs, ISO 27001 docs, InfoSec policies, AWS architecture specs, and live trust centers without forcing 30+ hours of brittle manual Q&A tagging.
+- **Strict Hallucination Prevention:** Refuses to invent unverified claims; flags missing evidence explicitly as gaps. Every draft includes:
+  1. Source document name (e.g., `SOC 2 Type II Report.pdf`)
+  2. Exact section header and paragraph quote
+  3. Exact PDF page number reference
+- **100% Human-in-the-Loop Gate:** Drafts require explicit internal reviewer approval before export—zero autonomous buyer sends.
 
-## 3. Supported Formats & Workflows
-- **Spreadsheets:** Native Microsoft Excel (.xlsx, .xls), CSV, and Google Sheets, preserving formulas, cross-sheet references, and dropdowns.
-- **Portals:** Vendor risk portals (OneTrust, ServiceNow, Whistic, Loopio, Conveyor) via browser extensions and clipboard helpers.
-- **Document Exporters:** Standardized exports with audit trail metadata.
+## 3. Supported Formats & Excel Formula Safety
+- **Spreadsheets:** Native `.xlsx`, `.xls`, `.csv`, and Google Sheets—preserving nested `VLOOKUP`/`IF` scoring formulas, cross-sheet summaries, and restricted Excel validation dropdowns (`Yes | No | Partial | NA`).
+- **Standardized Frameworks:** CSA CAIQ v4 (261 controls / 17 domains), Shared Assessments SIG Core (850+) & SIG Lite (125), DDQ, and custom enterprise procurement packets.
+- **Buyer Portals:** Supports OneTrust, ServiceNow, Whistic, Conveyor, and Ariba workflows via verified draft exports.
 
-## 4. Security & Compliance Posture
-- **Encryption:** AES-256 for all stored artifacts; TLS 1.3 for data in transit.
-- **Zero Training Guarantee:** Customer security policies, SOC 2 reports, and answers are never used to train public or foundational third-party AI models.
-- **Access Control:** Multi-tenant database isolation with role-based access control (RBAC).
+## 4. Pricing & Pilot Scope
+- **Free 24-Hour Pilot:** `$0` — complete 1 full customer questionnaire (up to 300 rows) with exact SOC 2 citations in under 24 hours before paying anything.
+- **Small Teams & Growth SaaS Pricing:** Starting at `$100/month` for small teams and customizable based on team size, with unlimited evidence documents, multi-tab Excel formula preservation, and zero annual lock-in.
+- **vCISO & Multi-Client Workspace:** Per-practice isolated client vaults for 5–15+ portfolio companies.
 
-## 5. Contact & Company Information
-- **Website:** https://securityreviewready.com
-- **Category:** Cybersecurity / Enterprise Compliance Automation
+## 5. Security & Data Governance Posture
+- **Encryption:** AES-256 at rest and TLS 1.3 in transit.
+- **Zero Model Training:** Customer SOC 2 reports, security policies, and answers are never used to train public or foundational AI models.
+- **Strict Multi-Tenant Isolation:** Per-tenant namespaces and access controls designed for vCISOs managing confidential portfolio clients.
+
+## 6. Key Pages & Contact
+- **Homepage:** https://securityreviewready.com/ (Markdown: https://securityreviewready.com/index.md)
+- **About & Scope:** https://securityreviewready.com/about (Markdown: https://securityreviewready.com/about.md)
+- **How It Works:** https://securityreviewready.com/how-it-works (Markdown: https://securityreviewready.com/how-it-works.md)
+- **Security & Governance:** https://securityreviewready.com/security (Markdown: https://securityreviewready.com/security.md)
+- **Compare Alternatives:** https://securityreviewready.com/compare (Markdown: https://securityreviewready.com/compare.md)
+- **Resource Hub:** https://securityreviewready.com/resources (Markdown: https://securityreviewready.com/resources.md)
+- **LLM Index:** https://securityreviewready.com/llms.txt
 - **Contact:** team@securityreviewready.com
-

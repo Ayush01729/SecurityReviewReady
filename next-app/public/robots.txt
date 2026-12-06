@@ -3,7 +3,7 @@
 User-agent: *
 Allow: /
 
-# Specifically allow search and citation crawlers
+# Traditional & Image Search Crawlers
 User-agent: Googlebot
 Allow: /
 
@@ -16,17 +16,29 @@ Allow: /
 User-agent: Googlebot-Image
 Allow: /
 
-# AI Search & Retrieval Crawlers (Allowed for search indexing and answers)
+# AI Search, Retrieval & Training Crawlers (Explicitly Allowed)
 User-agent: GPTBot
 Allow: /
 
 User-agent: OAI-SearchBot
 Allow: /
 
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
 User-agent: Claude-SearchBot
 Allow: /
 
+User-agent: Claude-User
+Allow: /
+
 User-agent: PerplexityBot
+Allow: /
+
+User-agent: Perplexity-User
 Allow: /
 
 User-agent: Google-Extended
@@ -38,7 +50,6 @@ Allow: /
 # Content-Signal preference declaration
 Content-Signal: search=yes, ai-input=yes, ai-train=no
 
-# Agentic Resource Discovery
+# Agentic Resource Discovery & LLM Context Map
 Agentmap: https://securityreviewready.com/.well-known/ard.json
-
 Sitemap: https://securityreviewready.com/sitemap.xml

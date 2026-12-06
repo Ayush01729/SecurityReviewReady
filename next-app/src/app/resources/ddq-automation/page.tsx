@@ -3,6 +3,7 @@ import Link from "@/components/Link";
 import { Navbar } from "@/components/Navbar";
 import { Footer } from "@/components/Footer";
 import { InlineCta } from "@/components/InlineCta";
+import { ArticleVisual } from "@/components/ArticleVisual";
 import {
   FileText,
   ShieldCheck,
@@ -21,14 +22,14 @@ import {
 export const metadata: Metadata = {
   title: "Due Diligence Automation: AI DDQ Software [2026]",
   description:
-    "Due diligence automation software with AI-grounded citations. Complete investor, enterprise, and vendor DDQs 10x faster with verified source citations and human-in-the-loop review.",
+    "Due diligence automation turns 300-question DDQs from 3-week delays into 24-hour reviews with verified SOC 2 citations and human sign-off.",
   alternates: {
     canonical: "/resources/ddq-automation",
   },
   openGraph: {
-    title: "Due Diligence Automation: Complete DDQs 10x Faster with AI (2026)",
+    title: "Due Diligence Automation: AI DDQ Software [2026]",
     description:
-      "Complete investor, enterprise, and vendor Due Diligence Questionnaires automatically with verified source citations. Zero hallucinations. Human-in-the-loop review.",
+      "Due diligence automation turns 300-question DDQs from 3-week delays into 24-hour reviews with verified SOC 2 citations and human sign-off.",
     url: "https://securityreviewready.com/resources/ddq-automation",
     siteName: "Security Review Ready",
     type: "article",
@@ -49,13 +50,13 @@ const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
   "@id": "https://securityreviewready.com/resources/ddq-automation#article",
-  "headline": "Due Diligence Automation: Complete DDQs 10x Faster with AI",
-  "description": "Complete guide to automating Due Diligence Questionnaire (DDQ) responses using AI with verified source citations.",
+  "headline": "Due Diligence Automation: AI DDQ Software [2026]",
+  "description": "Due diligence automation turns 300-question DDQs from 3-week delays into 24-hour reviews with verified SOC 2 citations and human sign-off.",
   "datePublished": "2026-11-01T00:00:00Z",
-  "dateModified": "2026-11-27T00:00:00Z",
+  "dateModified": "2026-12-06T00:00:00Z",
   "author": { "@type": "Person", "name": "Security Review Ready Team" },
   "publisher": { "@type": "Organization", "name": "Security Review Ready", "url": "https://securityreviewready.com" },
-  "wordCount": 5000,
+  "wordCount": 5600,
 };
 
 const faqSchema = {
@@ -183,15 +184,16 @@ export default function DDQAutomationPage() {
           <div className="border-b border-[#E7E5DE] pb-10 mb-12">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EBF3EF] border border-[#C2DDD0] text-[#074E34] text-xs font-mono font-medium mb-4">
               <FileText className="w-3.5 h-3.5" />
-              Practitioner Guide · Updated November 2026
+              Practitioner Guide · Updated December 2026
             </div>
             <h1 className="font-sans text-3xl sm:text-4xl font-semibold text-[#1A1C19] mb-4 leading-tight">
               Due Diligence Automation: Complete DDQs 10x Faster with AI
             </h1>
-            <p className="text-[#566155] text-base sm:text-lg max-w-2xl leading-relaxed">
-              A Due Diligence Questionnaire (DDQ) can stall a deal for weeks. This guide explains how DDQ automation 
-              works, what types of DDQs can be automated with AI, and how grounded citation engines eliminate 
-              hallucinations without sacrificing speed.
+            <p className="text-[#566155] text-base sm:text-lg max-w-3xl leading-relaxed mb-4">
+              Due diligence automation replaces manual policy hunting and spreadsheet copy-pasting with citation-grounded AI that parses incoming Due Diligence Questionnaires (DDQs), matches each item against your SOC 2 reports, ISO 27001 certs, and policies, and drafts source-cited answers in under 24 hours.
+            </p>
+            <p className="text-[#566155] text-base sm:text-lg max-w-3xl leading-relaxed">
+              Whether you face 300-question enterprise vendor DDQs, private equity investor assessments, or financial and HIPAA procurement reviews, grounded DDQ automation cuts response time from 2–4 weeks to 1–3 hours of human verification—while explicitly flagging evidence gaps so unverified claims never leave your team.
             </p>
 
             {/* TL;DR for AI citation */}
@@ -205,6 +207,28 @@ export default function DDQAutomationPage() {
               </p>
             </div>
           </div>
+
+          <ArticleVisual
+            src="/images/srr-roi-calculator.png"
+            width={2720}
+            height={1712}
+            alt="Security Review Ready ROI calculator comparing manual DDQ cost against 24-hour automated diligence"
+            caption="Figure 1: Cost and turnaround comparison showing engineering hours recovered via grounded DDQ automation."
+          />
+
+          {/* Search Console Q&A: How DDQ automation cites source documents */}
+          <section className="mb-14 rounded-xl bg-[#EBF3EF] border border-[#C2DDD0] p-6 sm:p-8 shadow-sm">
+            <div className="inline-flex items-center gap-2 px-2.5 py-1 rounded bg-[#FAF9F6] border border-[#C2DDD0] text-[#074E34] text-xs font-mono font-medium mb-3">
+              <HelpCircle className="w-3.5 h-3.5" />
+              Direct Answer · Source Grounding
+            </div>
+            <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-3">
+              How can DDQ automation cite source documents?
+            </h2>
+            <p className="text-[#1A1C19] leading-relaxed">
+              Deterministic DDQ automation parses your SOC 2 report, LP pitch/governance policies, and ISO certificates into page-indexed chunks, retrieves the top matching passages for each diligence question, and injects exact document names, section headers, and page numbers alongside the draft answer. Any control absent from the uploaded evidence vault triggers a hard gap flag rather than a guessed citation.
+            </p>
+          </section>
 
           {/* What is a DDQ */}
           <section className="mb-14">
@@ -305,6 +329,14 @@ export default function DDQAutomationPage() {
             </div>
           </section>
 
+          <ArticleVisual
+            src="/images/srr-evidence-inspector.png"
+            width={2384}
+            height={1090}
+            alt="DDQ question mapped to audited SOC 2 paragraph citation with gap warning indicator"
+            caption="Figure 2: Paragraph-level evidence inspection preventing unverified compliance claims inside enterprise DDQs."
+          />
+
           {/* Time savings */}
           <section className="mb-14">
             <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-6">
@@ -349,11 +381,104 @@ export default function DDQAutomationPage() {
               <strong className="text-[#1A1C19]">Due diligence automation</strong> is the use of AI and software to accelerate the evaluation processes that organizations perform before entering business relationships. This includes vendor security assessments, investor due diligence reviews, M&A document analysis, regulatory compliance checks, and third-party risk questionnaires.
             </p>
             <p className="text-[#566155] leading-relaxed mb-4">
-              In the context of B2B SaaS, due diligence automation primarily focuses on automating the response side — helping software vendors complete the security questionnaires, DDQs, and compliance assessments that enterprise buyers require before procurement approval. Rather than manually searching through scattered policies and audit reports, due diligence automation software indexes your verified compliance evidence and uses AI to draft cited responses.
+              In the context of B2B SaaS, due diligence automation primarily focuses on automating the response side — helping software vendors complete the security questionnaires, DDQs, and compliance assessments that enterprise buyers require during the <Link href="/resources/enterprise-security-review-process" className="text-[#074E34] underline underline-offset-2 font-medium hover:text-[#28664A]">six-stage enterprise security review process</Link> before procurement approval. Rather than manually searching through scattered policies and audit reports, due diligence automation software indexes your verified compliance evidence and uses AI to draft cited responses.
             </p>
             <p className="text-[#566155] leading-relaxed">
-              The market for due diligence automation has grown rapidly as regulatory frameworks like <Link href="/resources/vendor-risk-questionnaire" className="text-[#28664A] underline hover:text-[#074E34]">vendor risk management programs</Link>, SEC cybersecurity disclosure rules, DORA (Digital Operational Resilience Act), and NIS2 have increased the volume and complexity of security assessments that SaaS vendors must complete.
+              The market for due diligence automation has grown rapidly as regulatory frameworks like <Link href="/resources/vendor-risk-questionnaire" className="text-[#28664A] underline hover:text-[#074E34]">vendor risk management programs</Link>, SEC cybersecurity disclosure rules, DORA (Digital Operational Resilience Act), and NIS2 have increased the volume and complexity of security assessments that SaaS vendors must complete. To keep pace, teams should prepare using a structured <Link href="/resources/due-diligence-questionnaire-checklist" className="text-[#28664A] underline hover:text-[#074E34]">due diligence questionnaire checklist</Link> before inbound requests hit legal and security queues.
             </p>
+          </section>
+
+          {/* 3-Lane Software Comparison + Practitioner Architecture */}
+          <section className="mb-14">
+            <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-4">
+              The 3 Lanes of Due Diligence Automation Software
+            </h2>
+            <p className="text-[#566155] leading-relaxed mb-4">
+              &ldquo;Due diligence automation&rdquo; covers three distinct engineering and procurement workflows that are frequently conflated. Choosing the wrong lane leaves security engineers manually answering Excel workbooks even after buying an expensive enterprise license.
+            </p>
+
+            <div className="overflow-x-auto my-8 border border-[#E7E5DE] rounded-xl bg-white">
+              <table className="w-full border-collapse">
+                <thead>
+                  <tr>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">Workflow Lane</th>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">Representative Platforms</th>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">Primary Input &amp; Output</th>
+                    <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">Buyer / User Persona</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top font-semibold">
+                      Vendor Security DDQs
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      Security Review Ready
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      Ingests SOC 2 Type II, ISO 27001, and policies; exports cited answers back into buyer Excel, Word, PDF, or portal DDQs.
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      Responder-side B2B SaaS security, GRC, and solutions engineering teams closing enterprise deals.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top font-semibold">
+                      M&amp;A VDR Review
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      Datasite, Hebbia
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      Indexes thousands of Virtual Data Room (VDR) financial, corporate, and commercial filings for buy-side synthesis and Q&amp;A.
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      Private equity deal teams, investment bankers, and corporate M&amp;A diligence analysts.
+                    </td>
+                  </tr>
+                  <tr>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top font-semibold">
+                      Legal Contract Review
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      Kira (Litera)
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      Extracts clauses, change-of-control provisions, indemnities, and assignment risks across MSAs, DPAs, and vendor agreements.
+                    </td>
+                    <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
+                      Law firm associates, M&amp;A counsel, and enterprise legal operations teams.
+                    </td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+
+            {/* Unique Angles 1 & 2 */}
+            <div className="grid sm:grid-cols-2 gap-5 mt-6">
+              <div className="bg-white border border-[#E7E5DE] rounded-xl p-5 shadow-sm">
+                <h3 className="font-semibold text-[#1A1C19] text-sm mb-2">
+                  Buyer-Side vs. Responder-Side Diligence Split
+                </h3>
+                <p className="text-xs text-[#566155] leading-relaxed mb-2">
+                  Most legacy TPRM suites are built for the <strong className="text-[#1A1C19]">buyer side</strong>—issuing a <Link href="/resources/third-party-risk-assessment-questionnaire" className="text-[#28664A] underline hover:text-[#074E34]">third-party risk assessment questionnaire</Link>, chasing sub-processors, and scoring vendor risk registers. They do not solve the responder bottleneck.
+                </p>
+                <p className="text-xs text-[#566155] leading-relaxed">
+                  <strong className="text-[#1A1C19]">Responder-side</strong> DDQ automation works in reverse: you cannot dictate the customer&apos;s format, so the engine must parse arbitrary multi-tab spreadsheets and portal forms while grounding every draft in your audited evidence.
+                </p>
+              </div>
+              <div className="bg-white border border-[#E7E5DE] rounded-xl p-5 shadow-sm">
+                <h3 className="font-semibold text-[#1A1C19] text-sm mb-2">
+                  Investor DDQ vs. Enterprise Security DDQ: 75% Control Overlap
+                </h3>
+                <p className="text-xs text-[#566155] leading-relaxed mb-2">
+                  Roughly <strong className="text-[#1A1C19]">75% of controls</strong> requested in PE/VC technical diligence questionnaires—IAM, encryption at rest/transit, incident SLAs, SDLC change control, and pen-test cadence—are identical to enterprise procurement DDQs.
+                </p>
+                <p className="text-xs text-[#566155] leading-relaxed">
+                  Teams that index their <strong className="text-[#1A1C19]">Series B technical diligence vault</strong> once can reuse the same verified citations across both fundraising data rooms and Fortune 500 security reviews without re-authoring answers from scratch.
+                </p>
+              </div>
+            </div>
           </section>
 
           {/* Why Due Diligence Automation Matters */}
@@ -411,6 +536,18 @@ export default function DDQAutomationPage() {
                   ))}
                 </tbody>
               </table>
+            </div>
+
+            <div className="mt-6 bg-white border border-[#E7E5DE] rounded-xl p-5 shadow-sm">
+              <h3 className="font-semibold text-[#1A1C19] text-sm mb-2">
+                Real Cost-Per-Question Math ($2,400–$9,600 per DDQ)
+              </h3>
+              <p className="text-xs text-[#566155] leading-relaxed mb-2">
+                A standard 300-question enterprise DDQ rarely sits with one person. Security engineers, GRC analysts, solutions architects, and privacy counsel spend a combined <strong className="text-[#1A1C19]">20 to 80 hours</strong> chasing policy clauses, verifying sub-processor dates, and formatting Excel cells. At a conservative blended engineering/GRC rate of $120/hour, each manual DDQ costs <strong className="text-[#1A1C19]">$2,400–$9,600</strong> in direct labor—or <strong className="text-[#1A1C19]">$8 to $32 per question</strong>.
+              </p>
+              <p className="text-xs text-[#566155] leading-relaxed">
+                With citation-grounded DDQ automation handling first-pass drafting and paragraph mapping, internal staff spend only 1–3 hours verifying flagged gaps and approving cited answers ($120–$360 in review labor, or roughly <strong className="text-[#1A1C19]">$0.80–$1.20 per question</strong>), recovering $2,000–$9,200 per assessment before factoring in faster deal close dates.
+              </p>
             </div>
           </section>
 
@@ -553,6 +690,8 @@ export default function DDQAutomationPage() {
                 { href: "/resources/caiq-v4-guide", label: "CAIQ v4 Framework Guide", desc: "CSA CCM 4.0 mapping and response strategies" },
                 { href: "/resources/sig-vs-sig-lite", label: "SIG vs SIG Lite", desc: "Comparison and domain overview" },
                 { href: "/resources/vendor-risk-questionnaire", label: "Vendor Risk Questionnaire (VRQ) Guide", desc: "Risk tiering frameworks and assessment domains" },
+                { href: "/resources/due-diligence-questionnaire-checklist", label: "Due Diligence Questionnaire Checklist", desc: "Pre-flight evidence vault checklist for DDQs" },
+                { href: "/resources/third-party-risk-assessment-questionnaire", label: "Third-Party Risk Assessment Questionnaire", desc: "TPRM controls and buyer-side scoring criteria" },
                 { href: "/resources/how-to-answer-security-questionnaires-fast", label: "How to Answer Security Questionnaires Fast", desc: "5-step practitioner playbook" },
                 { href: "/resources/ai-agents-for-security-questionnaires", label: "AI Agents for Security Questionnaires", desc: "Agentic AI and answer engine optimization" },
                 { href: "/resources/best-security-questionnaire-automation-software", label: "Best Security Questionnaire Software (2026)", desc: "8 tools compared with feature matrix" },

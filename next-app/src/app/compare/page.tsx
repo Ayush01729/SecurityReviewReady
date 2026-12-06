@@ -6,16 +6,16 @@ import { InlineCta } from "@/components/InlineCta";
 import { Scale, ArrowRight, ShieldCheck, CheckCircle2, HelpCircle } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Compare Security Questionnaire Automation Software (2026)",
+  title: "Compare Security Questionnaire Software [2026]",
   description:
-    "Evaluate Security Review Ready against legacy questionnaire platforms like Conveyor, Whistic, and Panorays. See feature matrices, citation fidelity, and pricing models.",
+    "Side-by-side comparisons of Security Review Ready vs Conveyor, Whistic, SafeBase, Wolfia, Vanta, Responsive, and SecurityPal. See pricing & citations.",
   alternates: {
     canonical: "/compare",
   },
   openGraph: {
-    title: "Compare Security Questionnaire Automation Software (2026)",
+    title: "Compare Security Questionnaire Software [2026]",
     description:
-      "Honest, side-by-side comparisons of Security Review Ready against Conveyor, Whistic, Panorays, and legacy vendor risk platforms.",
+      "Honest, side-by-side comparisons of Security Review Ready against Conveyor, Whistic, Panorays, SafeBase, Responsive, and legacy vendor risk platforms.",
     url: "https://securityreviewready.com/compare",
     siteName: "Security Review Ready",
     type: "website",
@@ -112,6 +112,94 @@ const COMPARISONS = [
     summary:
       "Understand the difference between buyer-side third-party cyber risk scoring (Panorays), profile networks (Whistic), and vendor response automation.",
     badge: "Risk Platform Comparison",
+  },
+  {
+    slug: "security-questionnaire-software-pricing",
+    competitor: "Pricing Breakdown",
+    title: "Security Questionnaire Software Pricing: The 2026 Cost Matrix",
+    summary:
+      "Unvarnished comparison of annual contract costs, onboarding fees, and free-pilot options across Conveyor, Whistic, SafeBase, Loopio, and HyperComply.",
+    badge: "2026 Cost Guide",
+  },
+  {
+    slug: "conveyor-vs-safebase",
+    competitor: "Conveyor vs SafeBase",
+    title: "Conveyor vs SafeBase: Trust Center Deflection vs AI Intake",
+    summary:
+      "Compare NDA-gated Trust Centers against AI questionnaire completion—and what happens when Fortune 500 buyers insist on custom Excel sheets.",
+    badge: "Head-to-Head",
+  },
+  {
+    slug: "hypercomply-alternative",
+    competitor: "HyperComply",
+    title: "HyperComply Alternative: 24h Pure Software vs Managed Queues",
+    summary:
+      "Compare 1–3 day human concierge turnaround queues against instant paragraph-cited evidence matching and transparent startup pricing.",
+    badge: "Turnaround Speed",
+  },
+  {
+    slug: "responsive-alternative",
+    competitor: "Responsive (RFPIO)",
+    title: "Responsive Alternative: Dedicated Questionnaire AI vs RFP Bloat",
+    summary:
+      "Why security and sales engineering teams switch from $30k+ legacy sales RFP suites to deterministic SOC 2 page-cited automation.",
+    badge: "RFP vs InfoSec",
+  },
+  {
+    slug: "loopio-alternative",
+    competitor: "Loopio",
+    title: "Loopio Alternative: Raw Policy Citations vs Static Q&A Libraries",
+    summary:
+      "Eliminate Q&A library rot by indexing SOC 2 Type II audits and internal policies directly with intact Excel formula preservation.",
+    badge: "RFP Alternative",
+  },
+  {
+    slug: "securitypal-alternative",
+    competitor: "SecurityPal",
+    title: "SecurityPal Alternative: Software Automation vs Outsourced Concierge",
+    summary:
+      "Compare $25k–$50k/yr outsourced human analyst services against 24-hour isolated software automation with verified page citations.",
+    badge: "Software vs Service",
+  },
+  {
+    slug: "onetrust-questionnaire-alternative",
+    competitor: "OneTrust",
+    title: "OneTrust Alternative: Clear Questionnaires Without Enterprise Bloat",
+    summary:
+      "Answer customer security reviews—including OneTrust portal assessments—in 24 hours without deploying a multi-month GRC suite.",
+    badge: "Lightweight GRC Alt",
+  },
+  {
+    slug: "securityscorecard-questionnaire-alternative",
+    competitor: "SecurityScorecard",
+    title: "SecurityScorecard Alternative: Why Ratings Don't Fill Excel Sheets",
+    summary:
+      "Outside-in A–F cyber scores help buyers monitor risk; Security Review Ready helps software vendors actually answer internal audit questions.",
+    badge: "Inside-Out vs Ratings",
+  },
+  {
+    slug: "panorays-vs-whistic",
+    competitor: "Panorays vs Whistic",
+    title: "Panorays vs Whistic: External Cyber Scans vs Trust Profiles",
+    summary:
+      "Head-to-head comparison of outside-in perimeter scoring, vendor profile catalogs, pricing tiers, and automated questionnaire responses.",
+    badge: "VRM Head-to-Head",
+  },
+  {
+    slug: "panorays-vs-cybergrx",
+    competitor: "Panorays vs CyberGRX",
+    title: "Panorays vs CyberGRX: Dynamic Scans vs Predictive Risk Exchange",
+    summary:
+      "Evaluate continuous domain attack surface scoring against ProcessUnity's crowd-sourced exchange of 15,000+ validated vendor profiles.",
+    badge: "TPRM Exchange",
+  },
+  {
+    slug: "panorays-vs-riskiq",
+    competitor: "Panorays vs RiskIQ",
+    title: "Panorays vs RiskIQ (Defender EASM): TPRM vs Attack Surface",
+    summary:
+      "Distinguish own-perimeter asset discovery (Microsoft Defender EASM) from supplier cyber scoring and vendor questionnaire workflows.",
+    badge: "EASM vs TPRM",
   },
 ];
 
