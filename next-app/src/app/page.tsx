@@ -22,6 +22,9 @@ export const metadata: Metadata = {
     description:
       "Complete CAIQ, SIG, DDQ, and custom security questionnaires in minutes with 100% verified source citations.",
   },
+  other: {
+    "business-profile-verification": "1rkXrh-fY2Rl2eWbqAx-vTvDvWFn_5bUJ3KYINZpYsY",
+  },
 };
 import Link from "@/components/Link";
 import { Navbar } from "@/components/Navbar";

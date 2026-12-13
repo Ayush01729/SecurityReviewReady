@@ -1,6 +1,17 @@
 {
   "redirects": [
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.securityreviewready.com"
+        }
+      ],
+      "destination": "https://securityreviewready.com/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
