@@ -4,7 +4,7 @@ export const dynamic = "force-static";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://securityreviewready.com";
-  const currentDate = new Date().toISOString();
+  const currentDate = "2026-12-13T00:00:00.000Z";
 
   const routes = [
     {

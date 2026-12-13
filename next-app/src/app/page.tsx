@@ -6,7 +6,7 @@ export const metadata: Metadata = {
   description:
     "Automate B2B SaaS security questionnaires (CAIQ, SIG, DDQ) in minutes with 100% verified source citations and human sign-off. Try your first sheet free.",
   alternates: {
-    canonical: "/",
+    canonical: "https://securityreviewready.com/",
   },
   openGraph: {
     title: "Security Questionnaire Automation | Security Review Ready",
@@ -38,9 +38,120 @@ import { FaqAccordion } from "@/components/FaqAccordion";
 import { EarlyAccessForm } from "@/components/EarlyAccessForm";
 import { Footer } from "@/components/Footer";
 
+const homeJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://securityreviewready.com/#software",
+      "name": "Security Review Ready",
+      "applicationCategory": "BusinessApplication",
+      "applicationSubCategory": "Security Questionnaire Automation",
+      "operatingSystem": "Web, Cloud",
+      "url": "https://securityreviewready.com/",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "name": "Free Pilot — First Security Questionnaire",
+        "description": "Complete your first customer security questionnaire free in under 24 hours.",
+        "availability": "https://schema.org/InStock"
+      },
+      "featureList": [
+        "100% Verified Source Evidence Citations — every answer cites document name, section, and page number",
+        "Zero Hallucination Guardrails — refuses to generate any claim without a cited source",
+        "Multi-Tab Complex Excel Formula Preservation",
+        "CAIQ v4, SIG, SIG Lite, VSA, DDQ questionnaire support",
+        "SOC 2 Type II and ISO 27001 evidence ingestion",
+        "Human-in-the-Loop Review and One-Click Approval Workflow",
+        "Continuous Auto-Sync for Trust Centers and Security Policies",
+        "Vendor Portal Helper for OneTrust, Whistic, Conveyor, and ServiceNow"
+      ],
+      "description":
+        "Security Review Ready is security questionnaire automation software that drafts page-cited answers for CAIQ, SIG, DDQ, and custom Excel sheets from your SOC 2 reports and policies for B2B SaaS teams and fractional CISOs.",
+      "category": "Security Questionnaire Automation Software",
+      "releaseNotes": "Free pilot tier: submit your first customer security questionnaire and receive source-cited responses in under 24 hours.",
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://securityreviewready.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Security Review Ready?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Security Review Ready is a purpose-built workspace that helps B2B SaaS teams complete customer security reviews faster. It ingests your verified security documentation (policies, SOC 2 reports, trust centers) and generates accurate, source-cited responses to incoming enterprise questionnaires."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How does it work?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You upload or link your security documentation once. When a prospective enterprise customer sends a questionnaire (spreadsheet, portal, or form), Security Review Ready matches each requirement against your verified evidence, drafts grounded responses, and points your reviewer directly to the exact source paragraph with page numbers."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does it automatically send answers to customers?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. We enforce a strict 'human-in-the-loop' safeguard. Suggested answers remain drafts until someone from your team reviews and approves them. You never risk sending an unverified claim or unapproved commitment to an enterprise buyer."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What documents and sources can I connect?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "You can connect public trust center URLs, internal security policies (PDF, Markdown, Word), SOC 2 Type II audit reports, ISO 27001 certifications, CAIQ v4 spreadsheets, and previously completed vendor questionnaires."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are the answers reviewed by a human?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, always. The platform is designed around rapid human verification. Instead of writing from scratch or searching multiple tabs, your reviewer simply validates the grounded citation and approves with a single click."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is my company's information secure?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We enforce strict multi-tenant data isolation, AES-256 encryption at rest, TLS 1.3 in transit, and role-based permissions. Your sensitive security policies are strictly never used to train public or foundational third-party AI models."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Who is this built for?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Early-stage to growth B2B SaaS teams (seed to Series B) selling into mid-market and enterprise accounts where procurement requires formal vendor risk assessments (CAIQ, SIG, or custom RFPs)."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How can I get my first questionnaire run?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Drop your work email in the form on our site. You will immediately receive instructions to upload your security documentation and first client questionnaire. We'll parse your evidence and return your completed, source-cited responses in under 24 hours (100% free)."
+          }
+        }
+      ]
+    }
+  ]
+};
+
 export default function Home() {
   return (
     <div className="min-h-screen flex flex-col bg-[#FAF9F6]">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(homeJsonLd) }}
+      />
       <Navbar />
 
       <main className="flex-grow page-transition">
