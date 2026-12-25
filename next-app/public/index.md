@@ -134,7 +134,6 @@ Support for raw Excel formulas, multi-tab workbooks, and custom vendor portal co
 ## Built for the team behind the deal.
 
 Designed for the founders and engineering leaders whose deal momentum is on the line.
-Primary Focus
 ### vCISOs & Fractional CISOs
 
 You juggle multiple client accounts and are overwhelmed by repetitive 200+ question assessments. Isolate client evidence, draft grounded answers with page-level citations, and approve in minutes.

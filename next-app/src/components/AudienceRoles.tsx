@@ -15,14 +15,11 @@ export function AudienceRoles() {
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-4 gap-6">
-          {/* Segment 0: vCISOs & Fractional CISOs (Primary Audience) */}
+          {/* Segment 0: vCISOs & Fractional CISOs */}
           <a
             href="/resources/vciso-security-questionnaire-automation"
-            className="p-6 rounded-lg bg-[#FAF9F6] border-2 border-[#28664A]/30 hover:border-[#28664A] transition-all flex flex-col justify-between shadow-[0_2px_8px_rgba(40,102,74,0.06)] hover:shadow-md relative group cursor-pointer block"
+            className="p-6 rounded-lg bg-[#FAF9F6] border border-[#E7E5DE] hover:border-[#28664A] transition-all flex flex-col justify-between shadow-[0_1px_3px_rgba(32,34,31,0.02)] hover:shadow-md group cursor-pointer block"
           >
-            <span className="absolute -top-3 right-4 bg-[#28664A] text-white text-[10px] font-mono px-2 py-0.5 rounded font-medium uppercase tracking-wider">
-              Primary Focus
-            </span>
             <div>
               <div className="w-8 h-8 rounded bg-[#DAE6D6] flex items-center justify-center text-[#28664A] mb-4">
                 <Users2 className="w-4 h-4" />
