@@ -14,14 +14,14 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Conveyor Alternative: Citations & Pricing [2026]",
+  title: "Conveyor Alternative: Citations & Pricing [2027]",
   description:
     "Compare Security Review Ready vs Conveyor on exact SOC 2 page citations, multi-tab Excel formula preservation, human controls, and startup cost.",
   alternates: {
     canonical: "/compare/conveyor-alternative",
   },
   openGraph: {
-    title: "Conveyor Alternative: Citations & Pricing [2026]",
+    title: "Conveyor Alternative: Citations & Pricing [2027]",
     description:
       "Compare Security Review Ready vs Conveyor on exact SOC 2 page citations, multi-tab Excel formula preservation, human controls, and startup cost.",
     url: "https://securityreviewready.com/compare/conveyor-alternative",
@@ -59,11 +59,11 @@ const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
   "@id": "https://securityreviewready.com/compare/conveyor-alternative#article",
-  headline: "Conveyor Alternative: Citations & Pricing [2026]",
+  headline: "Conveyor Alternative: Citations & Pricing [2027]",
   description:
     "Compare Security Review Ready vs Conveyor on exact SOC 2 page citations, multi-tab Excel formula preservation, human controls, and startup cost.",
   datePublished: "2026-10-15T00:00:00Z",
-  dateModified: "2026-12-06T00:00:00Z",
+  dateModified: "2026-12-26T00:00:00Z",
   author: {
     "@type": "Person",
     name: "Security Review Ready Team",
@@ -100,7 +100,7 @@ const faqSchema = {
       name: "Does Security Review Ready require an annual enterprise contract?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "No. Security Review Ready offers transparent monthly tiers starting at $100/month for small teams—customizable based on team size—with no multi-year lock-in, and every team can test the workflow with a free 24-hour live pilot on an actual buyer questionnaire.",
+        text: "No. Security Review Ready offers transparent monthly tiers starting at $100/month for small teams, customizable based on team size, with no multi-year lock-in, and every team can test the workflow with a free 24-hour live pilot on an actual buyer questionnaire.",
       },
     },
     {
@@ -161,7 +161,7 @@ const DETAILED_COMPARISON_ROWS = [
 
 const FAQS = [
   {
-    question: "Why do SaaS teams evaluate a Conveyor alternative in 2026?",
+    question: "Why do SaaS teams evaluate a Conveyor alternative in 2027?",
     answer:
       "Most B2B teams start looking for a Conveyor alternative when a Trust Center alone does not stop enterprise procurement from sending custom 300-row Excel workbooks. When your engineers or GRC leads still have to fill out bespoke spreadsheets under tight deal deadlines, exact SOC 2 page citations, intact Excel formulas, and predictable under-$500/mo pricing matter more than another portal wrapper.",
   },
@@ -235,10 +235,10 @@ export default function ConveyorAlternativePage() {
               </span>
               <span>By Security Review Ready Team</span>
               <span>·</span>
-              <span>Updated December 6, 2026</span>
+              <span>Updated December 26, 2026</span>
             </div>
             <h1 className="font-sans text-3xl sm:text-4xl lg:text-[42px] font-semibold tracking-tight text-[#1A1C19] leading-tight mb-4">
-              Conveyor Alternative: Citations &amp; Pricing [2026]
+              Conveyor Alternative: Citations &amp; Pricing [2027]
             </h1>
             <p className="text-base sm:text-lg text-[#566155] leading-relaxed">
               Teams evaluating a{" "}
@@ -365,13 +365,13 @@ export default function ConveyorAlternativePage() {
             </h2>
             <p className="text-sm sm:text-[15px] text-[#566155] leading-relaxed">
               The fastest way to lose trust with an enterprise security
-              assessor—or burn hours of internal engineering time—is an AI
+              assessor, or burn hours of internal engineering time, is an AI
               draft that sounds plausible but cites no verifiable control
               evidence. Many questionnaire tools surface an abstract match
               percentage or point broadly to a policy repository, leaving a
               solutions engineer or GRC analyst to manually Ctrl+F through a
               90-page SOC 2 Type II report to confirm whether encryption key
-              rotation is annual or quarterly—a common pain point for teams{" "}
+              rotation is annual or quarterly, a common pain point for teams{" "}
               <Link href="/compare/wolfia-alternative" className="text-[#074E34] underline underline-offset-2 font-medium hover:text-[#28664A]">comparing Wolfia vs Conveyor for questionnaire accuracy</Link>.
             </p>
             <p className="text-sm sm:text-[15px] text-[#566155] leading-relaxed">
@@ -382,7 +382,7 @@ export default function ConveyorAlternativePage() {
               paragraph excerpt from your indexed SOC 2 report, ISO 27001
               statement of applicability, penetration test summary, or internal
               infosec policies. When your evidence vault does not cover a
-              question—such as a buyer-specific data residency exception—the
+              question, such as a buyer-specific data residency exception, the
               draft flags the gap explicitly instead of fabricating an optimistic
               &ldquo;Yes.&rdquo;
             </p>
@@ -436,21 +436,21 @@ export default function ConveyorAlternativePage() {
               Enterprise vendor risk assessments rarely arrive as clean,
               single-column CSVs. Financial institutions, healthcare systems, and
               Fortune 500 procurement teams routinely distribute multi-tab
-              spreadsheets—such as custom{" "}
+              spreadsheets, such as custom{" "}
               <Link
                 href="/resources/sig-vs-sig-lite"
                 className="text-[#074E34] font-medium underline underline-offset-2 hover:text-[#28664A]"
               >
                 SIG and SIG Lite workbooks
               </Link>
-              ,{" "}
+,{" "}
               <Link
                 href="/resources/caiq-v4-guide"
                 className="text-[#074E34] font-medium underline underline-offset-2 hover:text-[#28664A]"
               >
                 CSA CAIQ v4 sheets
               </Link>
-              , or proprietary `.xlsx` and `.xlsm` vendor scorecards—containing
+, or proprietary `.xlsx` and `.xlsm` vendor scorecards, containing
               summary roll-up tabs, weighted risk formulas, conditional
               formatting, and strict dropdown data validation.
             </p>
@@ -522,7 +522,7 @@ export default function ConveyorAlternativePage() {
               consistently hit the same bottleneck: paying five figures for a
               portal suite only to spend Friday afternoon manually transferring
               answers into a 400-question buyer spreadsheet. Security Review
-              Ready targets that exact execution gap directly—and pairs cleanly
+              Ready targets that exact execution gap directly, and pairs cleanly
               with any Trust Center you already operate.
             </p>
           </section>
@@ -542,8 +542,8 @@ export default function ConveyorAlternativePage() {
               sheet rarely makes financial sense.
             </p>
             <p className="text-sm sm:text-[15px] text-[#566155] leading-relaxed">
-              Security Review Ready keeps pricing transparent—starting at $100/month
-              for small teams and customizable based on team size—with no mandatory annual lock-in. More
+              Security Review Ready keeps pricing transparent, starting at $100/month
+              for small teams and customizable based on team size, with no mandatory annual lock-in. More
               importantly, you do not have to judge output quality from static
               marketing slides: every team can run a{" "}
               <Link
@@ -601,13 +601,13 @@ export default function ConveyorAlternativePage() {
               >
                 vCISO multi-client workspace
               </Link>
-              , advisory teams maintain physically and logically separated
+, advisory teams maintain physically and logically separated
               evidence vaults per client so Client A&apos;s SOC 2 controls can
               never contaminate Client B&apos;s drafts.
             </p>
           </section>
 
-          {/* Section 6: Fair Assessment — When Conveyor Fits Best */}
+          {/* Section 6: Fair Assessment: When Conveyor Fits Best */}
           <section className="mb-12 bg-white p-6 sm:p-7 rounded-xl border border-[#E7E5DE]">
             <h2 className="font-sans text-xl font-semibold text-[#1A1C19] mb-3">
               When Conveyor Is Still the Better Fit
@@ -617,7 +617,7 @@ export default function ConveyorAlternativePage() {
               incumbent shines. Conveyor remains a strong choice if your
               primary goal is standing up a branded external Trust Center with
               automated NDA clickwrap, CRM account mapping in Salesforce, and a
-              centralized portal for self-serve buyer document downloads—and you
+              centralized portal for self-serve buyer document downloads, and you
               have $15,000+ in annual GRC budget allocated for a bundled suite.
             </p>
             <p className="text-sm sm:text-[15px] text-[#566155] leading-relaxed">
@@ -724,7 +724,7 @@ export default function ConveyorAlternativePage() {
             source="Conveyor Alternative"
             badge="Free 24-Hour Live Sheet Pilot"
             heading="Test Exact Page Citations on Your Real Questionnaire"
-            description="Upload your customer Excel workbook alongside your SOC 2 report and policies. We will return verified, source-cited answers with intact formulas in under 24 hours—free."
+            description="Upload your customer Excel workbook alongside your SOC 2 report and policies. We will return verified, source-cited answers with intact formulas in under 24 hours, free."
             buttonText="Start Free 24h Live Pilot"
           />
         </article>

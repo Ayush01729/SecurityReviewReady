@@ -77,7 +77,7 @@ const articleSchema = {
     },
   },
   "datePublished": "2026-11-24",
-  "dateModified": "2026-12-06",
+  "dateModified": "2026-12-26",
 };
 
 const faqSchema = {
@@ -214,7 +214,7 @@ export default function SalesEngineeringSecurityReviewsPage() {
               SE Hour Recovery and Deal Velocity Benchmark
             </h2>
             <p className="text-[#566155] text-base leading-relaxed mb-4">
-              The bottleneck in <Link href="/resources/enterprise-security-review-process" className="text-[#074E34] font-medium underline underline-offset-4 hover:text-[#28664A]">the enterprise security review process</Link> is rarely a lack of controls—it is the manual translation tax between your authoritative compliance artifacts and each buyer&apos;s bespoke spreadsheet schema. Across a standard 250-question assessment, shifting from manual copy-paste to a citation-grounded workflow recovers 18 to 25 engineering hours per deal and compresses calendar cycle time from weeks to under 24 hours.
+              The bottleneck in <Link href="/resources/enterprise-security-review-process" className="text-[#074E34] font-medium underline underline-offset-4 hover:text-[#28664A]">the enterprise security review process</Link> is rarely a lack of controls, it is the manual translation tax between your authoritative compliance artifacts and each buyer&apos;s bespoke spreadsheet schema. Across a standard 250-question assessment, shifting from manual copy-paste to a citation-grounded workflow recovers 18 to 25 engineering hours per deal and compresses calendar cycle time from weeks to under 24 hours.
             </p>
 
             <div className="overflow-x-auto my-8 border border-[#E7E5DE] rounded-xl bg-white">
@@ -373,7 +373,7 @@ export default function SalesEngineeringSecurityReviewsPage() {
                   When a 250-row spreadsheet or portal export lands, upload the raw XLSX, CSV, or DOCX file directly without manually stripping instructions, dropdown validations, or multi-tab dependencies. Security Review Ready parses every question row and automatically classifies items into two buckets: documented baseline controls (IAM, MFA, TLS 1.3, AES-256 at rest, incident response SLAs, background checks) and deal-specific architecture or roadmap questions (single-tenant VPC options, regional data residency, custom SCIM attributes, or AI model zero-data-retention guarantees).
                 </p>
                 <p className="text-sm text-[#566155] leading-relaxed">
-                  Instead of forwarding a 250-question spreadsheet to your CISO or DevOps lead, the SE triages only the 10–15 deal-specific deltas. Baseline questions are drafted automatically against your current compliance corpus, ensuring that answers reflect your production architecture—not a two-year-old response pasted from an unrelated deal.
+                  Instead of forwarding a 250-question spreadsheet to your CISO or DevOps lead, the SE triages only the 10–15 deal-specific deltas. Baseline questions are drafted automatically against your current compliance corpus, ensuring that answers reflect your production architecture, not a two-year-old response pasted from an unrelated deal.
                 </p>
               </div>
 
@@ -390,7 +390,7 @@ export default function SalesEngineeringSecurityReviewsPage() {
                   Infosec teams reject generic LLM questionnaire tools for one reason: hallucinated precision. If an ungrounded model tells a bank that backups replicate synchronously across three regions every 15 minutes when your SOC 2 states asynchronous daily snapshots, your company has just made a contractual misrepresentation.
                 </p>
                 <p className="text-sm text-[#566155] leading-relaxed">
-                  In Security Review Ready, every drafted cell carries a verifiable citation badge linking to the exact document, section, and page number—such as <em>SOC 2 Type II, CC6.1, p. 24</em> or <em>Information Security Policy v3.2, Section 4.3</em>. Where your documentation does not cover a buyer&apos;s specific ask (for example, FIPS 140-3 validated cryptography or FedRAMP Moderate authorization), the engine explicitly flags an ungrounded gap rather than fabricating a compliant &ldquo;Yes.&rdquo; Infosec signs off in minutes because the audit trail is already attached.
+                  In Security Review Ready, every drafted cell carries a verifiable citation badge linking to the exact document, section, and page number, such as <em>SOC 2 Type II, CC6.1, p. 24</em> or <em>Information Security Policy v3.2, Section 4.3</em>. Where your documentation does not cover a buyer&apos;s specific ask (for example, FIPS 140-3 validated cryptography or FedRAMP Moderate authorization), the engine explicitly flags an ungrounded gap rather than fabricating a compliant &ldquo;Yes.&rdquo; Infosec signs off in minutes because the audit trail is already attached.
                 </p>
               </div>
 
@@ -432,7 +432,7 @@ export default function SalesEngineeringSecurityReviewsPage() {
                   Evidence-First Drafting vs. Stale Q&amp;A Caches
                 </div>
                 <p className="text-sm text-[#566155] leading-relaxed mb-4">
-                  Instead of matching new buyer questions to unverified answers written by an SE eight months ago, our pipeline synthesizes answers directly from your active SOC 2 Type II, ISO 27001 SOA, and architecture docs—updating instantly whenever you upload a fresh audit report.
+                  Instead of matching new buyer questions to unverified answers written by an SE eight months ago, our pipeline synthesizes answers directly from your active SOC 2 Type II, ISO 27001 SOA, and architecture docs, updating instantly whenever you upload a fresh audit report.
                 </p>
                 <Link
                   href="/how-it-works"

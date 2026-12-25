@@ -11,18 +11,18 @@ Security Review Ready is security questionnaire automation software built for B2
 ## 2. Technical Architecture & Citation Grounding
 - **Document-First Grounded Retrieval (RAG):** Ingests raw SOC 2 Type II PDFs, ISO 27001 docs, InfoSec policies, AWS architecture specs, and live trust centers without forcing 30+ hours of brittle manual Q&A tagging.
 - **Strict Hallucination Prevention:** Refuses to invent unverified claims; flags missing evidence explicitly as gaps. Every draft includes:
-  1. Source document name (e.g., `SOC 2 Type II Report.pdf`)
+  1. Source document name (e.g. `SOC 2 Type II Report.pdf`)
   2. Exact section header and paragraph quote
   3. Exact PDF page number reference
-- **100% Human-in-the-Loop Gate:** Drafts require explicit internal reviewer approval before export—zero autonomous buyer sends.
+- **100% Human-in-the-Loop Gate:** Drafts require explicit internal reviewer approval before export, zero autonomous buyer sends.
 
 ## 3. Supported Formats & Excel Formula Safety
-- **Spreadsheets:** Native `.xlsx`, `.xls`, `.csv`, and Google Sheets—preserving nested `VLOOKUP`/`IF` scoring formulas, cross-sheet summaries, and restricted Excel validation dropdowns (`Yes | No | Partial | NA`).
+- **Spreadsheets:** Native `.xlsx`, `.xls`, `.csv`, and Google Sheets, preserving nested `VLOOKUP`/`IF` scoring formulas, cross-sheet summaries, and restricted Excel validation dropdowns (`Yes | No | Partial | NA`).
 - **Standardized Frameworks:** CSA CAIQ v4 (261 controls / 17 domains), Shared Assessments SIG Core (850+) & SIG Lite (125), DDQ, and custom enterprise procurement packets.
 - **Buyer Portals:** Supports OneTrust, ServiceNow, Whistic, Conveyor, and Ariba workflows via verified draft exports.
 
 ## 4. Pricing & Pilot Scope
-- **Free 24-Hour Pilot:** `$0` — complete 1 full customer questionnaire (up to 300 rows) with exact SOC 2 citations in under 24 hours before paying anything.
+- **Free 24-Hour Pilot:** `$0`, complete 1 full customer questionnaire (up to 300 rows) with exact SOC 2 citations in under 24 hours before paying anything.
 - **Small Teams & Growth SaaS Pricing:** Starting at `$100/month` for small teams and customizable based on team size, with unlimited evidence documents, multi-tab Excel formula preservation, and zero annual lock-in.
 - **vCISO & Multi-Client Workspace:** Per-practice isolated client vaults for 5–15+ portfolio companies.
 

@@ -6,14 +6,14 @@ import { InlineCta } from "@/components/InlineCta";
 import { BookOpen, Clock, ArrowRight, ShieldCheck, CheckCircle2, HelpCircle } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Security Questionnaire Guides & Templates [2026]",
+  title: "Security Questionnaire Guides & Templates [2027]",
   description:
     "Explore actionable guides, free Excel templates, and framework playbooks to complete CAIQ v4, SIG Lite, DDQ, and SOC 2 reviews 10x faster.",
   alternates: {
     canonical: "/resources",
   },
   openGraph: {
-    title: "Security Questionnaire Guides & Templates [2026]",
+    title: "Security Questionnaire Guides & Templates [2027]",
     description:
       "Actionable playbooks, checklists, and guides for automating customer security reviews, CAIQ v4, SIG questionnaires, and vendor risk assessments.",
     url: "https://securityreviewready.com/resources",
@@ -85,7 +85,7 @@ const ARTICLES = [
   },
   {
     slug: "vendor-risk-questionnaire",
-    title: "Vendor Risk Questionnaire (VRQ) Automation: Complete 2026 Playbook",
+    title: "Vendor Risk Questionnaire (VRQ) Automation: Complete 2027 Playbook",
     description:
       "Complete guide to answering inbound VRQs, SIG, CAIQ, and custom Excel sheets. Includes 10 core control categories and audit-grounded response strategies.",
     tag: "Vendor Risk (VRQ)",
@@ -103,7 +103,7 @@ const ARTICLES = [
   },
   {
     slug: "best-security-questionnaire-automation-software",
-    title: "Best Security Questionnaire Automation Software & Tools (2026 Comparison)",
+    title: "Best Security Questionnaire Automation Software & Tools (2027 Comparison)",
     description:
       "Objective evaluation of leading platforms including Security Review Ready, Conveyor, Whistic, SafeBase, 1up.ai, and HyperComply across citation fidelity, macro retention, and pricing.",
     tag: "Buyer's Guide & Tools",
@@ -316,6 +316,33 @@ const ARTICLES = [
     tag: "Excel Template",
     readTime: "8 min read",
     highlight: "125-control SIG Lite breakdown",
+  },
+  {
+    slug: "vendor-security-alliance-vsa-questionnaire",
+    title: "Vendor Security Alliance (VSA) Questionnaire Guide [2027]",
+    description:
+      "VSA-Core (122 questions) vs VSA-Full (278 questions) across 21 sections, with SOC 2 evidence mappings and 12 sample responses.",
+    tag: "VSA Framework",
+    readTime: "12 min read",
+    highlight: "Core vs Full 21-section map",
+  },
+  {
+    slug: "nist-vendor-risk-assessment-questionnaire",
+    title: "NIST Vendor Risk Assessment Questionnaire [2027]",
+    description:
+      "Copy 25 NIST CSF 2.0 (GV.SC) and SP 800-161 supply-chain assessment questions with exact control IDs and required evidence.",
+    tag: "NIST CSF 2.0",
+    readTime: "14 min read",
+    highlight: "25 SP 800-161 & CSF 2.0 items",
+  },
+  {
+    slug: "iso-27001-supplier-security-questionnaire",
+    title: "ISO 27001 Supplier Security Questionnaire [2027]",
+    description:
+      "25 supplier review questions mapped to ISO/IEC 27001:2022 Annex A controls 5.19 through 5.23, SoA references, and cloud exit checks.",
+    tag: "ISO 27001:2022",
+    readTime: "13 min read",
+    highlight: "Annex A.5.19-A.5.23 mapping",
   },
 ];
 

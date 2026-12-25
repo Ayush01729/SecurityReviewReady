@@ -1,13 +1,13 @@
 ---
-title: "Security Questionnaire Template: 60 Free Qs [2026]"
+title: "Security Questionnaire Template: 60 Free Qs [2027]"
 url: https://securityreviewready.com/resources/security-questionnaire-template
 description: "Copy or use our free 60-question security questionnaire template covering access, encryption, IR, and SOC 2 evidence across 8 core risk domains."
 ---
 
-Ungated Assessment Matrix · 2026 Edition
+Ungated Assessment Matrix · 2027 Edition
 # Security Questionnaire Template: 60 Free Questions Across 8 Risk Domains
 
-This security questionnaire template provides 60 standardized vendor assessment questions across 8 security domains—Governance, Access Control, Encryption, Network & AppSec, Incident Response, Business Continuity, Sub-processors, and Compliance—structured for Excel, Google Sheets, and procurement intake.
+This security questionnaire template provides 60 standardized vendor assessment questions across 8 security domains, Governance, Access Control, Encryption, Network & AppSec, Incident Response, Business Continuity, Sub-processors, and Compliance, structured for Excel, Google Sheets, and procurement intake.
 
 Copy the full 60-question table below or export directly into your vendor review workflow. Each row includes the question ID, exact control requirement, expected buyer evidence (SOC 2, ISO 27001, or policy ref), and pass/fail evaluation guidance.
 60 CONTROLS · 8 DOMAINSMapped to SOC 2, ISO 27001:2022, CAIQ v4 & SIG LiteZERO EMAIL GATESCopy every row directly into Excel, Sheets, or JiraEVIDENCE-FIRST DESIGNExplicit pass/fail criteria & artifact citations per rowFigure 1: Standardized security questionnaire Excel structure that preserves buyer validation dropdowns and scoring formulas.
@@ -65,7 +65,7 @@ SOC 2 Type II + Bridge Letter, ISO/IEC 27001:2022, GDPR/CCPA DPAs with SCCs, HIP
 
 ## Why This Template Outperforms Standard Vendor Spreadsheets
 
-Most downloadable security questionnaires create unnecessary friction for both buyers and sellers—either because they are locked behind marketing forms, omit proof requirements, or ship fragile Excel macros that break on paste. This 60-question structure eliminates all three failure modes.
+Most downloadable security questionnaires create unnecessary friction for both buyers and sellers, either because they are locked behind marketing forms, omit proof requirements, or ship fragile Excel macros that break on paste. This 60-question structure eliminates all three failure modes.
 
 ### 1. Why Ungated 60-Row Copyable Templates Beat Gated Lead Forms
 
@@ -73,7 +73,7 @@ Security engineers and procurement leads rarely need another marketing PDF locke
 
 ### 2. The Mandatory Pre-Filled Evidence Column
 
-A bare “Yes / No” column has almost zero audit value because vendors interpret controls optimistically when no artifact is requested. Every row in this template pairs the assessment prompt with an explicit Expected Evidence & Pass Criteria specification—naming concrete documents such as your Pen Test Executive Summary, SOC 2 Type II Bridge Letter, DPA § Subprocessors, Information Security Policy changelog, or Backup Restore Logs. Reviewing artifacts alongside answers cuts follow-up email ping-pong in half and aligns directly with how buyers verify a SOC 2 security questionnaire.
+A bare “Yes / No” column has almost zero audit value because vendors interpret controls optimistically when no artifact is requested. Every row in this template pairs the assessment prompt with an explicit Expected Evidence & Pass Criteria specification, naming concrete documents such as your Pen Test Executive Summary, SOC 2 Type II Bridge Letter, DPA § Subprocessors, Information Security Policy changelog, or Backup Restore Logs. Reviewing artifacts alongside answers cuts follow-up email ping-pong in half and aligns directly with how buyers verify a SOC 2 security questionnaire.
 
 ### 3. The Hidden Red/Amber/Green Scoring Macro Warning in Excel Templates
 
@@ -81,7 +81,7 @@ Enterprise risk templates commonly embed VBA macros (`.xlsm`), hidden `_Scoring`
 Figure 2: Scoping your 60-question template by vendor data sensitivity and access tier.
 ## How to Scope These 60 Questions by Vendor Risk Tier
 
-Sending all 60 questions—or a 300-row SIG Full—to a low-risk marketing utility stalls procurement for weeks. Use the tiering model in Figure 2 to match review depth to blast radius:
+Sending all 60 questions, or a 300-row SIG Full, to a low-risk marketing utility stalls procurement for weeks. Use the tiering model in Figure 2 to match review depth to blast radius:
 
 TIER 1 · CRITICAL / PII / PHI
 
@@ -109,7 +109,7 @@ Verifies executive ownership, formal policy maintenance, workforce vetting, and 
 | GOV-02 | Is there a designated security leader (CISO, VP of Security, or Head of Security) accountable for the third-party and internal risk program? | Org chart or Security Governance Charter; pass if a named role holds direct reporting authority to executive leadership. |
 | GOV-03 | Are background checks (criminal, identity, and employment verification) completed prior to granting employees or contractors access to production systems? | HR Onboarding SOP & SOC 2 CC1.4 control description; pass if 100% pre-hire screening is enforced before credential issuance. |
 | GOV-04 | Do all employees and contractors complete mandatory security and privacy awareness training upon hire and annually thereafter? | LMS completion report (>=95% completion) or training curriculum outline; pass if annual tracking and enforcement exist. |
-| GOV-05 | Are engineers with production or repository access required to complete role-specific secure coding training (e.g., OWASP Top 10) annually? | Engineering secure-SDLC training log; pass if annual secure coding modules are tracked for all committers. |
+| GOV-05 | Are engineers with production or repository access required to complete role-specific secure coding training (e.g. OWASP Top 10) annually? | Engineering secure-SDLC training log; pass if annual secure coding modules are tracked for all committers. |
 | GOV-06 | Does the organization operate a formal risk assessment process at least annually to identify, score, and remediate technical and operational risks? | Risk Register summary or Annual Risk Assessment sign-off; pass if risks have owners, severity scores, and target dates. |
 | GOV-07 | Are all personnel bound by written confidentiality agreements and an Acceptable Use Policy (AUP) prior to accessing customer data? | NDA / Confidentiality clause reference and AUP attestation log; pass if signed during onboarding. |
 | GOV-08 | Does the organization maintain cyber liability and technology errors & omissions (E&O) insurance with coverage limits aligned to contract terms? | Certificate of Insurance (COI) showing active policy dates and aggregate cyber coverage limits. |
@@ -126,7 +126,7 @@ Evaluates authentication strength, SSO/SAML enforcement, least privilege, and of
 | IAM-04 | How quickly is system and cloud access revoked when an employee or contractor is terminated or changes roles? | Offboarding runbook & SOC 2 CC6.2 sampling; pass if involuntary terminations revoke IdP access immediately (<1 hour, max 24 hours). |
 | IAM-05 | Are user access reviews performed at least quarterly for privileged production accounts, databases, and critical SaaS repositories? | Redacted quarterly access review ticket or attestation sign-off showing manager approval and orphan removal. |
 | IAM-06 | Are shared, generic, or hardcoded service accounts prohibited across interactive logins and production workloads? | Access Control Policy § Account Management & secrets manager architecture (AWS Secrets Manager/Vault). |
-| IAM-07 | Do password policies enforce minimum length (>=12 characters), complexity/breached-password checks, and automatic session lockouts? | IdP password policy settings & application session timeout config (e.g., 15–30 min idle timeout for admin consoles). |
+| IAM-07 | Do password policies enforce minimum length (>=12 characters), complexity/breached-password checks, and automatic session lockouts? | IdP password policy settings & application session timeout config (e.g. 15–30 min idle timeout for admin consoles). |
 | IAM-08 | Are customer support engineers prohibited from accessing live customer data without explicit customer consent or a time-bound, audited break-glass ticket? | Support impersonation policy & audit log schema recording actor, ticket ID, timestamp, and reason. |
 
 ### 3. Data Protection & Encryption
@@ -136,8 +136,8 @@ Confirms cryptographic standards in transit and at rest, key rotation, tenant is
 | ID | Assessment Question | Expected Evidence & Pass Criteria |
 | --- | --- | --- |
 | ENC-01 | Is all customer data encrypted in transit over public and internal networks using TLS 1.2 or TLS 1.3 with strong forward-secret cipher suites? | SSL Labs report (Grade A/A+) or load balancer TLS listener policy disabling TLS 1.0/1.1 and weak ciphers. |
-| ENC-02 | Is all customer data at rest—including primary databases, object storage, search indexes, and snapshots—encrypted using AES-256 or equivalent? | Cloud KMS / RDS / S3 encryption configuration proof & SOC 2 CC6.7 control detail. |
-| ENC-03 | How are encryption keys generated, stored, rotated, and separated from the encrypted data stores (e.g., AWS KMS, GCP KMS, HSM)? | Key Management Policy specifying annual automatic key rotation and strict separation of KMS admin vs data-plane roles. |
+| ENC-02 | Is all customer data at rest, including primary databases, object storage, search indexes, and snapshots, encrypted using AES-256 or equivalent? | Cloud KMS / RDS / S3 encryption configuration proof & SOC 2 CC6.7 control detail. |
+| ENC-03 | How are encryption keys generated, stored, rotated, and separated from the encrypted data stores (e.g. AWS KMS, GCP KMS, HSM)? | Key Management Policy specifying annual automatic key rotation and strict separation of KMS admin vs data-plane roles. |
 | ENC-04 | Does the platform support Customer-Managed Encryption Keys (CMEK / BYOK) or isolated tenant encryption contexts for regulated workloads? | Architecture diagram or CMEK technical spec; note N/A only for non-enterprise tiers if clearly documented. |
 | ENC-05 | How is logical tenant isolation enforced across shared multi-tenant databases, caches, and object storage buckets? | Multi-tenancy architecture brief detailing row-level tenant_id enforcement, scoped auth tokens, and integration tests. |
 | ENC-06 | Is production customer data prohibited from being copied into non-production (dev, staging, QA) environments unless anonymized or synthetic? | SDLC Data Masking Standard; fail if unmasked production dumps are restored to developer laptops or staging DBs. |
@@ -183,7 +183,7 @@ Validates availability SLAs, automated backups, cross-region replication, and te
 | BCP-03 | Are automated database and configuration backups encrypted, stored in a geographically separate region, and protected against ransomware deletion (immutable/object lock)? | Backup architecture summary confirming cross-region replication and WORM/Object Lock or isolated backup vault. |
 | BCP-04 | Are backup restoration tests executed periodically (at least quarterly or semi-annually) to verify data integrity and recovery speed? | Backup restore verification logs dated within the past 6 months with measured time-to-restore. |
 | BCP-05 | Is production hosted across multiple Availability Zones (Multi-AZ) with automated failover for compute and database tiers? | Cloud deployment diagram showing Multi-AZ load balancing and automated RDS/cluster failover. |
-| BCP-06 | What historical uptime percentage was achieved over the past 12 months, and where is live service status published? | Public status page URL (e.g., status.vendor.com) & 12-month SLA uptime report (>=99.9% target). |
+| BCP-06 | What historical uptime percentage was achieved over the past 12 months, and where is live service status published? | Public status page URL (e.g. status.vendor.com) & 12-month SLA uptime report (>=99.9% target). |
 | BCP-07 | Do critical corporate dependencies (IdP, DNS, CI/CD, customer support) have documented continuity fallbacks if a primary SaaS provider fails? | BCP critical-vendor dependency matrix & break-glass administrative access procedure. |
 
 ### 7. Third-Party & Sub-processor Risk
@@ -251,7 +251,7 @@ This security questionnaire template includes 60 standardized vendor assessment 
 
 ### How should vendors answer and submit evidence for this template?
 
-Vendors should pair every control response with an explicit evidence citation—such as a SOC 2 Type II report section, ISO 27001 Statement of Applicability, Pen Test Executive Summary, or DPA Sub-processor Schedule—rather than relying on unverified Yes/No answers.
+Vendors should pair every control response with an explicit evidence citation, such as a SOC 2 Type II report section, ISO 27001 Statement of Applicability, Pen Test Executive Summary, or DPA Sub-processor Schedule, rather than relying on unverified Yes/No answers.
 
 ### Why avoid Excel macros in vendor security questionnaire templates?
 

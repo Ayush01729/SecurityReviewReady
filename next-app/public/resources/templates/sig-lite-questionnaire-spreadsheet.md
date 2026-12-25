@@ -1,10 +1,10 @@
 ---
-title: "SIG Lite Spreadsheet Template: 125 Questions [2026]"
+title: "SIG Lite Spreadsheet Template: 125 Questions [2027]"
 url: https://securityreviewready.com/resources/templates/sig-lite-questionnaire-spreadsheet
-description: "Explore the 125-question SIG Lite questionnaire spreadsheet across 18 Shared Assessments domains—plus how to automate answers without breaking macros."
+description: "Explore the 125-question SIG Lite questionnaire spreadsheet across 18 Shared Assessments domains, plus how to automate answers without breaking macros."
 ---
 
-Shared Assessments Standard10 min readUpdated December 2026
+Shared Assessments Standard10 min readUpdated December 26, 2026
 # SIG Lite Questionnaire Spreadsheet: Overview & Automation Guide
 
 The Standardized Information Gathering (SIG) Lite spreadsheet is the default assessment standard for enterprise financial institutions, healthcare providers, and Fortune 500 procurement teams.
@@ -21,7 +21,7 @@ A standard SIG Lite workbook includes four structural layers: an Instructions & 
 
 ### Standard SIG Lite Column Layout
 
-- Question ID: Domain-prefixed identifier (e.g., A.1, H.3) mapped to Shared Assessments taxonomy.
+- Question ID: Domain-prefixed identifier (e.g. A.1, H.3) mapped to Shared Assessments taxonomy.
 - Control Question: Locked prompt text describing the required control or policy.
 - Response Dropdown: Validated enum (Yes, No, N/A, or Partial).
 - Additional Information: Free-text cell for implementation details and SOC 2 / ISO citations.
@@ -63,12 +63,12 @@ Enterprise TPRM analysts reject spreadsheets filled with bare Yes checkboxes or 
 
 | Question ID & Domain | SIG Lite Control Prompt | Dropdown Value | Citation-Grounded Vendor Response |
 | --- | --- | --- | --- |
-| A.1 — Enterprise Risk | Does your organization maintain a formal, documented information security and risk management program reviewed at least annually? | Yes | Yes. Our Information Security & Risk Management Program is reviewed annually by executive leadership and audited under SOC 2 Type II (CC3.1–CC3.4). Risk registers are updated quarterly with named control owners and remediation due dates. |
-| H.3 — Access Control | Is multi-factor authentication (MFA) enforced for all administrative, production cloud, and remote VPN/SSO access? | Yes | Yes. Hardware-backed or phishing-resistant MFA via our enterprise IdP is mandatory for 100% of workforce SSO accounts, cloud console sessions, and production bastion/SSH access. Verified in SOC 2 Type II Section IV (CC6.1). |
-| I.4 — Application Security | Are external penetration tests performed at least annually by an independent, qualified third party? | Yes | Yes. An independent CREST/OSCP-certified firm conducts black-box and gray-box application and API penetration testing every 12 months. High/Critical findings are remediated within 15–30 days; the executive summary letter is available under NDA. |
-| J.2 — Incident Management | Does your Incident Response Plan define customer breach notification timelines in accordance with contractual and regulatory obligations? | Yes | Yes. Under Incident Response Plan Section 4.2, confirmed security incidents impacting customer data trigger notification without undue delay and within 24–48 hours (supporting GDPR 72-hour and DORA reporting windows). |
-| K.1 — Business Resiliency | Are Business Continuity and Disaster Recovery plans tested at least annually, with documented RTO and RPO targets? | Yes | Yes. Production databases replicate across availability zones with encrypted daily snapshots. Defined recovery objectives are RTO <= 4 hours and RPO <= 1 hour, validated through annual full failover exercises documented in our DR Test Report. |
-| R.3 — Cloud & Nth-Party | Is customer data logically segregated across tenants and encrypted at rest using industry-standard algorithms? | Yes | Yes. Each tenant is logically isolated via strict tenant-ID scoping and row-level authorization checks enforced at the API and database layers. All data at rest is encrypted using AES-256 managed via cloud KMS with annual key rotation. |
+| A.1: Enterprise Risk | Does your organization maintain a formal, documented information security and risk management program reviewed at least annually? | Yes | Yes. Our Information Security & Risk Management Program is reviewed annually by executive leadership and audited under SOC 2 Type II (CC3.1–CC3.4). Risk registers are updated quarterly with named control owners and remediation due dates. |
+| H.3: Access Control | Is multi-factor authentication (MFA) enforced for all administrative, production cloud, and remote VPN/SSO access? | Yes | Yes. Hardware-backed or phishing-resistant MFA via our enterprise IdP is mandatory for 100% of workforce SSO accounts, cloud console sessions, and production bastion/SSH access. Verified in SOC 2 Type II Section IV (CC6.1). |
+| I.4: Application Security | Are external penetration tests performed at least annually by an independent, qualified third party? | Yes | Yes. An independent CREST/OSCP-certified firm conducts black-box and gray-box application and API penetration testing every 12 months. High/Critical findings are remediated within 15–30 days; the executive summary letter is available under NDA. |
+| J.2: Incident Management | Does your Incident Response Plan define customer breach notification timelines in accordance with contractual and regulatory obligations? | Yes | Yes. Under Incident Response Plan Section 4.2, confirmed security incidents impacting customer data trigger notification without undue delay and within 24–48 hours (supporting GDPR 72-hour and DORA reporting windows). |
+| K.1: Business Resiliency | Are Business Continuity and Disaster Recovery plans tested at least annually, with documented RTO and RPO targets? | Yes | Yes. Production databases replicate across availability zones with encrypted daily snapshots. Defined recovery objectives are RTO <= 4 hours and RPO <= 1 hour, validated through annual full failover exercises documented in our DR Test Report. |
+| R.3: Cloud & Nth-Party | Is customer data logically segregated across tenants and encrypted at rest using industry-standard algorithms? | Yes | Yes. Each tenant is logically isolated via strict tenant-ID scoping and row-level authorization checks enforced at the API and database layers. All data at rest is encrypted using AES-256 managed via cloud KMS with annual key rotation. |
 
 ## Macro & Formula Preservation Rules for SIG Lite Workbooks
 
@@ -78,14 +78,14 @@ Follow these four engineering rules whenever editing or automating a Shared Asse
 
 | Preservation Rule | Why Generic Copy-Paste / AI Breaks | Safe Engineering Practice |
 | --- | --- | --- |
-| 1. Lock Dropdown Enum Cells Strictly to Allowed Strings | Typing 'Yes — see SOC 2 page 14' directly into the Answer cell violates Excel <dataValidations> rules and breaks automated VRM ingestion (Archer, OneTrust, ProcessUnity, Whistic). | Write only the exact list value ('Yes', 'No', 'N/A', or 'Partial') in the response column and place all policy prose and citations into the adjacent Comments / Additional Information column. |
-| 2. Never Insert, Delete, or Reorder Rows in Control Tabs | Deleting 'not applicable' rows or splitting multi-part questions shifts cell coordinates referenced by the Summary tab's COUNTIF, SUMPRODUCT, and INDIRECT scoring formulas—producing #REF! errors. | Keep every row index fixed. Mark non-applicable controls as 'N/A' with a brief architectural justification in the narrative column. |
-| 3. Avoid CSV Exports and Naive pandas.to_excel() Rewrites | Converting a SIG Lite .xlsx or .xlsm workbook to CSV—or rewriting sheets with standard dataframe exporters—strips vbaProject.bin macros, hidden _Validation sheets, definedNames, and conditional formatting. | Apply XML-preserving cell updates directly to the original workbook package so every macro, named range, and conditional unlock trigger survives intact. |
-| 4. Verify Summary Scorecard Rollups Before Sending to Procurement | Hidden conditional follow-up rows often unlock only after parent cells evaluate to 'Yes'. Submitting without checking the Summary tab leaves unanswered child rows and lowers automated compliance percentages. | Inspect the Summary / Dashboard tab after population to confirm 100% completion across all 18 domains and zero #VALUE!, #NAME?, or #REF! formula errors. |
+| 1. Lock Dropdown Enum Cells Strictly to Allowed Strings | Typing 'Yes: see SOC 2 page 14' directly into the Answer cell violates Excel <dataValidations> rules and breaks automated VRM ingestion (Archer, OneTrust, ProcessUnity, Whistic). | Write only the exact list value ('Yes', 'No', 'N/A', or 'Partial') in the response column and place all policy prose and citations into the adjacent Comments / Additional Information column. |
+| 2. Never Insert, Delete, or Reorder Rows in Control Tabs | Deleting 'not applicable' rows or splitting multi-part questions shifts cell coordinates referenced by the Summary tab's COUNTIF, SUMPRODUCT, and INDIRECT scoring formulas, producing #REF! errors. | Keep every row index fixed. Mark non-applicable controls as 'N/A' with a brief architectural justification in the narrative column. |
+| 3. Avoid CSV Exports and Naive pandas.to_excel() Rewrites | Converting a SIG Lite .xlsx or .xlsm workbook to CSV, or rewriting sheets with standard dataframe exporters, strips vbaProject.bin macros, hidden _Validation sheets, definedNames, and conditional formatting. | Apply XML-preserving cell updates directly to the original workbook package so every macro, named range, and conditional speed up trigger survives intact. |
+| 4. Verify Summary Scorecard Rollups Before Sending to Procurement | Hidden conditional follow-up rows often speed up only after parent cells evaluate to 'Yes'. Submitting without checking the Summary tab leaves unanswered child rows and lowers automated compliance percentages. | Inspect the Summary / Dashboard tab after population to confirm 100% completion across all 18 domains and zero #VALUE!, #NAME?, or #REF! formula errors. |
 
 ### Native Multi-Tab Cell Injection Without Formula Corruption
 
-Security Review Ready features native multi-tab cell injection that parses the exact Shared Assessments workbook structure, locks every formula cell and hidden validation tab, and writes citation-grounded responses directly into target answer and comment cells. Every generated answer traces back to specific clauses in your uploaded SOC 2 Type II report, ISO 27001 policies, and architecture diagrams—preserving every macro, dropdown, and scoring script completely intact.
+Security Review Ready features native multi-tab cell injection that parses the exact Shared Assessments workbook structure, locks every formula cell and hidden validation tab, and writes citation-grounded responses directly into target answer and comment cells. Every generated answer traces back to specific clauses in your uploaded SOC 2 Type II report, ISO 27001 policies, and architecture diagrams, preserving every macro, dropdown, and scoring script completely intact.
 SIG vs SIG Lite comparison CAIQ v4 Excel template TPRM questionnaire guide See how formula-safe automation works
 ## Frequently Asked Questions
 

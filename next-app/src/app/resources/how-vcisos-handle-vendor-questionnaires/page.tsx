@@ -76,7 +76,7 @@ const articleSchema = {
     },
   },
   "datePublished": "2026-11-24",
-  "dateModified": "2026-12-06",
+  "dateModified": "2026-12-26",
 };
 
 export default function HowVcisosHandleQuestionnairesPage() {
@@ -109,7 +109,7 @@ export default function HowVcisosHandleQuestionnairesPage() {
               <span className="px-2.5 py-0.5 rounded bg-[#EBF3EF] text-[#074E34] font-medium">
                 Consultant Playbook
               </span>
-              <span>Updated December 2026</span>
+              <span>Updated December 26, 2026</span>
             </div>
             <h1 className="font-sans text-3xl sm:text-4xl lg:text-[42px] font-semibold tracking-tight text-[#1A1C19] leading-tight mb-4">
               How vCISOs Handle Enterprise Vendor Security Questionnaires
@@ -140,7 +140,7 @@ export default function HowVcisosHandleQuestionnairesPage() {
               Why Senior vCISOs Triage Before Answering a Single Row
             </h2>
             <p className="text-sm sm:text-base text-[#566155] leading-relaxed mb-4">
-              Most fractional CISO retainers allocate 8 to 20 hours per month for governance, audit readiness, and executive advisory. When a portfolio startup closes in on an enterprise procurement gate and drops a 320-row custom spreadsheet into Slack on a Thursday afternoon, answering every baseline encryption, MFA, and logging question manually burns half a month of retainer capacity on low-leverage copy-pasting.
+              Most fractional CISO retainers allocate 8 to 20 hours per month for governance, audit readiness, and executive advisory. When a portfolio startup closes in on an enterprise procurement gate and drops a 320-row custom spreadsheet into Slack on a Thursday afternoon, answering every baseline encryption, MFA, and logging question manually burns half a month of retainer capacity on low-use copy-pasting.
             </p>
             <p className="text-sm sm:text-base text-[#566155] leading-relaxed mb-6">
               Experienced advisory practices prevent retainer blowout by classifying every inbound security review within 15 minutes of receipt. Before drafting responses, the advisor checks three variables: annual contract value (ACV), whether the buyer accepts standard trust artifacts instead of bespoke rows, and how deeply the spreadsheet probes client-specific architecture versus boilerplate compliance.
@@ -249,7 +249,7 @@ export default function HowVcisosHandleQuestionnairesPage() {
                   <strong className="text-[#1A1C19]">Step 1: Triage, Scope Boundary Check &amp; Sheet Parsing</strong>
                 </div>
                 <p className="leading-relaxed mb-2">
-                  Before populating row 1, verify the exact product environment in scope. Buyers frequently send generic vendor risk spreadsheets that mix corporate IT controls (MDM, endpoint EDR, office Wi-Fi) with production SaaS infrastructure (VPC isolation, KMS encryption, CI/CD approvals). Mark out-of-scope modules—such as physical data center security for AWS/GCP-hosted apps or cardholder data environment (CDE) questions when Stripe handles tokenization—with explicit boundary justifications so auditors do not treat <code className="text-xs font-mono bg-[#EBF3EF] text-[#074E34] px-1.5 py-0.5 rounded">N/A</code> as an unanswered gap.
+                  Before populating row 1, verify the exact product environment in scope. Buyers frequently send generic vendor risk spreadsheets that mix corporate IT controls (MDM, endpoint EDR, office Wi-Fi) with production SaaS infrastructure (VPC isolation, KMS encryption, CI/CD approvals). Mark out-of-scope modules, such as physical data center security for AWS/GCP-hosted apps or cardholder data environment (CDE) questions when Stripe handles tokenization, with explicit boundary justifications so auditors do not treat <code className="text-xs font-mono bg-[#EBF3EF] text-[#074E34] px-1.5 py-0.5 rounded">N/A</code> as an unanswered gap.
                 </p>
                 <p className="leading-relaxed">
                   For multi-tab Excel workbooks (SIG, CAIQ, or custom procurement templates), preserve merged cells, dropdown validations (<code className="text-xs font-mono bg-[#EBF3EF] text-[#074E34] px-1.5 py-0.5 rounded">Yes / No / Partial / N/A</code>), and conditional follow-up columns. Returning a broken spreadsheet forces manual re-entry by the sales team and delays security review sign-off.
@@ -275,7 +275,7 @@ export default function HowVcisosHandleQuestionnairesPage() {
                   <strong className="text-[#1A1C19]">Step 3: Source-Cited Drafting &amp; Dropdown Alignment</strong>
                 </div>
                 <p className="leading-relaxed mb-2">
-                  Every affirmative answer should cite the exact control identifier, policy section, or report page where the control is attested—for example: <em>&ldquo;Yes. Production databases are encrypted at rest using AES-256 via AWS KMS (SOC 2 Type II, Control CC6.7, p. 34; Information Security Policy §4.2).&rdquo;</em>
+                  Every affirmative answer should cite the exact control identifier, policy section, or report page where the control is attested, for example: <em>&ldquo;Yes. Production databases are encrypted at rest using AES-256 via AWS KMS (SOC 2 Type II, Control CC6.7, p. 34; Information Security Policy §4.2).&rdquo;</em>
                 </p>
                 <p className="leading-relaxed">
                   Source citations eliminate 70–80% of back-and-forth auditor clarification emails because the buyer&apos;s security analyst can verify the claim immediately against the NDA-gated trust packet instead of scheduling an extra review call.
@@ -308,7 +308,7 @@ export default function HowVcisosHandleQuestionnairesPage() {
               Preventing Cross-Client Contamination in Multi-Tenant Practices
             </h2>
             <p className="text-sm sm:text-base text-[#566155] leading-relaxed mb-4">
-              A single fractional CISO often supports 6 to 15 concurrent startups—one Series A healthcare SaaS running on GCP with HIPAA BAAs, another Series B fintech on AWS with PCI-DSS scope, and an early-stage AI developer tool still completing its SOC 2 observation window. Using a shared general-purpose AI chat thread or blended answer bank creates an unacceptable risk: pasting Client A&apos;s FedRAMP roadmap, SIEM vendor, or retention schedule into Client B&apos;s enterprise questionnaire.
+              A single fractional CISO often supports 6 to 15 concurrent startups, one Series A healthcare SaaS running on GCP with HIPAA BAAs, another Series B fintech on AWS with PCI-DSS scope, and an early-stage AI developer tool still completing its SOC 2 observation window. Using a shared general-purpose AI chat thread or blended answer bank creates an unacceptable risk: pasting Client A&apos;s FedRAMP roadmap, SIEM vendor, or retention schedule into Client B&apos;s enterprise questionnaire.
             </p>
             <p className="text-sm sm:text-base text-[#566155] leading-relaxed mb-4">
               Under NDA and advisory engagement letters, cross-client leakage is both a confidentiality breach and a false representation to the buyer. Strict multi-client architecture enforces tenant-isolated document indexing, separate retrieval namespaces per client organization, and zero model training on client compliance artifacts. For a deeper operational blueprint, see our{" "}
@@ -339,7 +339,7 @@ export default function HowVcisosHandleQuestionnairesPage() {
               Gap-Mitigation Playbook: What to Write When Controls Are Missing
             </h2>
             <p className="text-sm sm:text-base text-[#566155] leading-relaxed mb-6">
-              The fastest way to stall a deal—or create legal exposure under a Master Services Agreement warranty—is answering &ldquo;Yes&rdquo; to an enterprise control your client plans to build next quarter. Experienced vCISOs use precise, auditable compensating language for the three most frequent startup gaps.
+              The fastest way to stall a deal, or create legal exposure under a Master Services Agreement warranty, is answering &ldquo;Yes&rdquo; to an enterprise control your client plans to build next quarter. Experienced vCISOs use precise, auditable compensating language for the three most frequent startup gaps.
             </p>
 
             <div className="space-y-5">
@@ -387,7 +387,7 @@ export default function HowVcisosHandleQuestionnairesPage() {
               <ul className="space-y-2 text-sm text-[#1A1C19]">
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-[#074E34] shrink-0 mt-0.5" />
-                  <span>Confirm breach notification SLAs written in the spreadsheet (e.g., 24 vs. 72 hours) match the client&apos;s standard Data Processing Addendum.</span>
+                  <span>Confirm breach notification SLAs written in the spreadsheet (e.g. 24 vs. 72 hours) match the client&apos;s standard Data Processing Addendum.</span>
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="w-4 h-4 text-[#074E34] shrink-0 mt-0.5" />

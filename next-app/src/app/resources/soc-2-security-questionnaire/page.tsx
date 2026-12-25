@@ -18,16 +18,16 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "SOC 2 Security Questionnaire: 10 Sample Answers",
+  title: "SOC 2 Security Questionnaire [2027]: 10 Answers + Check",
   description:
-    "Got a SOC 2 security questionnaire after passing your audit? Map CC1–CC9 controls, copy 10 audit-ready answers, and cite Sections I–IV fast.",
+    "Got a SOC 2 security questionnaire? Map CC1-CC9 controls, copy 10 audit-ready answers, or verify your draft against your PDF free in 24 hours.",
   alternates: {
     canonical: "/resources/soc-2-security-questionnaire",
   },
   openGraph: {
-    title: "SOC 2 Security Questionnaire: 10 Sample Answers",
+    title: "SOC 2 Security Questionnaire [2027]: 10 Answers + Check",
     description:
-      "Got a SOC 2 security questionnaire after passing your audit? Map CC1–CC9 controls, copy 10 audit-ready answers, and cite Sections I–IV fast.",
+      "Got a SOC 2 security questionnaire? Map CC1-CC9 controls, copy 10 audit-ready answers, or verify your draft against your PDF free in 24 hours.",
     url: "https://securityreviewready.com/resources/soc-2-security-questionnaire",
     siteName: "Security Review Ready",
     type: "article",
@@ -62,9 +62,9 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  headline: "SOC 2 Security Questionnaire: 10 Sample Answers",
+  headline: "SOC 2 Security Questionnaire [2027]: 10 Answers + Check",
   description:
-    "Got a SOC 2 security questionnaire after passing your audit? Map CC1–CC9 controls, copy 10 audit-ready answers, and cite Sections I–IV fast.",
+    "Got a SOC 2 security questionnaire? Map CC1-CC9 controls, copy 10 audit-ready answers, or verify your draft against your PDF free in 24 hours.",
   author: {
     "@type": "Person",
     name: "Security Review Ready Team",
@@ -80,7 +80,7 @@ const articleSchema = {
     },
   },
   datePublished: "2026-11-27",
-  dateModified: "2026-12-06",
+  dateModified: "2026-12-26",
   mainEntityOfPage:
     "https://securityreviewready.com/resources/soc-2-security-questionnaire",
 };
@@ -326,7 +326,7 @@ export default function Soc2SecurityQuestionnairePage() {
                 <Clock className="w-3.5 h-3.5" />
                 16 min read
               </span>
-              <span>Updated December 6, 2026</span>
+              <span>Updated December 26, 2026</span>
             </div>
             <h1 className="font-sans text-3xl sm:text-4xl lg:text-[42px] font-semibold tracking-tight text-[#1A1C19] leading-tight mb-4">
               SOC 2 Security Questionnaire: 10 Sample Answers &amp; Report Mapping
@@ -336,9 +336,9 @@ export default function Soc2SecurityQuestionnairePage() {
               sending a <strong className="text-[#1A1C19]">SOC 2 security questionnaire</strong>.
               Procurement teams map every{" "}
               <strong className="text-[#1A1C19]">SOC 2 vendor assessment</strong>{" "}
-              to the five AICPA Trust Services Criteria—Security (CC1–CC9),
+              to the five AICPA Trust Services Criteria: Security (CC1–CC9),
               Availability, Processing Integrity, Confidentiality, and
-              Privacy—and demand question-by-question citations from Sections
+              Privacy. They demand question-by-question citations from Sections
               I–IV of your report.
             </p>
             <p className="text-base sm:text-lg text-[#566155] leading-relaxed">
@@ -353,7 +353,7 @@ export default function Soc2SecurityQuestionnairePage() {
           {/* Section 1: TL;DR Box */}
           <section className="bg-[#F0F7F4] p-6 sm:p-7 rounded-xl border border-[#C2DDD0] shadow-sm mb-10">
             <h2 className="text-xs font-mono uppercase tracking-wider text-[#074E34] font-semibold mb-2">
-              TL;DR — SOC 2 Compliance Questionnaires at a Glance
+              TL;DR: SOC 2 Compliance Questionnaires at a Glance
             </h2>
             <p className="font-sans text-[15px] text-[#1A1C19] leading-relaxed mb-3">
               A <strong>SOC 2 security questionnaire</strong> (also called a{" "}
@@ -376,7 +376,7 @@ export default function Soc2SecurityQuestionnairePage() {
                 <CheckCircle2 className="w-4 h-4 text-[#28664A] shrink-0 mt-0.5" />
                 <span>
                   <strong className="text-[#1A1C19]">Audit-grounded answers:</strong>{" "}
-                  Strong responses cite specific SOC 2 control IDs (e.g.,{" "}
+                  Strong responses cite specific SOC 2 control IDs (e.g.{" "}
                   <code>CC6.1</code>, <code>CC7.2</code>, <code>A1.3</code>),
                   page numbers, and supplemental policies for scope gaps.
                 </span>
@@ -398,7 +398,7 @@ export default function Soc2SecurityQuestionnairePage() {
             width={1040}
             height={420}
             alt="Diagram mapping SOC 2 Report Sections I through V to specific security questionnaire proof needs"
-            caption="Figure 1: Anatomy of a SOC 2 Type II report—exactly where to pull system descriptions, control test results, and exception notes."
+            caption="Figure 1: Anatomy of a SOC 2 Type II report, showing exactly where to pull system descriptions, control test results, and exception notes."
           />
 
           {/* Direct Q&A Callout: Verifying Draft SOC 2 Answers & Adding Citations */}
@@ -410,17 +410,35 @@ export default function Soc2SecurityQuestionnairePage() {
             <h2 className="font-sans text-xl sm:text-2xl font-semibold text-[#1A1C19] leading-snug mb-3">
               Can you verify our SOC 2 security questionnaire answers using the provided policy documents and add citations?
             </h2>
-            <p className="font-sans text-sm sm:text-base text-[#1A1C19] leading-relaxed bg-[#FAF9F6] p-4 rounded-lg border border-[#E7E5DE]">
-              Yes—grounding engines verify existing draft questionnaire answers
-              directly against your SOC 2 Type II Sections III–IV and internal
-              policies, flagging unverified claims and attaching exact control
-              IDs (such as CC6.1 or CC6.7) and PDF page numbers to every row.
-              Upload your pre-filled workbook and compliance docs once to audit
-              every cell and insert missing citations within 24 hours.
-            </p>
+            <div className="bg-[#FAF9F6] p-4 sm:p-5 rounded-lg border border-[#E7E5DE] space-y-4">
+              <p className="font-sans text-sm sm:text-base text-[#1A1C19] leading-relaxed">
+                Yes. Grounding engines cross-check every existing draft answer
+                directly against your SOC 2 Type II report (Sections I–IV),
+                internal security policies, penetration test summaries, and
+                signed DPA. Each cell is verified for accuracy, unsupported or
+                overstated claims are flagged before a buyer sees them, and
+                missing proof is filled in with exact Trust Services Criteria
+                IDs (such as <code>CC6.1</code>, <code>CC6.7</code>, or{" "}
+                <code>CC7.2</code>) and PDF page numbers.
+              </p>
+              <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 pt-3 border-t border-[#E7E5DE]">
+                <p className="text-xs sm:text-sm text-[#566155] leading-relaxed">
+                  Already filled out a workbook? Send your draft plus policy
+                  PDFs for a free 24-hour citation audit with row-level gaps
+                  flagged.
+                </p>
+                <Link
+                  href="/demo"
+                  className="inline-flex items-center justify-center gap-1.5 px-4 py-2 rounded-lg bg-[#074E34] text-white text-xs sm:text-sm font-medium hover:bg-[#063E29] transition-colors shrink-0"
+                >
+                  Run Free 24h Citation Audit
+                  <ArrowRight className="w-3.5 h-3.5" />
+                </Link>
+              </div>
+            </div>
           </section>
 
-          {/* Section 2 (Elevated): AICPA Trust Services Criteria Mapped to Common Questions */}
+          {/* Section 2 (Improve): AICPA Trust Services Criteria Mapped to Common Questions */}
           <section className="mb-12">
             <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-4">
               AICPA Trust Services Criteria Mapped to SOC 2 Questions
@@ -516,7 +534,7 @@ export default function Soc2SecurityQuestionnairePage() {
               >
                 enterprise security review process
               </Link>
-              , procurement, legal, and InfoSec teams use a{" "}
+, procurement, legal, and InfoSec teams use a{" "}
               <strong className="text-[#1A1C19]">SOC 2 vendor assessment</strong>{" "}
               to inspect how a SaaS provider protects customer data across
               identity, infrastructure, engineering change control, and vendor
@@ -547,7 +565,7 @@ export default function Soc2SecurityQuestionnairePage() {
                 </h3>
                 <p className="text-xs text-[#566155] leading-relaxed">
                   A SOC 2 report verifies internal controls existed in the past;
-                  a questionnaire locks down specific SLAs—such as a 48-hour
+                  a questionnaire locks down specific SLAs, such as a 48-hour
                   breach notice or zero AI training on customer prompts.
                 </p>
               </div>
@@ -569,28 +587,35 @@ export default function Soc2SecurityQuestionnairePage() {
                 </h3>
                 <p className="text-xs text-[#566155] leading-relaxed">
                   Procurement teams feed uniform spreadsheet columns into risk
-                  scoring rubrics—such as the{" "}
+                  scoring rubrics, such as the{" "}
                   <Link
                     href="/resources/templates/caiq-v4-excel-template"
                     className="text-[#28664A] underline underline-offset-2 hover:text-[#074E34]"
                   >
                     CAIQ v4 Excel template
                   </Link>
-                  ,{" "}
+,{" "}
                   <Link
                     href="/resources/caiq-v4-guide"
                     className="text-[#28664A] underline underline-offset-2 hover:text-[#074E34]"
                   >
                     CSA CAIQ v4
-                  </Link>{" "}
-                  or{" "}
+                  </Link>
+,{" "}
+                  <Link
+                    href="/resources/vendor-security-alliance-vsa-questionnaire"
+                    className="text-[#28664A] underline underline-offset-2 hover:text-[#074E34]"
+                  >
+                    VSA questionnaire
+                  </Link>
+, or{" "}
                   <Link
                     href="/resources/sig-vs-sig-lite"
                     className="text-[#28664A] underline underline-offset-2 hover:text-[#074E34]"
                   >
                     SIG and SIG Lite
                   </Link>{" "}
-                  assessments—rather than reading 90-page narrative reports.
+                  assessments, rather than reading 90-page narrative reports.
                 </p>
               </div>
             </div>
@@ -625,7 +650,7 @@ export default function Soc2SecurityQuestionnairePage() {
                   step: "1",
                   title:
                     "Confirm Opinion, Audit Period, and Carve-Outs (Section I & II)",
-                  desc: "Check the Independent Service Auditor's Report (Section I) and Management's Assertion (Section II) for the exact audit window, whether the opinion is unqualified, and which subservice providers (e.g., AWS, Google Cloud, Auth0) are excluded under the carve-out method. If the audit window ended more than 90 days ago, pair your questionnaire with a signed SOC 2 bridge letter.",
+                  desc: "Check the Independent Service Auditor's Report (Section I) and Management's Assertion (Section II) for the exact audit window, whether the opinion is unqualified, and which subservice providers (e.g. AWS, Google Cloud, Auth0) are excluded under the carve-out method. If the audit window ended more than 90 days ago, pair your questionnaire with a signed SOC 2 bridge letter.",
                 },
                 {
                   step: "2",
@@ -637,7 +662,7 @@ export default function Soc2SecurityQuestionnairePage() {
                   step: "3",
                   title:
                     "Cite Control IDs, Tests, and Exceptions (Section IV)",
-                  desc: "Map each questionnaire row to its corresponding Section IV test table—citing the exact TSC ID (e.g., CC6.1, CC7.2), control activity, and test outcome. Never hide a noted test exception; state the exception plainly alongside management's remediation steps and verification date.",
+                  desc: "Map each questionnaire row to its corresponding Section IV test table, citing the exact TSC ID (e.g. CC6.1, CC7.2), control activity, and test outcome. Never hide a noted test exception; state the exception plainly alongside management's remediation steps and verification date.",
                 },
                 {
                   step: "4",
@@ -675,6 +700,15 @@ export default function Soc2SecurityQuestionnairePage() {
                 DDQ Automation
               </Link>{" "}
               for due diligence workflows beyond standard IT security reviews.
+              If international buyers send an ISO-mapped workbook next to your
+              SOC 2 report, map overlapping Annex A controls using our{" "}
+              <Link
+                href="/resources/iso-27001-supplier-security-questionnaire"
+                className="text-[#28664A] font-medium underline underline-offset-2 hover:text-[#074E34]"
+              >
+                ISO 27001 supplier security questionnaire
+              </Link>{" "}
+              guide.
             </p>
           </section>
 
@@ -766,8 +800,8 @@ export default function Soc2SecurityQuestionnairePage() {
               <p className="text-xs sm:text-sm text-[#566155] leading-relaxed">
                 Procurement analysts inspect Section I (Auditor&apos;s Opinion)
                 and Section IV (Tests of Controls) on day one. Mislabeling a
-                Type I report as Type II—or writing &ldquo;No exceptions&rdquo;
-                when Section IV records a sample failure—immediately flags your
+                Type I report as Type II, or writing &ldquo;No exceptions&rdquo;
+                when Section IV records a sample failure, immediately flags your
                 team as a compliance risk. Instead, provide transparent scope
                 boundaries paired with compensating operational evidence.
               </p>
@@ -835,7 +869,7 @@ export default function Soc2SecurityQuestionnairePage() {
                       <td className="p-3.5 text-sm text-[#566155] border-b border-[#E7E5DE]/60 align-top">
                         State Type I attestation date explicitly, cite active
                         Type II observation window end date, and attach live
-                        operational proof (e.g., pen test summary).
+                        operational proof (e.g. pen test summary).
                       </td>
                       <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
                         Cite the Type II audit period, exact TSC control IDs,
@@ -850,7 +884,7 @@ export default function Soc2SecurityQuestionnairePage() {
               <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
                 <div className="p-4 rounded-lg bg-[#FAF9F6] border border-[#E7E5DE] text-xs text-[#1A1C19] leading-relaxed">
                   <strong className="text-[#074E34] block mb-1.5 font-mono uppercase tracking-wider text-[10px]">
-                    Compensating Language — SOC 2 Type I Only
+                    Compensating Language: SOC 2 Type I Only
                   </strong>
                   &ldquo;We hold an unqualified SOC 2 Type I report as of [Date]
                   covering Security (CC1–CC9) with zero design exceptions
@@ -863,7 +897,7 @@ export default function Soc2SecurityQuestionnairePage() {
                 </div>
                 <div className="p-4 rounded-lg bg-[#FAF9F6] border border-[#E7E5DE] text-xs text-[#1A1C19] leading-relaxed">
                   <strong className="text-[#074E34] block mb-1.5 font-mono uppercase tracking-wider text-[10px]">
-                    Compensating Language — Noted Audit Exception
+                    Compensating Language: Noted Audit Exception
                   </strong>
                   &ldquo;In SOC 2 Type II Section IV (CC6.2, p. 38), 1 of 25
                   sampled employee terminations experienced a 36-hour delay in
@@ -907,7 +941,7 @@ export default function Soc2SecurityQuestionnairePage() {
                   <p className="text-[#1A1C19]">
                     &ldquo;Yes. Production cloud and Git access require SAML SSO
                     with FIDO2/TOTP MFA and quarterly RBAC recertification
-                    (SOC 2 Type II, Section IV, CC6.1, p. 34 — tested with zero
+                    (SOC 2 Type II, Section IV, CC6.1, p. 34; tested with zero
                     exceptions; architecture detailed in Section III, p. 16).&rdquo;
                   </p>
                 </div>
@@ -1017,7 +1051,7 @@ export default function Soc2SecurityQuestionnairePage() {
                 </strong>
                 <span className="text-[#566155] leading-relaxed">
                   Each question is matched to exact Trust Services Criteria IDs,
-                  page numbers, and verbatim paragraphs—while true scope gaps are
+                  page numbers, and verbatim paragraphs, while true scope gaps are
                   explicitly flagged instead of hallucinated.
                 </span>
               </div>

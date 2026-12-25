@@ -15,14 +15,14 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Conveyor vs SafeBase: 2026 Comparison & ROI",
+  title: "Conveyor vs SafeBase: 2027 Comparison & ROI",
   description:
     "Conveyor vs SafeBase compared: see how Trust Center deflection stacks up against AI questionnaire drafting, pricing tiers, and Excel workbooks.",
   alternates: {
     canonical: "/compare/conveyor-vs-safebase",
   },
   openGraph: {
-    title: "Conveyor vs SafeBase: 2026 Comparison & ROI",
+    title: "Conveyor vs SafeBase: 2027 Comparison & ROI",
     description:
       "Conveyor vs SafeBase compared: see how Trust Center deflection stacks up against AI questionnaire drafting, pricing tiers, and Excel workbooks.",
     url: "https://securityreviewready.com/compare/conveyor-vs-safebase",
@@ -59,7 +59,7 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "Conveyor vs SafeBase Comparison: Trust Center vs Questionnaire Automation (2026)",
+  "headline": "Conveyor vs SafeBase Comparison: Trust Center vs Questionnaire Automation (2027)",
   "description":
     "Evaluate Conveyor and SafeBase for B2B SaaS security reviews. Compare trust center capabilities, inbound questionnaire handling, evidence grounding, and pricing.",
   "author": {
@@ -76,7 +76,7 @@ const articleSchema = {
     },
   },
   "datePublished": "2026-11-24",
-  "dateModified": "2026-12-06",
+  "dateModified": "2026-12-26",
 };
 
 const faqSchema = {
@@ -195,7 +195,7 @@ export default function ConveyorVsSafebasePage() {
               <span className="px-2.5 py-0.5 rounded bg-[#EBF3EF] text-[#074E34] font-medium">
                 SaaS Security Tool Comparison
               </span>
-              <span>Updated December 2026</span>
+              <span>Updated December 26, 2026</span>
             </div>
             <h1 className="font-sans text-3xl sm:text-4xl lg:text-[42px] font-semibold tracking-tight text-[#1A1C19] leading-tight mb-4">
               Conveyor vs SafeBase: Which Fits Your Security Review Workflow?
@@ -224,7 +224,7 @@ export default function ConveyorVsSafebasePage() {
             width={1040}
             height={355}
             alt="Flowchart showing what happens when enterprise buyers reject a Conveyor or SafeBase Trust Center link"
-            caption="Figure 1: Trust Center deflection works up to a threshold—custom Excel automation catches the 30-40% that bounce back."
+            caption="Figure 1: Trust Center deflection works up to a threshold, custom Excel automation catches the 30-40% that bounce back."
           />
 
           {/* Comparison Table */}
@@ -265,7 +265,7 @@ export default function ConveyorVsSafebasePage() {
           {/* Deep Dive: SafeBase */}
           <section className="bg-white rounded-xl border border-[#E7E5DE] p-6 sm:p-8 mb-12 shadow-sm space-y-6">
             <h2 className="font-sans text-2xl font-semibold text-[#1A1C19]">
-              SafeBase: When Trust Center Deflection Works (and When It Doesn't)
+              SafeBase: When Trust Center Deflection Works (and When It Doesn&apos;t)
             </h2>
             <p className="text-sm text-[#566155] leading-relaxed">
               SafeBase pioneered the modern Trust Center. By providing prospective enterprise buyers with a self-service portal to review SOC 2 Type II reports, penetration tests, and compliance badges, SaaS teams can deflect 30% to 50% of routine inbound security inquiries.
@@ -343,7 +343,7 @@ export default function ConveyorVsSafebasePage() {
               Why Teams Choose Security Review Ready
             </h2>
             <p className="text-sm text-[#566155] leading-relaxed mb-6">
-              Many high-growth SaaS teams discover that enterprise security reviews don't need a six-figure portal network — they need fast, 100% verified answers in the buyer's exact spreadsheet.
+              Many high-growth SaaS teams discover that enterprise security reviews don&apos;t need a six-figure portal network, they need fast, 100% verified answers in the buyer&apos;s exact spreadsheet.
             </p>
             <div className="space-y-4">
               <div className="bg-white p-5 rounded-lg border border-[#E7E5DE] flex items-start gap-3.5">
@@ -353,7 +353,7 @@ export default function ConveyorVsSafebasePage() {
                     Deterministic Page & Paragraph Citations
                   </h3>
                   <p className="text-xs text-[#566155] leading-relaxed">
-                    Every answer references the exact SOC 2 control (e.g., CC6.1), ISO policy clause, or architecture document page. Your reviewers verify claims in seconds without hunting through PDF binders.
+                    Every answer references the exact SOC 2 control (e.g. CC6.1), ISO policy clause, or architecture document page. Your reviewers verify claims in seconds without hunting through PDF binders.
                   </p>
                 </div>
               </div>
@@ -365,7 +365,7 @@ export default function ConveyorVsSafebasePage() {
                     Native Multi-Tab Excel Formula Retention
                   </h3>
                   <p className="text-xs text-[#566155] leading-relaxed">
-                    We inject answers directly into the buyer's workbook without stripping cross-sheet VLOOKUP formulas, conditional dropdowns, or risk scoring macros.
+                    We inject answers directly into the buyer&apos;s workbook without stripping cross-sheet VLOOKUP formulas, conditional dropdowns, or risk scoring macros.
                   </p>
                 </div>
               </div>
@@ -450,7 +450,7 @@ export default function ConveyorVsSafebasePage() {
                 className="p-4 bg-white border border-[#E7E5DE] rounded-xl hover:border-[#28664A] transition-colors shadow-sm group"
               >
                 <p className="text-sm font-medium text-[#1A1C19] group-hover:text-[#28664A] transition-colors">Security Questionnaire Software Pricing</p>
-                <p className="text-xs text-[#566155]">2026 pricing tiers and ROI across leading platforms</p>
+                <p className="text-xs text-[#566155]">2027 pricing tiers and ROI across leading platforms</p>
               </Link>
             </div>
           </section>

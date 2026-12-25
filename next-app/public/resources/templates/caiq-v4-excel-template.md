@@ -1,15 +1,15 @@
 ---
 title: "CAIQ v4 Excel Template: 261 Controls & Answers"
 url: https://securityreviewready.com/resources/templates/caiq-v4-excel-template
-description: "Get the complete CAIQ v4 Excel template structure across all 261 CCM 4.0 controls and 17 domains—plus automated SOC 2 population in 24 hours."
+description: "Get the complete CAIQ v4 Excel template structure across all 261 CCM 4.0 controls and 17 domains, plus automated SOC 2 population in 24 hours."
 ---
 
-Cloud Security Alliance (CSA)Updated December 2026
+Cloud Security Alliance (CSA)Updated December 26, 2026
 # CAIQ v4 Excel Template: 261 Controls, Domains & Sample Answers
 
 The CAIQ v4 Excel template (Consensus Assessments Initiative Questionnaire v4.0.3) standardizes 261 cloud security questions mapped across 17 Cloud Controls Matrix (CCM v4.0) domains. Enterprise procurement and CSA STAR Level 1 submissions require exact workbook tabs containing control IDs, Yes/No/NA dropdowns, Shared Security Responsibility Model (SSRM) ownership, and implementation proof.
 
-Filling all 261 rows by hand routinely takes 15–30 engineering hours—and breaking workbook validation dropdowns or misclassifying AWS/GCP datacenter carve-outs as "N/A" triggers automatic procurement delays. Below is the complete 17-domain control breakdown, a 20-row sample spreadsheet preview with SOC 2-backed model wording, and how to auto-populate the full workbook in under 24 hours.
+Filling all 261 rows by hand routinely takes 15–30 engineering hours, and breaking workbook validation dropdowns or misclassifying AWS/GCP datacenter carve-outs as "N/A" triggers automatic procurement delays. Below is the complete 17-domain control breakdown, a 20-row sample spreadsheet preview with SOC 2-backed model wording, and how to auto-populate the full workbook in under 24 hours.
 BySecurity Review Ready TeamFigure 1: Preserving CSA CAIQ v4 multi-tab dropdown validations and column structure on export.
 ## Complete CAIQ v4 Excel Structure (17 CCM v4.0 Domains = 261 Controls)
 
@@ -49,8 +49,8 @@ Enterprise buyers reject one-word "Yes" entries inside a CAIQ spreadsheet. Below
 | CCC-03.1 | Change Control | Do production deployments enforce segregation of duties between code authors and approvers? | SaaS Provider | Yes. GitHub branch protection blocks self-approval; deployment pipelines require independent engineering approval prior to production release (SOC 2 CC8.1). |
 | CEK-03.1 | Cryptography | Is sensitive customer data encrypted at rest using industry-standard cryptographic algorithms? | SaaS Provider (AWS KMS) | Yes. All customer databases, S3 buckets, and snapshots are encrypted at rest with AES-256 via AWS KMS with annual key rotation (SOC 2 CC6.7, p. 48). |
 | CEK-05.1 | Cryptography | Are connections transmitting customer credentials and session data protected with modern TLS? | SaaS Provider | Yes. Public endpoints enforce TLS 1.2+ (TLS 1.3 preferred) with HSTS and automated certificate management; legacy TLS 1.0/1.1 ciphers are disabled. |
-| DCS-01.1 | Datacenter Security | Are physical datacenters protected by multi-factor badge controls, video surveillance, and visitor escorts? | Inherited (Cloud Provider) | Yes — inherited via AWS/GCP IaaS (carve-out documented in SOC 2 Section III). Cloud datacenters hold SOC 2 Type II and ISO 27001 physical certifications. |
-| DCS-09.1 | Datacenter Security | Are environmental protections (fire suppression, redundant UPS, HVAC) inspected regularly? | Inherited (Cloud Provider) | Yes — fully delegated to AWS under the Cloud Shared Responsibility Model and verified annually via AWS Artifact SOC 2 Type II inspection. |
+| DCS-01.1 | Datacenter Security | Are physical datacenters protected by multi-factor badge controls, video surveillance, and visitor escorts? | Inherited (Cloud Provider) | Yes: inherited via AWS/GCP IaaS (carve-out documented in SOC 2 Section III). Cloud datacenters hold SOC 2 Type II and ISO 27001 physical certifications. |
+| DCS-09.1 | Datacenter Security | Are environmental protections (fire suppression, redundant UPS, HVAC) inspected regularly? | Inherited (Cloud Provider) | Yes: fully delegated to AWS under the Cloud Shared Responsibility Model and verified annually via AWS Artifact SOC 2 Type II inspection. |
 | DSP-05.1 | Data Security & Privacy | Does a formal data retention and cryptographic erasure procedure cover customer offboarding? | SaaS Provider | Yes. Upon contract termination or written deletion request, customer tenant data is purged within 30 days and backups age out cryptographically within 35 days. |
 | DSP-17.1 | Data Security & Privacy | Are strict logical isolation mechanisms enforced between different customer tenants? | SaaS Provider | Yes. Every query enforces mandatory tenant_id scoping with row-level isolation and separate KMS encryption contexts where configured (SOC 2 CC6.1). |
 | GRC-02.1 | Governance & Risk | Is a formal enterprise risk assessment performed at least annually and signed off by executive leadership? | SaaS Provider | Yes. Annual threat and vendor risk assessment completed Q4 with tracked remediation milestones reviewed by CTO and Compliance Lead (SOC 2 CC3.2). |
@@ -71,11 +71,11 @@ SaaS teams hosted on AWS, GCP, or Azure routinely answer "N/A" across all 14 Dat
 
 ### 2. Overwriting Locked Dropdown Validations & Summary Macros
 
-Enterprise procurement modifications of the CAIQ v4 workbook often include hidden COUNTIF summary tabs and strict Data Validation lists (Yes | No | Partial | Not Applicable). Writing narrative text directly into a dropdown column—or pasting with naive AI browser tools—breaks validation rules and stalls buyer intake. Always separate the status dropdown value from the adjacent implementation explanation column.
+Enterprise procurement modifications of the CAIQ v4 workbook often include hidden COUNTIF summary tabs and strict Data Validation lists (Yes | No | Partial | Not Applicable). Writing narrative text directly into a dropdown column, or pasting with naive AI browser tools, breaks validation rules and stalls buyer intake. Always separate the status dropdown value from the adjacent implementation explanation column.
 
 ### 3. Missing the 40% Overlap with SOC 2 & Startup Pre-Audit Docs
 
-Roughly 35–40% of CAIQ v4 rows map directly to repeatable AICPA SOC 2 Trust Services Criteria paragraphs across IAM, CEK, LOG, and CCC. Even seed and Series A startups without a completed SOC 2 Type II report can clear enterprise CAIQ reviews accurately by grounding responses in live InfoSec policies, AWS Terraform specs, and external pen test summaries—see our startup security questionnaire guide and SaaS cloud security walkthrough.
+Roughly 35–40% of CAIQ v4 rows map directly to repeatable AICPA SOC 2 Trust Services Criteria paragraphs across IAM, CEK, LOG, and CCC. Even seed and Series A startups without a completed SOC 2 Type II report can clear enterprise CAIQ reviews accurately by grounding responses in live InfoSec policies, AWS Terraform specs, and external pen test summaries, see our startup security questionnaire guide and SaaS cloud security walkthrough.
 
 ## How to Auto-Fill All 261 CAIQ v4 Controls in Under 24 Hours
 

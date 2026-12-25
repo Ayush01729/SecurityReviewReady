@@ -54,7 +54,7 @@ const articleSchema = {
   description:
     "Master any vendor risk questionnaire (VRQ). Covers the 6 core assessment pillars, SIG/CAIQ alignment, risk scoring, and 24-hour AI automation.",
   datePublished: "2026-11-01T00:00:00Z",
-  dateModified: "2026-12-06T00:00:00Z",
+  dateModified: "2026-12-26T00:00:00Z",
   author: { "@type": "Person", name: "Security Review Ready Team" },
   publisher: {
     "@type": "Organization",
@@ -177,7 +177,7 @@ const ESCALATION_QUESTIONS = [
     whyItEscalates:
       "If a vendor uses consumer API tiers or ambiguous sub-processor clauses, enterprise legal teams treat it as intellectual property leakage and pause procurement.",
     howToAnswer:
-      "State the exact inference architecture, confirm zero-data-retention (ZDR) enterprise API agreements, cite your Data Processing Addendum (DPA) AI annex, and specify hosting regions (e.g., AWS us-east-1 or eu-central-1).",
+      "State the exact inference architecture, confirm zero-data-retention (ZDR) enterprise API agreements, cite your Data Processing Addendum (DPA) AI annex, and specify hosting regions (e.g. AWS us-east-1 or eu-central-1).",
   },
   {
     title: "2. Customer-Managed Encryption Keys (CMEK / BYOK) & Tenant Isolation",
@@ -193,9 +193,9 @@ const ESCALATION_QUESTIONS = [
     trigger:
       "What is your remediation SLA for CVSS 9.0–10.0 vulnerabilities, and are any High or Critical findings from your latest pen test still open?",
     whyItEscalates:
-      "Any unpatched critical finding older than 15 days—or refusing to share an executive attestation letter—triggers immediate CISO risk sign-off requirements.",
+      "Any unpatched critical finding older than 15 days, or refusing to share an executive attestation letter, triggers immediate CISO risk sign-off requirements.",
     howToAnswer:
-      "Provide your documented Vulnerability Management Policy SLAs (e.g., Critical <= 7 days, High <= 30 days) alongside a dated penetration test attestation confirming all Critical/High issues are remediated and retested.",
+      "Provide your documented Vulnerability Management Policy SLAs (e.g. Critical <= 7 days, High <= 30 days) alongside a dated penetration test attestation confirming all Critical/High issues are remediated and retested.",
   },
   {
     title: "4. 24-Hour 'Suspected' vs. 'Confirmed' Breach Notification",
@@ -231,7 +231,7 @@ const SAMPLE_QA = [
   {
     q: "What is your guaranteed Recovery Time Objective (RTO) and Recovery Point Objective (RPO), and how often are backups tested?",
     a: "Production workloads maintain a 4-hour RTO and 1-hour RPO using continuous write-ahead log shipping and encrypted cross-region snapshots. Automated database restore verification runs weekly, and full disaster recovery failover tabletop exercises are executed and documented annually.",
-    citation: "Business Continuity & Disaster Recovery Plan v2.1 (§5.1); 2026 DR Test Summary Report (p. 3)",
+    citation: "Business Continuity & Disaster Recovery Plan v2.1 (§5.1); 2027 DR Test Summary Report (p. 3)",
   },
   {
     q: "What is your notification timeline if a security incident affects customer data?",
@@ -277,13 +277,13 @@ export default function VendorRiskQuestionnairePage() {
           <header className="border-b border-[#E7E5DE] pb-10 mb-10">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EBF3EF] border border-[#C2DDD0] text-[#074E34] text-xs font-mono font-medium mb-4">
               <FileText className="w-3.5 h-3.5" />
-              Complete Guide · By Security Review Ready Team · Updated December 2026
+              Complete Guide · By Security Review Ready Team · Updated December 26, 2026
             </div>
             <h1 className="font-sans text-3xl sm:text-4xl font-semibold text-[#1A1C19] mb-4 leading-tight">
               Vendor Risk Questionnaires (VRQ): Complete Guide to Inbound Vendor Assessments
             </h1>
             <p className="text-[#566155] text-base sm:text-lg max-w-3xl leading-relaxed mb-4">
-              A vendor risk questionnaire (VRQ) evaluates a supplier across 6 core control pillars—Data Encryption, Access Control, Incident Response, Sub-processor Governance, Disaster Recovery (RTO/RPO), and Compliance Certifications (SOC 2 / ISO 27001)—before enterprise procurement grants production data access.
+              A vendor risk questionnaire (VRQ) evaluates a supplier across 6 core control pillars, Data Encryption, Access Control, Incident Response, Sub-processor Governance, Disaster Recovery (RTO/RPO), and Compliance Certifications (SOC 2 / ISO 27001), before enterprise procurement grants production data access.
             </p>
             <p className="text-[#566155] text-base sm:text-lg max-w-3xl leading-relaxed">
               Answering a 200-question VRQ manually takes 15–40 engineering hours across scattered policy docs. Using grounded Retrieval-Augmented Generation (RAG) to link answers directly to verified audit paragraphs cuts completion to under 24 hours with zero hallucination risk.
@@ -307,7 +307,7 @@ export default function VendorRiskQuestionnairePage() {
               <Link href="/resources/third-party-risk-assessment-questionnaire" className="text-[#28664A] font-medium hover:underline">
                 third-party risk assessment questionnaire
               </Link>
-              , virtually every control check maps back to six foundational domains. Procurement and Third-Party Risk Management (TPRM) analysts score each domain independently—meaning a strong SOC 2 report does not compensate for vague incident notification commitments or untested disaster recovery SLAs.
+, virtually every control check maps back to six foundational domains. Procurement and Third-Party Risk Management (TPRM) analysts score each domain independently, meaning a strong SOC 2 report does not compensate for vague incident notification commitments or untested disaster recovery SLAs.
             </p>
 
             <div className="grid sm:grid-cols-2 gap-4 mb-8">
@@ -368,7 +368,7 @@ export default function VendorRiskQuestionnairePage() {
               VRQ vs. DDQ vs. VSA: Distinguishing Terminology in Enterprise Procurement RFPs
             </h2>
             <p className="text-sm sm:text-base text-[#566155] leading-relaxed mb-6">
-              Enterprise buyers rarely use consistent naming across procurement portals, legal redlines, and InfoSec intake forms. Knowing whether an inbound request is a VRQ, a DDQ, or a VSA prevents your engineering team from answering financial governance prompts with infrastructure diagrams—or missing technical control evidence on a deep security audit.
+              Enterprise buyers rarely use consistent naming across procurement portals, legal redlines, and InfoSec intake forms. Knowing whether an inbound request is a VRQ, a DDQ, or a VSA prevents your engineering team from answering financial governance prompts with infrastructure diagrams, or missing technical control evidence on a deep security audit.
             </p>
 
             <div className="grid md:grid-cols-3 gap-4 mb-6">
@@ -437,9 +437,9 @@ export default function VendorRiskQuestionnairePage() {
               Before issuing a VRQ, buyers run an inherent risk triage based on data sensitivity, system integration depth, and operational criticality. Vendors storing regulated PII, PHI, payment data, or connecting directly to production identity providers are automatically classified as <strong>Critical (Tier 1)</strong> or <strong>High (Tier 2)</strong>, triggering full 200+ question SIG/custom assessments plus mandatory evidence uploads.
             </p>
             <p className="text-sm sm:text-base text-[#566155] leading-relaxed">
-              Once your completed VRQ is returned, the buyer calculates <strong>residual risk</strong> by weighting unanswered controls, missing artifacts, and contractual exceptions—often pairing questionnaire findings with outside-in cyber telemetry as detailed in our{" "}
+              Once your completed VRQ is returned, the buyer calculates <strong>residual risk</strong> by weighting unanswered controls, missing artifacts, and contractual exceptions, often pairing questionnaire findings with outside-in cyber telemetry as detailed in our{" "}
               <Link href="/compare/panorays-vs-riskiq" className="text-[#074E34] underline underline-offset-2 font-medium hover:text-[#28664A]">Panorays vs RiskIQ external attack surface vs TPRM</Link>{" "}
-              comparison. Even a single missing penetration test summary or ambiguous encryption response lowers the residual score below the procurement threshold—halting contract signature until a follow-up remediation call is scheduled.
+              comparison. Even a single missing penetration test summary or ambiguous encryption response lowers the residual score below the procurement threshold, halting contract signature until a follow-up remediation call is scheduled.
             </p>
           </section>
 
@@ -524,7 +524,7 @@ export default function VendorRiskQuestionnairePage() {
               Multi-Client VRQ Scaling for vCISOs and Security Consultancies
             </h2>
             <p className="text-sm sm:text-base text-[#566155] leading-relaxed mb-4">
-              For a single B2B SaaS startup, an inbound VRQ is a quarterly distraction. For a vCISO managing 15–30 portfolio clients, simultaneous customer questionnaires become a margin bottleneck. Every client operates a slightly different stack—Client A runs AWS with Okta and a SOC 2 Type II report; Client B runs GCP with Entra ID and an ISO 27001:2022 certificate—so copy-pasting answers across shared spreadsheets introduces severe cross-client accuracy risk.
+              For a single B2B SaaS startup, an inbound VRQ is a quarterly distraction. For a vCISO managing 15–30 portfolio clients, simultaneous customer questionnaires become a margin bottleneck. Every client operates a slightly different stack, Client A runs AWS with Okta and a SOC 2 Type II report; Client B runs GCP with Entra ID and an ISO 27001:2022 certificate, so copy-pasting answers across shared spreadsheets introduces severe cross-client accuracy risk.
             </p>
             <p className="text-sm sm:text-base text-[#566155] leading-relaxed mb-4">
               Scaling a{" "}
@@ -554,7 +554,7 @@ export default function VendorRiskQuestionnairePage() {
               <Link href="/security" className="text-[#28664A] font-medium hover:underline">
                 zero-data-retention security architecture
               </Link>
-              , or explore related guides below.
+, or explore related guides below.
             </p>
             <div className="flex flex-wrap gap-4 pt-2">
               <Link

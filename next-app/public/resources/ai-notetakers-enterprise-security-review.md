@@ -1,10 +1,10 @@
 ---
-title: "AI Notetaker Security Reviews: Pass Guide [2026]"
+title: "AI Notetaker Security Reviews: Pass Guide [2027]"
 url: https://securityreviewready.com/resources/ai-notetakers-enterprise-security-review
 description: "Learn how AI notetakers handle enterprise security review questionnaires. Get model answers for zero training, audio encryption, consent, and SOC 2."
 ---
 
-Specialized Vertical Guide · Updated December 2026
+Specialized Vertical Guide · Updated December 26, 2026
 # How Do AI Notetakers Handle Enterprise Security Review Questionnaires?
 
 AI notetakers handle enterprise security review questionnaires by proving three non-negotiable controls: contractual Zero Model Training guarantees (barring public LLMs from learning on audio or transcripts), SOC 2 Type II attestation covering Confidentiality, and granular participant consent + automated audio purging rules.
@@ -56,7 +56,7 @@ Verifier Artifacts: OAuth Scope Justification Matrix, Google CASA Tier 2/3 Asses
 An AI notetaker rarely processes media in a single cloud region; bot workers, ASR models, and summarization LLMs often span multiple vendors.
 
 - Publish a granular subprocessor register distinguishing bot infrastructure providers (such as Recall.ai or self-hosted headless Chromium clusters), ASR engines, LLM inference hosts, and cloud storage.
-- Guarantee regional pinning (US-only or EU-only processing) end-to-end—ensuring an EU-pinned customer transcript is not routed to a US-East LLM endpoint.
+- Guarantee regional pinning (US-only or EU-only processing) end-to-end, ensuring an EU-pinned customer transcript is not routed to a US-East LLM endpoint.
 - Provide 30-day advance webhook or email notice before adding new AI subprocessors, plus formal GDPR Standard Contractual Clauses (SCCs) and HIPAA Business Associate Agreements (BAAs).
 Verifier Artifacts: Subprocessor Register, EU/US Data Flow Diagram, Executed HIPAA BAA & GDPR SCCs
 ## Three Edge Cases That Stall Enterprise AI Notetaker Deals
@@ -65,7 +65,7 @@ Even teams with a clean SOC 2 Type II report lose late-stage procurement cycles 
 
 ### 1. Private Equity, Venture & M&A Call Scrutiny (Zero-Audio RAM-Only Mode)
 
-Private equity funds, investment banks, and corporate M&A teams discuss material non-public information (MNPI), acquisition valuations, and executive restructurings on Zoom and Teams. Their CISOs routinely veto any vendor that writes raw WAV, MP3, or MP4 recordings to S3 or GCS—even encrypted with AES-256—because subpoenaed or breached audio files create catastrophic regulatory and reputational exposure.
+Private equity funds, investment banks, and corporate M&A teams discuss material non-public information (MNPI), acquisition valuations, and executive restructurings on Zoom and Teams. Their CISOs routinely veto any vendor that writes raw WAV, MP3, or MP4 recordings to S3 or GCS, even encrypted with AES-256, because subpoenaed or breached audio files create catastrophic regulatory and reputational exposure.
 
 How to pass: Offer a documented transcribe-and-discard RAM-only zero-audio storage mode. Incoming WebRTC or media-bot PCM chunks remain strictly in volatile worker memory, stream over TLS 1.3 to ASR and LLM endpoints covered by executed Whisper, Deepgram, or Anthropic ZDR DPAs, and zero out memory buffers the millisecond the structured summary is returned.
 
@@ -77,13 +77,13 @@ How to pass: Enforce host-only auto-join so bots never connect before an authent
 
 ### 3. Calendar Metadata Leakage via Over-Scoped OAuth Tokens
 
-Most AI notetakers sync Google Calendar or Microsoft Graph to discover upcoming meetings. Security architects immediately ask what happens to the 80% of calendar events a bot does not record—such as confidential HR terminations, board strategy sessions, or legal counsel syncs whose titles, descriptions, and external attendee emails contain sensitive intelligence.
+Most AI notetakers sync Google Calendar or Microsoft Graph to discover upcoming meetings. Security architects immediately ask what happens to the 80% of calendar events a bot does not record, such as confidential HR terminations, board strategy sessions, or legal counsel syncs whose titles, descriptions, and external attendee emails contain sensitive intelligence.
 
 How to pass: Bind OAuth to narrow read-only event scopes (calendar.events.readonly), filter out events flagged private, and evaluate join-rule matching ephemerally so unrecorded meeting titles, body text, and guest emails are never written to persistent tables.
 
 ## 10-Row AI Notetaker Security Questionnaire Answer Matrix
 
-Enterprise procurement teams typically merge CSA CAIQ, SIG Lite, and custom AI governance tabs into a 150-to-300 row workbook. Use the verified mappings below—paired with your internal security architecture documentation—to eliminate vague answers that trigger follow-up audit calls.
+Enterprise procurement teams typically merge CSA CAIQ, SIG Lite, and custom AI governance tabs into a 150-to-300 row workbook. Use the verified mappings below, paired with your internal security architecture documentation, to eliminate vague answers that trigger follow-up audit calls.
 
 | AI-Notetaker Buyer Question | Required Evidence Docs | Audit-Proof Sample Answer |
 | --- | --- | --- |
@@ -92,7 +92,7 @@ Enterprise procurement teams typically merge CSA CAIQ, SIG Lite, and custom AI g
 | 3. Can our organization disable persistent audio/video storage and run in transcript-only mode? | Admin Console Retention Spec, Ephemeral Audio Processing Architecture Diagram | Yes. Enterprise workspaces can enable RAM-only transcribe-and-discard mode. Audio chunks are streamed over TLS 1.3 into volatile worker memory for transcription and purged immediately without ever touching object storage. |
 | 4. How are meeting streams and stored transcripts encrypted in transit and at rest? | Infrastructure Security Policy §4.1, SOC 2 Section IV Controls CC6.6 & CC6.7 | All media ingestion and API traffic enforce TLS 1.3 with AES-GCM cipher suites. Stored audio, transcripts, and vector embeddings are encrypted at rest with AES-256 via tenant-isolated AWS KMS keys, with optional BYOK. |
 | 5. What automated data retention and hard-deletion controls are available to workspace admins? | Data Retention & Destruction Policy §2.1, Deletion Propagation Runbook | Admins configure automated TTL expiration (7, 30, 90, or 365 days, or immediate audio purge). Deleting a meeting triggers synchronous cascading hard-deletes across PostgreSQL, S3 media buckets, search indices, and backups within 30 days. |
-| 6. How does your meeting bot satisfy two-party consent wiretapping laws (e.g., California CIPA) and EU Works Councils? | Consent & Notification Spec, Host-Only Auto-Join Policy | Bots only join calls hosted by an authenticated internal employee, emit an audible entry chime plus a persistent chat consent banner with a one-click opt-out link, and support instant host pause or bot ejection with partial-file purge. |
+| 6. How does your meeting bot satisfy two-party consent wiretapping laws (e.g. California CIPA) and EU Works Councils? | Consent & Notification Spec, Host-Only Auto-Join Policy | Bots only join calls hosted by an authenticated internal employee, emit an audible entry chime plus a persistent chat consent banner with a one-click opt-out link, and support instant host pause or bot ejection with partial-file purge. |
 | 7. Which OAuth scopes do you request for Google/Microsoft calendars, and do you store unrecorded meeting metadata? | OAuth Scope Matrix, Google CASA Assessment Report | We request read-only calendar event scopes (calendar.events.readonly / Calendars.Read) solely to check join rules. Events excluded by host rules or marked private are evaluated in memory and discarded without persisting titles or attendees. |
 | 8. Do you automatically detect and redact spoken PII, PCI card data, or credentials from transcripts? | DLP & PII Redaction Engine Spec, Regex/NER Pattern Library | Yes. Before transcripts are persisted or indexed, our inline DLP pipeline masks payment card numbers (PAN/CVV), SSNs, bank routing numbers, and API keys using deterministic regex and NER classifiers. |
 | 9. Do you hold an active SOC 2 Type II report covering Confidentiality and conduct annual penetration tests? | SOC 2 Type II Bridge Letter & Report (Security + Confidentiality), Latest CREST/OSCP Pen Test Summary | Yes. We maintain an unqualified SOC 2 Type II attestation covering Security and Confidentiality Trust Services Criteria, alongside annual third-party grey-box web, API, and media-worker penetration tests with critical findings remediated within 7 days. |
@@ -100,7 +100,7 @@ Enterprise procurement teams typically merge CSA CAIQ, SIG Lite, and custom AI g
 Figure 2: Citing API zero-retention addenda and SOC 2 Confidentiality clauses automatically during a buyer audit.
 ## Automate Your Next 200-Row Enterprise Review in Under 24 Hours
 
-Every time an enterprise buyer sends a custom Excel security workbook, solutions engineers and founders lose 15 to 25 hours digging through ZDR addenda, SOC 2 Type II PDFs, and OAuth architecture notes to verify exact clause numbers. Security Review Ready ingests your SOC 2 report, subprocessor register, Terms of Service, and data-flow policies to draft audit-proof, page-cited answers directly inside the buyer's spreadsheet—while flagging missing controls before the CISO ever sees them.
+Every time an enterprise buyer sends a custom Excel security workbook, solutions engineers and founders lose 15 to 25 hours digging through ZDR addenda, SOC 2 Type II PDFs, and OAuth architecture notes to verify exact clause numbers. Security Review Ready ingests your SOC 2 report, subprocessor register, Terms of Service, and data-flow policies to draft audit-proof, page-cited answers directly inside the buyer's spreadsheet, while flagging missing controls before the CISO ever sees them.
 Read the AI Governance Questionnaire Guide Map SOC 2 Controls to Buyer Questions Explore AI Agents for Questionnaires Read DDQ Automation Guide
 ## Frequently Asked Questions
 

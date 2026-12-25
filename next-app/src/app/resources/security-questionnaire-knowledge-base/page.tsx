@@ -19,14 +19,14 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Security Questionnaire Knowledge Base Guide [2026]",
+  title: "Security Questionnaire Knowledge Base Guide [2027]",
   description:
     "Build a security questionnaire knowledge base that never goes stale. Structure SOC 2 reports, policies, and past answers for fast citation.",
   alternates: {
     canonical: "/resources/security-questionnaire-knowledge-base",
   },
   openGraph: {
-    title: "Security Questionnaire Knowledge Base Guide [2026]",
+    title: "Security Questionnaire Knowledge Base Guide [2027]",
     description:
       "Build a security questionnaire knowledge base that never goes stale. Structure SOC 2 reports, policies, and past answers for fast citation.",
     url: "https://securityreviewready.com/resources/security-questionnaire-knowledge-base",
@@ -58,7 +58,7 @@ const articleSchema = {
   description:
     "Build a security questionnaire knowledge base that never goes stale. Structure SOC 2 reports, policies, and past answers for fast citation.",
   datePublished: "2026-11-27T00:00:00Z",
-  dateModified: "2026-12-06T00:00:00Z",
+  dateModified: "2026-12-26T00:00:00Z",
   author: { "@type": "Person", name: "Security Review Ready Team" },
   publisher: {
     "@type": "Organization",
@@ -112,25 +112,25 @@ const taxonomyRows = [
     layer: "Layer 1: Independent Audit Attestations",
     examples: "SOC 2 Type II report, ISO/IEC 27001:2022 certificate, HIPAA attestation, annual third-party penetration test executive summary",
     cadence: "Annual (or upon surveillance audit / retest completion)",
-    priority: "Priority 1 (Highest) — Overrides internal drafts and historical answers on control status and observation windows",
+    priority: "Priority 1 (Highest): Overrides internal drafts and historical answers on control status and observation windows",
   },
   {
     layer: "Layer 2: Approved Governance Policies",
     examples: "Information Security Policy, Access Control Policy, Incident Response Plan, Business Continuity & DR Plan, Vulnerability Management SOP",
     cadence: "Annual formal sign-off plus event-driven sync on control changes",
-    priority: "Priority 2 — Primary source for SLA timelines, governance ownership, and procedural mandates",
+    priority: "Priority 2: Primary source for SLA timelines, governance ownership, and procedural mandates",
   },
   {
     layer: "Layer 3: Technical Architecture & Sub-Processors",
     examples: "Cloud data-flow diagrams, KMS/HSM encryption specs, multi-tenant isolation docs, production sub-processor registry, DPA schedules",
     cadence: "Continuous / quarterly engineering sync or upon vendor onboarding",
-    priority: "Priority 3 — Authoritative for data residency, cipher suites, retention periods, and third-party hosting",
+    priority: "Priority 3: Authoritative for data residency, cipher suites, retention periods, and third-party hosting",
   },
   {
     layer: "Layer 4: Approved Historical Answers",
     examples: "Legal-cleared responses to bespoke enterprise questions, SIG/CAIQ edge-case clarifications, customer-specific exception notes",
     cadence: "90-day expiry review or immediate invalidation if Layers 1–3 change",
-    priority: "Priority 4 (Fallback) — Used only when phrasing nuance is needed alongside a parent citation from Layers 1–3",
+    priority: "Priority 4 (Fallback): Used only when phrasing nuance is needed alongside a parent citation from Layers 1–3",
   },
 ];
 
@@ -150,7 +150,7 @@ const playbookPhases = [
     title: "Structure Citation Indexing & Sync Hooks",
     owner: "GRC Engineer + DevSecOps",
     steps: [
-      "Replace standalone Q&A pairs with document-first indexing that preserves PDF page numbers, section headings, and control IDs (e.g., CC6.1, A.8.24).",
+      "Replace standalone Q&A pairs with document-first indexing that preserves PDF page numbers, section headings, and control IDs (e.g. CC6.1, A.8.24).",
       "Connect automated policy-change triggers to your GRC platform or Git-backed policy repo so merged PRs and new audit PDFs trigger automatic re-indexing.",
       "Run a shadow benchmark against three past buyer spreadsheets (SIG Lite, CAIQ, custom Excel) to verify citation precision and flag coverage gaps.",
     ],
@@ -204,15 +204,15 @@ export default function SecurityQuestionnaireKnowledgeBasePage() {
           <div className="border-b border-[#E7E5DE] pb-10 mb-12">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EBF3EF] border border-[#C2DDD0] text-[#074E34] text-xs font-mono font-medium mb-4">
               <Database className="w-3.5 h-3.5" />
-              Information Architecture · Updated December 2026
+              Information Architecture · Updated December 26, 2026
             </div>
             <h1 className="font-sans text-3xl sm:text-4xl font-semibold text-[#1A1C19] mb-4 leading-tight">
               How to Build a Security Questionnaire Knowledge Base That Scales
             </h1>
             <p className="text-[#566155] text-base sm:text-lg max-w-3xl leading-relaxed mb-4">
               A security questionnaire knowledge base is a centralized repository of audited
-              compliance evidence—SOC 2 Type II reports, ISO 27001 certificates, security policies,
-              architecture specs, and pre-approved answers—indexed so teams can populate customer
+              compliance evidence, SOC 2 Type II reports, ISO 27001 certificates, security policies,
+              architecture specs, and pre-approved answers, indexed so teams can populate customer
               reviews consistently without manual searching.
             </p>
             <p className="text-[#566155] text-base sm:text-lg max-w-3xl leading-relaxed">
@@ -249,7 +249,7 @@ export default function SecurityQuestionnaireKnowledgeBasePage() {
               Which tools are best for centralizing a security questionnaire knowledge base across teams?
             </h2>
             <p className="text-[#1A1C19] text-sm sm:text-base leading-relaxed bg-[#FAF9F6] border border-[#C2DDD0]/70 rounded-lg p-4">
-              Document-first citation platforms like Security Review Ready centralize living PDFs—SOC 2 Type II reports, AWS architecture specs, pen test letters, and InfoSec policies—so sales, engineering, and vCISO teams share one automatically synchronized source of truth instead of stale Q&amp;A spreadsheets. Teams that also maintain commercial RFP boilerplate often pair document-first cybersecurity indexing with dedicated proposal tools like Loopio or Conveyor.
+              Document-first citation platforms like Security Review Ready centralize living PDFs, SOC 2 Type II reports, AWS architecture specs, pen test letters, and InfoSec policies, so sales, engineering, and vCISO teams share one automatically synchronized source of truth instead of stale Q&amp;A spreadsheets. Teams that also maintain commercial RFP boilerplate often pair document-first cybersecurity indexing with dedicated proposal tools like Loopio or Conveyor.
             </p>
           </section>
 
@@ -278,7 +278,7 @@ export default function SecurityQuestionnaireKnowledgeBasePage() {
               >
                 comparison of legacy RFP libraries vs. document-first engines
               </Link>
-              , flat Q&amp;A databases introduce four structural failure modes during security
+, flat Q&amp;A databases introduce four structural failure modes during security
               reviews:
             </p>
 
@@ -337,8 +337,8 @@ export default function SecurityQuestionnaireKnowledgeBasePage() {
             </h2>
             <p className="text-[#566155] text-sm sm:text-base leading-relaxed mb-6">
               To eliminate contradictory claims, organize your security questionnaire knowledge base
-              into four explicit authority layers. When two artifacts touch the same control—for
-              example, an older spreadsheet answer versus a newly issued SOC 2 Type II report—higher
+              into four explicit authority layers. When two artifacts touch the same control, for
+              example, an older spreadsheet answer versus a newly issued SOC 2 Type II report, higher
               layers strictly override lower layers during retrieval and citation ranking.
             </p>
 
@@ -446,7 +446,7 @@ export default function SecurityQuestionnaireKnowledgeBasePage() {
             <p className="text-[#566155] text-sm sm:text-base leading-relaxed mb-6">
               Document-first architectures replace manual row hunting with automated policy-change
               sync. When you upload the renewed audit PDF or merge an updated Markdown policy, the
-              pipeline executes four deterministic steps—which also power the retrieval workflows
+              pipeline executes four deterministic steps, which also power the retrieval workflows
               explained in our guide on{" "}
               <Link
                 href="/resources/ai-agents-for-security-questionnaires"
@@ -465,7 +465,7 @@ export default function SecurityQuestionnaireKnowledgeBasePage() {
                     Version Supersession &amp; Observation Window Quarantine
                   </h3>
                   <p className="text-xs text-[#566155] leading-relaxed mt-1">
-                    Uploading the 2026 SOC 2 Type II artifact automatically archives the 2025
+                    Uploading the 2027 SOC 2 Type II artifact automatically archives the 2025
                     report out of active retrieval while preserving historical snapshots for prior
                     customer audits. Active citations immediately reference the new report period and
                     CPA firm attestation date.
@@ -479,9 +479,9 @@ export default function SecurityQuestionnaireKnowledgeBasePage() {
                     Section-Level Diffing &amp; Control Re-Indexing
                   </h3>
                   <p className="text-xs text-[#566155] leading-relaxed mt-1">
-                    Only modified sections—such as an updated RPO/RTO target in the Business
+                    Only modified sections, such as an updated RPO/RTO target in the Business
                     Continuity Plan or a new AWS region in Section III of your SOC 2 system
-                    description—are re-chunked and re-indexed with updated page anchors.
+                    description, are re-chunked and re-indexed with updated page anchors.
                   </p>
                 </div>
               </div>
@@ -524,7 +524,7 @@ export default function SecurityQuestionnaireKnowledgeBasePage() {
               and questionnaire histories into a single shared semantic index and relying on a prompt
               filter to separate them. Under pressure, cross-tenant vector retrieval can bleed
               Client A&apos;s sub-processor name, IAM tooling, or audit exception into Client
-              B&apos;s vendor security spreadsheet—an immediate NDA and confidentiality breach.
+              B&apos;s vendor security spreadsheet, an immediate NDA and confidentiality breach.
             </p>
             <p className="text-[#566155] text-sm sm:text-base leading-relaxed mb-6">
               Production multi-client knowledge bases enforce hard isolation boundaries at both the
@@ -561,7 +561,7 @@ export default function SecurityQuestionnaireKnowledgeBasePage() {
                 </h3>
                 <p className="text-xs text-[#566155] leading-relaxed">
                   Client SOC 2 PDFs and pen test findings are processed strictly at inference time
-                  with zero-retention model endpoints—never fine-tuned into shared weights.
+                  with zero-retention model endpoints, never fine-tuned into shared weights.
                 </p>
               </div>
               <div className="bg-white border border-[#E7E5DE] rounded-xl p-5 shadow-sm">

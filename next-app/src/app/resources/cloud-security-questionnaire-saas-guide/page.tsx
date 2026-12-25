@@ -20,14 +20,14 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Cloud Security Questionnaire: SaaS Guide [2026]",
+  title: "Cloud Security Questionnaire: SaaS Guide [2027]",
   description:
     "Pass any cloud security questionnaire fast. Covers AWS/GCP multi-tenancy, KMS encryption, data residency, IAM controls, and 15 sample answers.",
   alternates: {
     canonical: "/resources/cloud-security-questionnaire-saas-guide",
   },
   openGraph: {
-    title: "Cloud Security Questionnaire: SaaS Guide [2026]",
+    title: "Cloud Security Questionnaire: SaaS Guide [2027]",
     description:
       "Pass any cloud security questionnaire fast. Covers AWS/GCP multi-tenancy, KMS encryption, data residency, IAM controls, and 15 sample answers.",
     url: "https://securityreviewready.com/resources/cloud-security-questionnaire-saas-guide",
@@ -55,11 +55,11 @@ const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
   "@id": "https://securityreviewready.com/resources/cloud-security-questionnaire-saas-guide#article",
-  headline: "Cloud Security Questionnaire: SaaS Guide [2026]",
+  headline: "Cloud Security Questionnaire: SaaS Guide [2027]",
   description:
     "Pass any cloud security questionnaire fast. Covers AWS/GCP multi-tenancy, KMS encryption, data residency, IAM controls, and 15 sample answers.",
   datePublished: "2026-11-27T00:00:00Z",
-  dateModified: "2026-12-06T00:00:00Z",
+  dateModified: "2026-12-26T00:00:00Z",
   author: { "@type": "Person", name: "Security Review Ready Team" },
   publisher: { "@type": "Organization", name: "Security Review Ready", url: "https://securityreviewready.com" },
   wordCount: 2450,
@@ -98,7 +98,7 @@ const faqSchema = {
       name: "How should a multi-tenant startup answer questions about single-tenant deployment or BYOK?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "State clearly that the standard SaaS platform uses logical multi-tenant isolation rather than overclaiming single-tenancy. Document your compensating controls—such as tenant-scoped JWT claims, PostgreSQL Row-Level Security (RLS), and per-tenant KMS encryption contexts—and clarify whether dedicated VPC deployment or Customer-Managed Keys (CMK/BYOK) are available on an enterprise tier.",
+        text: "State clearly that the standard SaaS platform uses logical multi-tenant isolation rather than overclaiming single-tenancy. Document your compensating controls, such as tenant-scoped JWT claims, PostgreSQL Row-Level Security (RLS), and per-tenant KMS encryption contexts, and clarify whether dedicated VPC deployment or Customer-Managed Keys (CMK/BYOK) are available on an enterprise tier.",
       },
     },
     {
@@ -187,7 +187,7 @@ const cloudQaRows = [
     domain: "Secrets Management",
     question: "Where are API tokens, database credentials, and signing keys stored and rotated?",
     answer:
-      "Application secrets are stored encrypted in AWS Secrets Manager (or GCP Secret Manager) and injected into memory at runtime—never committed to Git or baked into container images. Database credentials rotate automatically every 30 days, and pre-commit secret scanning blocks accidental leaks.",
+      "Application secrets are stored encrypted in AWS Secrets Manager (or GCP Secret Manager) and injected into memory at runtime, never committed to Git or baked into container images. Database credentials rotate automatically every 30 days, and pre-commit secret scanning blocks accidental leaks.",
     evidence: "Secrets Manager Rotation Config; GitHub Secret Scanning Log; CAIQ CEK-02",
   },
   {
@@ -242,10 +242,10 @@ export default function CloudSecurityQuestionnairePage() {
           <header className="border-b border-[#E7E5DE] pb-10 mb-10">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EBF3EF] border border-[#C2DDD0] text-[#074E34] text-xs font-mono font-medium mb-4">
               <Cloud className="w-3.5 h-3.5" />
-              Cloud Architecture &amp; CAIQ Playbook · 2026 Edition
+              Cloud Architecture &amp; CAIQ Playbook · 2027 Edition
             </div>
             <h1 className="font-sans text-3xl sm:text-4xl font-semibold text-[#1A1C19] mb-4 leading-tight">
-              Cloud Security Questionnaire: SaaS Guide for Enterprise Reviews (2026)
+              Cloud Security Questionnaire: SaaS Guide for Enterprise Reviews (2027)
             </h1>
             <p className="text-[#1A1C19] text-base sm:text-lg max-w-3xl leading-relaxed mb-4">
               A cloud security questionnaire evaluates how a SaaS vendor secures cloud infrastructure (AWS, GCP, Azure) across multi-tenant data isolation, cryptography/KMS key management, IAM least privilege, vulnerability scanning, and data residency before production onboarding.
@@ -257,7 +257,7 @@ export default function CloudSecurityQuestionnairePage() {
             <div className="flex flex-wrap items-center gap-4 text-xs font-mono text-[#566155]">
               <span>By Security Review Ready Team</span>
               <span>•</span>
-              <span>Updated December 6, 2026</span>
+              <span>Updated December 26, 2026</span>
               <span>•</span>
               <span>Covers AWS, GCP, Azure &amp; CSA CAIQ v4</span>
             </div>
@@ -303,7 +303,7 @@ export default function CloudSecurityQuestionnairePage() {
                 },
                 {
                   title: "3. Identity, Access Governance & Workload IAM",
-                  desc: "Controls covering SAML/OIDC SSO, hardware FIDO2 MFA, ephemeral privilege elevation for SREs, and automated offboarding. Modern reviewers equally scrutinize non-human identities—expect questions on IRSA, GitHub OIDC, and zero static AWS keys.",
+                  desc: "Controls covering SAML/OIDC SSO, hardware FIDO2 MFA, ephemeral privilege elevation for SREs, and automated offboarding. Modern reviewers equally scrutinize non-human identities, expect questions on IRSA, GitHub OIDC, and zero static AWS keys.",
                   icon: <ShieldCheck className="w-5 h-5 text-[#28664A]" />,
                 },
                 {
@@ -420,7 +420,7 @@ export default function CloudSecurityQuestionnairePage() {
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-[#28664A] shrink-0 mt-0.5" />
                     <span>
-                      Cite database-enforced isolation (e.g., PostgreSQL Row-Level Security bound to session variables set from verified JWT claims) rather than application-level <code className="font-mono text-xs bg-[#FAF9F6] px-1 py-0.5 rounded border border-[#E7E5DE]">WHERE tenant_id = ?</code> filters alone.
+                      Cite database-enforced isolation (e.g. PostgreSQL Row-Level Security bound to session variables set from verified JWT claims) rather than application-level <code className="font-mono text-xs bg-[#FAF9F6] px-1 py-0.5 rounded border border-[#E7E5DE]">WHERE tenant_id = ?</code> filters alone.
                     </span>
                   </li>
                   <li className="flex items-start gap-2">
@@ -451,7 +451,7 @@ export default function CloudSecurityQuestionnairePage() {
                   <li className="flex items-start gap-2">
                     <CheckCircle2 className="w-4 h-4 text-[#28664A] shrink-0 mt-0.5" />
                     <span>
-                      Distinguish between <strong>BYOK / CMK</strong> (customer controls the AWS KMS key policy and can revoke decryption) and <strong>HYOK</strong> (key never leaves customer HSM)—most SaaS apps only support CMK.
+                      Distinguish between <strong>BYOK / CMK</strong> (customer controls the AWS KMS key policy and can revoke decryption) and <strong>HYOK</strong> (key never leaves customer HSM), most SaaS apps only support CMK.
                     </span>
                   </li>
                   <li className="flex items-start gap-2">
@@ -508,7 +508,7 @@ export default function CloudSecurityQuestionnairePage() {
                 <div className="p-3.5 rounded-lg bg-[#FAF9F6] border border-[#E7E5DE]">
                   <p className="font-semibold text-[#1A1C19] mb-1">Passwordless CI/CD &amp; Workload IAM (CC6.2 / IAM-09)</p>
                   <p>
-                    Point to GitHub Actions <code className="font-mono text-xs">id-token: write</code> OIDC trust policies and EKS IRSA annotations—proving zero static IAM user keys exist in CI secrets.
+                    Point to GitHub Actions <code className="font-mono text-xs">id-token: write</code> OIDC trust policies and EKS IRSA annotations, proving zero static IAM user keys exist in CI secrets.
                   </p>
                 </div>
                 <div className="p-3.5 rounded-lg bg-[#FAF9F6] border border-[#E7E5DE]">
@@ -548,7 +548,7 @@ export default function CloudSecurityQuestionnairePage() {
                   Layer A: Data-Plane Pinning (Primary Stores, Search, AI &amp; Backups)
                 </h3>
                 <p className="text-xs sm:text-sm text-[#566155] leading-relaxed">
-                  Specify exact cloud regions for every stateful component—for example, AWS <code className="font-mono text-xs">us-east-1</code> / <code className="font-mono text-xs">us-west-2</code> for US workspaces and <code className="font-mono text-xs">eu-central-1</code> (Frankfurt) or GCP <code className="font-mono text-xs">europe-west3</code> for EU workspaces. Explicitly confirm that automated RDS snapshots, S3/GCS replicas, search indexes, and regional AI/LLM endpoints remain restricted to the selected region via AWS Organizations Service Control Policies (SCPs) or GCP Organization Policy constraints.
+                  Specify exact cloud regions for every stateful component, for example, AWS <code className="font-mono text-xs">us-east-1</code> / <code className="font-mono text-xs">us-west-2</code> for US workspaces and <code className="font-mono text-xs">eu-central-1</code> (Frankfurt) or GCP <code className="font-mono text-xs">europe-west3</code> for EU workspaces. Explicitly confirm that automated RDS snapshots, S3/GCS replicas, search indexes, and regional AI/LLM endpoints remain restricted to the selected region via AWS Organizations Service Control Policies (SCPs) or GCP Organization Policy constraints.
                 </p>
               </div>
               <div className="bg-white border border-[#E7E5DE] rounded-xl p-5 shadow-sm">
@@ -584,7 +584,7 @@ export default function CloudSecurityQuestionnairePage() {
             </p>
             <div className="grid sm:grid-cols-2 gap-3.5 text-sm text-[#1A1C19]">
               {[
-                "Every control claim maps to a named artifact (SOC 2 section, Terraform module, or AWS Config rule)—never leave unsupported 'Yes' cells.",
+                "Every control claim maps to a named artifact (SOC 2 section, Terraform module, or AWS Config rule), never leave unsupported 'Yes' cells.",
                 "Multi-tenant vs. single-tenant wording matches your Master Services Agreement (MSA) and Trust Center disclosures.",
                 "TLS versions, KMS rotation intervals, and backup RPO/RTO numbers match actual production settings.",
                 "EU/US sub-processor regions align with your Data Processing Addendum (DPA) and privacy notice.",
@@ -626,7 +626,7 @@ export default function CloudSecurityQuestionnairePage() {
           <InlineCta
             source="Cloud Security Questionnaire Guide"
             heading="Automate your next SaaS cloud security review in 24 hours"
-            description="Upload your AWS/GCP architecture documentation, sanitized Terraform policies, and SOC 2 report. We return 100% source-cited draft answers for your review — completely free."
+            description="Upload your AWS/GCP architecture documentation, sanitized Terraform policies, and SOC 2 report. We return 100% source-cited draft answers for your review, completely free."
             buttonText="Start Free Questionnaire Pilot"
           />
         </div>

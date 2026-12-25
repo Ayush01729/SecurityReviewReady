@@ -331,6 +331,42 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly" as const,
       priority: 0.90,
     },
+    {
+      url: `${baseUrl}/compare/whistic-pricing`,
+      lastModified: currentDate,
+      changeFrequency: "weekly" as const,
+      priority: 0.90,
+    },
+    {
+      url: `${baseUrl}/compare/vanta-vs-panorays`,
+      lastModified: currentDate,
+      changeFrequency: "weekly" as const,
+      priority: 0.88,
+    },
+    {
+      url: `${baseUrl}/compare/responsehub-alternative`,
+      lastModified: currentDate,
+      changeFrequency: "weekly" as const,
+      priority: 0.90,
+    },
+    {
+      url: `${baseUrl}/resources/vendor-security-alliance-vsa-questionnaire`,
+      lastModified: currentDate,
+      changeFrequency: "weekly" as const,
+      priority: 0.90,
+    },
+    {
+      url: `${baseUrl}/resources/nist-vendor-risk-assessment-questionnaire`,
+      lastModified: currentDate,
+      changeFrequency: "weekly" as const,
+      priority: 0.90,
+    },
+    {
+      url: `${baseUrl}/resources/iso-27001-supplier-security-questionnaire`,
+      lastModified: currentDate,
+      changeFrequency: "weekly" as const,
+      priority: 0.90,
+    },
   ];
 
   return routes;

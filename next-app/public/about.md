@@ -9,7 +9,7 @@ About Security Review Ready
 
 Security Review Ready is security questionnaire automation software that drafts page-cited answers for CAIQ, SIG, DDQ, and custom Excel sheets from your SOC 2 reports and policies for B2B SaaS teams and fractional CISOs.
 
-We build specifically for engineering, sales engineering, security leads, and vCISOs answering inbound enterprise buyer assessments with mandatory human sign-off—not continuous infrastructure audit GRC platforms (such as Vanta or Drata) or outside-in perimeter risk scanners (such as Panorays or SecurityScorecard).
+We build specifically for engineering, sales engineering, security leads, and vCISOs answering inbound enterprise buyer assessments with mandatory human sign-off, not continuous infrastructure audit GRC platforms (such as Vanta or Drata) or outside-in perimeter risk scanners (such as Panorays or SecurityScorecard).
 Figure 1: Document-first retrieval indexing SOC 2 Type II PDFs, policies, and cloud specs into verified buyer responses.
 ## Why We Built a Citation-First Response Engine
 
@@ -21,7 +21,7 @@ Security Review Ready takes a deterministic engineering approach: your raw SOC 2
 
 | Team / Need | Best Fit? | Honest Recommendation |
 | --- | --- | --- |
-| B2B SaaS Startups & Mid-Market SEs | Ideal Fit | Clear custom buyer Excel sheets, CAIQ v4, SIG Lite, and portal assessments with exact SOC 2 page citations—starting at $100/month for small teams and customizable based on team size. |
+| B2B SaaS Startups & Mid-Market SEs | Ideal Fit | Clear custom buyer Excel sheets, CAIQ v4, SIG Lite, and portal assessments with exact SOC 2 page citations, starting at $100/month for small teams and customizable based on team size. |
 | Fractional CISOs & vCISO Consultancies | Ideal Fit | Operate 5–15+ strictly isolated client vaults under one practice workspace without cross-client data leaks. |
 | Teams Needing First-Time SOC 2 Audit Prep | Different Tool First | Use continuous GRC compliance software (Vanta or Drata) to pass your audit first, then ingest that SOC 2 PDF here. |
 | Enterprise Buyers Scoring Suppliers Externally | Different Category | Buyer-side TPRM scanners like Panorays or SecurityScorecard grade supplier DNS/IP hygiene rather than answering inbound questionnaires. |
@@ -30,7 +30,7 @@ Security Review Ready takes a deterministic engineering approach: your raw SOC 2
 
 ### 1. Verifiable Paragraph Citations
 
-Every answer links directly to the exact policy file, control header, and PDF page number—eliminating ungrounded LLM prose.
+Every answer links directly to the exact policy file, control header, and PDF page number, eliminating ungrounded LLM prose.
 
 ### 2. Multi-Tab Excel Formula Safety
 

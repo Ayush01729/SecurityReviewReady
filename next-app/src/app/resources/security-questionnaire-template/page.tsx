@@ -14,14 +14,14 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Security Questionnaire Template: 60 Free Qs [2026]",
+  title: "Security Questionnaire Template: 60 Free Qs [2027]",
   description:
     "Copy or use our free 60-question security questionnaire template covering access, encryption, IR, and SOC 2 evidence across 8 core risk domains.",
   alternates: {
     canonical: "/resources/security-questionnaire-template",
   },
   openGraph: {
-    title: "Security Questionnaire Template: 60 Free Qs [2026]",
+    title: "Security Questionnaire Template: 60 Free Qs [2027]",
     description:
       "Copy or use our free 60-question security questionnaire template covering access, encryption, IR, and SOC 2 evidence across 8 core risk domains.",
     url: "https://securityreviewready.com/resources/security-questionnaire-template",
@@ -49,11 +49,11 @@ const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
   "@id": "https://securityreviewready.com/resources/security-questionnaire-template#article",
-  headline: "Security Questionnaire Template: 60 Free Qs [2026]",
+  headline: "Security Questionnaire Template: 60 Free Qs [2027]",
   description:
     "Copy or use our free 60-question security questionnaire template covering access, encryption, IR, and SOC 2 evidence across 8 core risk domains.",
   datePublished: "2026-11-27T00:00:00Z",
-  dateModified: "2026-12-06T00:00:00Z",
+  dateModified: "2026-12-26T00:00:00Z",
   author: { "@type": "Person", name: "Security Review Ready Team" },
   publisher: { "@type": "Organization", name: "Security Review Ready", url: "https://securityreviewready.com" },
   wordCount: 3150,
@@ -76,7 +76,7 @@ const faqSchema = {
       name: "How should vendors answer and submit evidence for this template?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Vendors should pair every control response with an explicit evidence citation—such as a SOC 2 Type II report section, ISO 27001 Statement of Applicability, Pen Test Executive Summary, or DPA Sub-processor Schedule—rather than relying on unverified Yes/No answers.",
+        text: "Vendors should pair every control response with an explicit evidence citation, such as a SOC 2 Type II report section, ISO 27001 Statement of Applicability, Pen Test Executive Summary, or DPA Sub-processor Schedule, rather than relying on unverified Yes/No answers.",
       },
     },
     {
@@ -151,7 +151,7 @@ const DOMAIN_SECTIONS: DomainSection[] = [
       {
         id: "GOV-05",
         question:
-          "Are engineers with production or repository access required to complete role-specific secure coding training (e.g., OWASP Top 10) annually?",
+          "Are engineers with production or repository access required to complete role-specific secure coding training (e.g. OWASP Top 10) annually?",
         evidence:
           "Engineering secure-SDLC training log; pass if annual secure coding modules are tracked for all committers.",
       },
@@ -232,7 +232,7 @@ const DOMAIN_SECTIONS: DomainSection[] = [
         question:
           "Do password policies enforce minimum length (>=12 characters), complexity/breached-password checks, and automatic session lockouts?",
         evidence:
-          "IdP password policy settings & application session timeout config (e.g., 15–30 min idle timeout for admin consoles).",
+          "IdP password policy settings & application session timeout config (e.g. 15–30 min idle timeout for admin consoles).",
       },
       {
         id: "IAM-08",
@@ -260,14 +260,14 @@ const DOMAIN_SECTIONS: DomainSection[] = [
       {
         id: "ENC-02",
         question:
-          "Is all customer data at rest—including primary databases, object storage, search indexes, and snapshots—encrypted using AES-256 or equivalent?",
+          "Is all customer data at rest, including primary databases, object storage, search indexes, and snapshots, encrypted using AES-256 or equivalent?",
         evidence:
           "Cloud KMS / RDS / S3 encryption configuration proof & SOC 2 CC6.7 control detail.",
       },
       {
         id: "ENC-03",
         question:
-          "How are encryption keys generated, stored, rotated, and separated from the encrypted data stores (e.g., AWS KMS, GCP KMS, HSM)?",
+          "How are encryption keys generated, stored, rotated, and separated from the encrypted data stores (e.g. AWS KMS, GCP KMS, HSM)?",
         evidence:
           "Key Management Policy specifying annual automatic key rotation and strict separation of KMS admin vs data-plane roles.",
       },
@@ -471,7 +471,7 @@ const DOMAIN_SECTIONS: DomainSection[] = [
         question:
           "What historical uptime percentage was achieved over the past 12 months, and where is live service status published?",
         evidence:
-          "Public status page URL (e.g., status.vendor.com) & 12-month SLA uptime report (>=99.9% target).",
+          "Public status page URL (e.g. status.vendor.com) & 12-month SLA uptime report (>=99.9% target).",
       },
       {
         id: "BCP-07",
@@ -683,15 +683,15 @@ export default function SecurityQuestionnaireTemplatePage() {
           <header className="border-b border-[#E7E5DE] pb-10 mb-10">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EBF3EF] border border-[#C2DDD0] text-[#074E34] text-xs font-mono font-medium mb-4">
               <FileSpreadsheet className="w-3.5 h-3.5" />
-              Ungated Assessment Matrix · 2026 Edition
+              Ungated Assessment Matrix · 2027 Edition
             </div>
             <h1 className="font-sans text-3xl sm:text-4xl font-semibold text-[#1A1C19] mb-5 leading-tight">
               Security Questionnaire Template: 60 Free Questions Across 8 Risk Domains
             </h1>
             <p className="text-[#1A1C19] text-base sm:text-lg max-w-3xl leading-relaxed mb-4">
               This security questionnaire template provides 60 standardized vendor assessment questions across 8
-              security domains—Governance, Access Control, Encryption, Network &amp; AppSec, Incident Response,
-              Business Continuity, Sub-processors, and Compliance—structured for Excel, Google Sheets, and procurement
+              security domains, Governance, Access Control, Encryption, Network &amp; AppSec, Incident Response,
+              Business Continuity, Sub-processors, and Compliance, structured for Excel, Google Sheets, and procurement
               intake.
             </p>
             <p className="text-[#566155] text-base max-w-3xl leading-relaxed">
@@ -760,7 +760,7 @@ export default function SecurityQuestionnaireTemplatePage() {
               Why This Template Outperforms Standard Vendor Spreadsheets
             </h2>
             <p className="text-sm text-[#566155] mb-6 leading-relaxed">
-              Most downloadable security questionnaires create unnecessary friction for both buyers and sellers—either
+              Most downloadable security questionnaires create unnecessary friction for both buyers and sellers, either
               because they are locked behind marketing forms, omit proof requirements, or ship fragile Excel macros that
               break on paste. This 60-question structure eliminates all three failure modes.
             </p>
@@ -803,7 +803,7 @@ export default function SecurityQuestionnaireTemplatePage() {
                 <p className="text-sm text-[#566155] leading-relaxed mb-2">
                   A bare &ldquo;Yes / No&rdquo; column has almost zero audit value because vendors interpret controls
                   optimistically when no artifact is requested. Every row in this template pairs the assessment prompt
-                  with an explicit <strong>Expected Evidence &amp; Pass Criteria</strong> specification—naming concrete
+                  with an explicit <strong>Expected Evidence &amp; Pass Criteria</strong> specification, naming concrete
                   documents such as your <strong>Pen Test Executive Summary</strong>,{" "}
                   <strong>SOC 2 Type II Bridge Letter</strong>, <strong>DPA § Subprocessors</strong>,{" "}
                   <strong>Information Security Policy changelog</strong>, or <strong>Backup Restore Logs</strong>.
@@ -852,7 +852,7 @@ export default function SecurityQuestionnaireTemplatePage() {
               How to Scope These 60 Questions by Vendor Risk Tier
             </h2>
             <p className="text-sm text-[#566155] leading-relaxed mb-4">
-              Sending all 60 questions—or a 300-row SIG Full—to a low-risk marketing utility stalls procurement for
+              Sending all 60 questions, or a 300-row SIG Full, to a low-risk marketing utility stalls procurement for
               weeks. Use the tiering model in Figure 2 to match review depth to blast radius:
             </p>
             <div className="grid sm:grid-cols-3 gap-4 text-xs">

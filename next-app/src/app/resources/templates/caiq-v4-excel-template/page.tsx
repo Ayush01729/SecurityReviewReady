@@ -18,14 +18,14 @@ import {
 export const metadata: Metadata = {
   title: "CAIQ v4 Excel Template: 261 Controls & Answers",
   description:
-    "Get the complete CAIQ v4 Excel template structure across all 261 CCM 4.0 controls and 17 domains—plus automated SOC 2 population in 24 hours.",
+    "Get the complete CAIQ v4 Excel template structure across all 261 CCM 4.0 controls and 17 domains, plus automated SOC 2 population in 24 hours.",
   alternates: {
     canonical: "/resources/templates/caiq-v4-excel-template",
   },
   openGraph: {
     title: "CAIQ v4 Excel Template: 261 Controls & Answers",
     description:
-      "Get the complete CAIQ v4 Excel template structure across all 261 CCM 4.0 controls and 17 domains—plus automated SOC 2 population in 24 hours.",
+      "Get the complete CAIQ v4 Excel template structure across all 261 CCM 4.0 controls and 17 domains, plus automated SOC 2 population in 24 hours.",
     url: "https://securityreviewready.com/resources/templates/caiq-v4-excel-template",
     siteName: "Security Review Ready",
     type: "article",
@@ -62,7 +62,7 @@ const articleSchema = {
   "@type": "TechArticle",
   "headline": "CAIQ v4 Excel Template: 261 Controls & Answers",
   "description":
-    "Get the complete CAIQ v4 Excel template structure across all 261 CCM 4.0 controls and 17 domains—plus automated SOC 2 population in 24 hours.",
+    "Get the complete CAIQ v4 Excel template structure across all 261 CCM 4.0 controls and 17 domains, plus automated SOC 2 population in 24 hours.",
   "author": {
     "@type": "Person",
     "name": "Security Review Ready Team",
@@ -77,7 +77,7 @@ const articleSchema = {
     },
   },
   "datePublished": "2026-11-24",
-  "dateModified": "2026-12-06",
+  "dateModified": "2026-12-26",
 };
 
 const CCM_DOMAINS = [
@@ -155,14 +155,14 @@ const SAMPLE_ROWS = [
     domain: "Datacenter Security",
     question: "Are physical datacenters protected by multi-factor badge controls, video surveillance, and visitor escorts?",
     ssrm: "Inherited (Cloud Provider)",
-    note: "Yes — inherited via AWS/GCP IaaS (carve-out documented in SOC 2 Section III). Cloud datacenters hold SOC 2 Type II and ISO 27001 physical certifications.",
+    note: "Yes: inherited via AWS/GCP IaaS (carve-out documented in SOC 2 Section III). Cloud datacenters hold SOC 2 Type II and ISO 27001 physical certifications.",
   },
   {
     id: "DCS-09.1",
     domain: "Datacenter Security",
     question: "Are environmental protections (fire suppression, redundant UPS, HVAC) inspected regularly?",
     ssrm: "Inherited (Cloud Provider)",
-    note: "Yes — fully delegated to AWS under the Cloud Shared Responsibility Model and verified annually via AWS Artifact SOC 2 Type II inspection.",
+    note: "Yes: fully delegated to AWS under the Cloud Shared Responsibility Model and verified annually via AWS Artifact SOC 2 Type II inspection.",
   },
   {
     id: "DSP-05.1",
@@ -277,7 +277,7 @@ export default function CaiqV4ExcelTemplatePage() {
               <span className="px-2.5 py-0.5 rounded bg-[#EBF3EF] text-[#074E34] font-medium">
                 Cloud Security Alliance (CSA)
               </span>
-              <span>Updated December 2026</span>
+              <span>Updated December 26, 2026</span>
             </div>
             <h1 className="font-sans text-3xl sm:text-4xl lg:text-[42px] font-semibold tracking-tight text-[#1A1C19] leading-tight mb-4">
               CAIQ v4 Excel Template: 261 Controls, Domains & Sample Answers
@@ -286,7 +286,7 @@ export default function CaiqV4ExcelTemplatePage() {
               The <strong>CAIQ v4 Excel template</strong> (Consensus Assessments Initiative Questionnaire v4.0.3) standardizes <strong>261 cloud security questions</strong> mapped across <strong>17 Cloud Controls Matrix (CCM v4.0) domains</strong>. Enterprise procurement and CSA STAR Level 1 submissions require exact workbook tabs containing control IDs, Yes/No/NA dropdowns, Shared Security Responsibility Model (SSRM) ownership, and implementation proof.
             </p>
             <p className="text-base sm:text-lg text-[#566155] leading-relaxed">
-              Filling all 261 rows by hand routinely takes 15–30 engineering hours—and breaking workbook validation dropdowns or misclassifying AWS/GCP datacenter carve-outs as &quot;N/A&quot; triggers automatic procurement delays. Below is the complete 17-domain control breakdown, a 20-row sample spreadsheet preview with SOC 2-backed model wording, and how to auto-populate the full workbook in under 24 hours.
+              Filling all 261 rows by hand routinely takes 15–30 engineering hours, and breaking workbook validation dropdowns or misclassifying AWS/GCP datacenter carve-outs as &quot;N/A&quot; triggers automatic procurement delays. Below is the complete 17-domain control breakdown, a 20-row sample spreadsheet preview with SOC 2-backed model wording, and how to auto-populate the full workbook in under 24 hours.
             </p>
             <div className="mt-5 flex items-center gap-2 text-xs font-mono text-[#566155]">
               <span>By</span>
@@ -442,7 +442,7 @@ export default function CaiqV4ExcelTemplatePage() {
                 2. Overwriting Locked Dropdown Validations &amp; Summary Macros
               </h3>
               <p className="text-sm text-[#566155] leading-relaxed">
-                Enterprise procurement modifications of the CAIQ v4 workbook often include hidden <code className="px-1.5 py-0.5 rounded bg-[#FAF9F6] border border-[#E7E5DE] text-xs font-mono">COUNTIF</code> summary tabs and strict Data Validation lists (<code className="px-1.5 py-0.5 rounded bg-[#FAF9F6] border border-[#E7E5DE] text-xs font-mono">Yes | No | Partial | Not Applicable</code>). Writing narrative text directly into a dropdown column—or pasting with naive AI browser tools—breaks validation rules and stalls buyer intake. Always separate the status dropdown value from the adjacent implementation explanation column.
+                Enterprise procurement modifications of the CAIQ v4 workbook often include hidden <code className="px-1.5 py-0.5 rounded bg-[#FAF9F6] border border-[#E7E5DE] text-xs font-mono">COUNTIF</code> summary tabs and strict Data Validation lists (<code className="px-1.5 py-0.5 rounded bg-[#FAF9F6] border border-[#E7E5DE] text-xs font-mono">Yes | No | Partial | Not Applicable</code>). Writing narrative text directly into a dropdown column, or pasting with naive AI browser tools, breaks validation rules and stalls buyer intake. Always separate the status dropdown value from the adjacent implementation explanation column.
               </p>
             </div>
 
@@ -452,7 +452,7 @@ export default function CaiqV4ExcelTemplatePage() {
                 3. Missing the 40% Overlap with SOC 2 &amp; Startup Pre-Audit Docs
               </h3>
               <p className="text-sm text-[#566155] leading-relaxed">
-                Roughly 35–40% of CAIQ v4 rows map directly to repeatable AICPA SOC 2 Trust Services Criteria paragraphs across IAM, CEK, LOG, and CCC. Even seed and Series A startups without a completed SOC 2 Type II report can clear enterprise CAIQ reviews accurately by grounding responses in live InfoSec policies, AWS Terraform specs, and external pen test summaries—see our{" "}
+                Roughly 35–40% of CAIQ v4 rows map directly to repeatable AICPA SOC 2 Trust Services Criteria paragraphs across IAM, CEK, LOG, and CCC. Even seed and Series A startups without a completed SOC 2 Type II report can clear enterprise CAIQ reviews accurately by grounding responses in live InfoSec policies, AWS Terraform specs, and external pen test summaries, see our{" "}
                 <Link href="/resources/security-questionnaire-automation-startups" className="text-[#074E34] underline underline-offset-2 font-medium">
                   startup security questionnaire guide
                 </Link>{" "}

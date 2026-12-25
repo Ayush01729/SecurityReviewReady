@@ -26,16 +26,16 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Third-Party Risk Assessment Questionnaire [2026]",
+  title: "Third-Party Risk Assessment Questionnaire [2027]",
   description:
-    "Complete 2026 third-party risk assessment questionnaire guide: 8 risk domains, Tier 1–3 scoping, SEC/DORA/NIS2 drivers, and AI answer automation.",
+    "Complete 2027 third-party risk assessment questionnaire guide: 8 risk domains, Tier 1–3 scoping, SEC/DORA/NIS2 drivers, and AI answer automation.",
   alternates: {
     canonical: "/resources/third-party-risk-assessment-questionnaire",
   },
   openGraph: {
-    title: "Third-Party Risk Assessment Questionnaire [2026]",
+    title: "Third-Party Risk Assessment Questionnaire [2027]",
     description:
-      "Complete 2026 third-party risk assessment questionnaire guide: 8 risk domains, Tier 1–3 scoping, SEC/DORA/NIS2 drivers, and AI answer automation.",
+      "Complete 2027 third-party risk assessment questionnaire guide: 8 risk domains, Tier 1–3 scoping, SEC/DORA/NIS2 drivers, and AI answer automation.",
     url: "https://securityreviewready.com/resources/third-party-risk-assessment-questionnaire",
     siteName: "Security Review Ready",
     type: "article",
@@ -73,9 +73,9 @@ const articleSchema = {
   "@id": "https://securityreviewready.com/resources/third-party-risk-assessment-questionnaire#article",
   "headline": "Third-Party Risk Assessment Questionnaire: Framework, Questions, and Automation",
   "description":
-    "Comprehensive 2026 practitioner guide to third-party risk assessment questionnaires (TPRM questionnaires), covering core domains, vendor risk tiering, regulatory mandates, and citation-grounded automation.",
+    "Comprehensive 2027 practitioner guide to third-party risk assessment questionnaires (TPRM questionnaires), covering core domains, vendor risk tiering, regulatory mandates, and citation-grounded automation.",
   "datePublished": "2026-11-27T00:00:00Z",
-  "dateModified": "2026-12-06T00:00:00Z",
+  "dateModified": "2026-12-26T00:00:00Z",
   "author": {
     "@type": "Person",
     "name": "Security Review Ready Team",
@@ -222,7 +222,7 @@ const TPRM_DOMAINS = [
     questions: [
       "Are production, staging, and development environments strictly isolated at the network, account, and data layers?",
       "Do you deploy Web Application Firewalls (WAF), DDoS mitigation, and intrusion detection across external ingress points?",
-      "Are security and audit logs centralized in an immutable SIEM with documented retention (e.g., 12 months) and alerting?",
+      "Are security and audit logs centralized in an immutable SIEM with documented retention (e.g. 12 months) and alerting?",
     ],
     evidence: "Cloud network topology diagram, Logging & Monitoring Policy, Cloud security posture benchmarks",
   },
@@ -233,7 +233,7 @@ const TPRM_DOMAINS = [
     icon: <AlertTriangle className="w-4 h-4 text-[#28664A]" />,
     questions: [
       "Do you maintain a documented Incident Response Plan (IRP) aligned with NIST SP 800-61 and test it via annual tabletop drills?",
-      "What is your contractual notification window (e.g., 24, 48, or 72 hours) after confirming a security incident impacting buyer data?",
+      "What is your contractual notification window (e.g. 24, 48, or 72 hours) after confirming a security incident impacting buyer data?",
       "How do you preserve forensic artifacts, coordinate root-cause post-mortems, and share incident reports with affected clients?",
     ],
     evidence: "Incident Response Plan, annual tabletop exercise summary, DPA breach notification clause",
@@ -256,7 +256,7 @@ const TPRM_DOMAINS = [
     summary: "Tracks downstream supply chain risk across cloud hosts, AI APIs, analytics, and managed services.",
     icon: <Network className="w-4 h-4 text-[#28664A]" />,
     questions: [
-      "Do you maintain an up-to-date list of sub-processors and provide advance written notice (e.g., 30 days) before onboarding new ones?",
+      "Do you maintain an up-to-date list of sub-processors and provide advance written notice (e.g. 30 days) before onboarding new ones?",
       "Do you conduct formal security and privacy risk assessments on your own critical vendors before sharing customer data?",
       "Are all downstream sub-processors bound by Data Processing Addendums (DPAs) with equivalent security and confidentiality obligations?",
     ],
@@ -283,7 +283,7 @@ const RISK_TIERS = [
     questionnaireDepth: "Standardized Baseline Assessment (40–125 questions: SIG Lite, CSA CAIQ v4, or focused 50-question TPRM sheet)",
     requiredEvidence:
       "SOC 2 Type I/II or ISO 27001 certification, public Trust Center documentation, standard DPA, and pentest executive summary.",
-    cadence: "Every 18 months or upon major scope expansion (e.g., enabling AI features or new data feeds).",
+    cadence: "Every 18 months or upon major scope expansion (e.g. enabling AI features or new data feeds).",
   },
   {
     tier: "Tier 3: Low / Baseline Risk",
@@ -303,7 +303,7 @@ const REGULATORY_DRIVERS = [
     name: "SEC Cybersecurity Disclosure & Reg S-P",
     jurisdiction: "United States (Public Companies & Broker-Dealers)",
     requirement:
-      "Public registrants must disclose material cybersecurity risk management, board oversight, and material incidents—including breaches originating via third-party vendors—while updated Regulation S-P rules require incident response programs and timely customer notification for service-provider compromises.",
+      "Public registrants must disclose material cybersecurity risk management, board oversight, and material incidents, including breaches originating via third-party vendors, while updated Regulation S-P rules require incident response programs and timely customer notification for service-provider compromises.",
     tprmImpact:
       "Drives strict 24–72 hour vendor breach notification clauses and documented pre-contract vendor risk scoring.",
   },
@@ -339,7 +339,7 @@ const REGULATORY_DRIVERS = [
     name: "OCC / Interagency Third-Party Risk Guidance",
     jurisdiction: "United States (National Banks, Federal Savings Associations & Fintechs)",
     requirement:
-      "Establishes a full lifecycle framework—planning, due diligence and third-party selection, contract negotiation, ongoing monitoring, and termination—requiring depth of diligence commensurate with activity risk and criticality.",
+      "Establishes a full lifecycle framework, planning, due diligence and third-party selection, contract negotiation, ongoing monitoring, and termination, requiring depth of diligence commensurate with activity risk and criticality.",
     tprmImpact:
       "Formalizes Tier 1/2/3 vendor classification, independent audit verification, fourth-party tracking, and documented board/risk-committee reporting.",
   },
@@ -415,7 +415,7 @@ export default function ThirdPartyRiskAssessmentQuestionnairePage() {
             <div className="flex flex-wrap items-center gap-3 mb-4">
               <span className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EBF3EF] border border-[#C2DDD0] text-[#074E34] text-xs font-mono font-medium">
                 <FileText className="w-3.5 h-3.5" />
-                TPRM Practitioner Guide · Updated December 2026
+                TPRM Practitioner Guide · Updated December 26, 2026
               </span>
               <span className="flex items-center gap-1 text-xs font-mono text-[#566155]">
                 <Clock className="w-3.5 h-3.5" />
@@ -437,11 +437,11 @@ export default function ThirdPartyRiskAssessmentQuestionnairePage() {
             {/* 1. TL;DR Box */}
             <div className="mt-7 p-5 rounded-lg bg-[#F0F7F4] border border-[#C2DDD0] text-sm text-[#1A1C19]">
               <p className="font-mono text-xs uppercase tracking-wider font-semibold text-[#074E34] mb-1.5">
-                TL;DR — Third-Party Risk Assessment Questionnaire Overview
+                TL;DR: Third-Party Risk Assessment Questionnaire Overview
               </p>
               <p className="text-[#566155] leading-relaxed">
                 A <strong className="text-[#1A1C19]">third-party risk assessment questionnaire</strong> (TPRM questionnaire)
-                evaluates external suppliers across <strong className="text-[#1A1C19]">8 core risk domains</strong>—from
+                evaluates external suppliers across <strong className="text-[#1A1C19]">8 core risk domains</strong>, from
                 governance, IAM, encryption, and AppSec to cloud security, incident response, BCP/DR, and fourth-party
                 sub-processors. Mature buyers calibrate questionnaire depth using a{" "}
                 <strong className="text-[#1A1C19]">Tier 1 / Tier 2 / Tier 3</strong> inherent risk model driven by
@@ -469,7 +469,7 @@ export default function ThirdPartyRiskAssessmentQuestionnairePage() {
               A <strong className="text-[#1A1C19]">third-party risk assessment questionnaire</strong> (commonly shortened to{" "}
               <strong className="text-[#1A1C19]">TPRM questionnaire</strong>) is a structured control assessment used by
               enterprise procurement, risk management, and security teams to measure the cyber, privacy, operational, and
-              regulatory exposure introduced by an external supplier before signing a contract—and periodically thereafter.
+              regulatory exposure introduced by an external supplier before signing a contract, and periodically thereafter.
             </p>
             <p className="text-sm sm:text-base text-[#566155] leading-relaxed mb-4">
               Unlike an informal email check-in, a formal{" "}
@@ -497,7 +497,7 @@ export default function ThirdPartyRiskAssessmentQuestionnairePage() {
               >
                 CAIQ v4
               </a>
-              , or{" "}
+, or{" "}
               <a
                 href="https://csrc.nist.gov/publications/detail/sp/800-161/rev-1/final"
                 target="_blank"
@@ -506,7 +506,7 @@ export default function ThirdPartyRiskAssessmentQuestionnairePage() {
               >
                 NIST SP 800-161r1
               </a>
-              , while others distribute proprietary Excel workbooks or portal forms via OneTrust, ServiceNow VRM, or Panorays.
+, while others distribute proprietary Excel workbooks or portal forms via OneTrust, ServiceNow VRM, or Panorays.
               For a closer look at how inbound vendor questionnaires are scored, see our{" "}
               <Link href="/resources/vendor-risk-questionnaire" className="text-[#28664A] underline underline-offset-2 hover:text-[#074E34]">
                 Vendor Risk Questionnaire Guide
@@ -524,7 +524,7 @@ export default function ThirdPartyRiskAssessmentQuestionnairePage() {
             <p className="text-sm sm:text-base text-[#566155] leading-relaxed mb-6">
               Sales teams and procurement analysts often use &quot;TPRM questionnaire,&quot; &quot;security questionnaire,&quot;
               and &quot;DDQ&quot; interchangeably, even though each originates from a different stakeholder group and
-              carries distinct scope. Use the matrix below to distinguish what you are reviewing—or receiving.
+              carries distinct scope. Use the matrix below to distinguish what you are reviewing, or receiving.
             </p>
 
             <div className="overflow-x-auto rounded-xl border border-[#E7E5DE] bg-white shadow-sm mb-4">
@@ -690,9 +690,9 @@ export default function ThirdPartyRiskAssessmentQuestionnairePage() {
               <Link href="/compare/panorays-alternative" className="text-[#28664A] underline underline-offset-2 hover:text-[#074E34]">
                 Panorays
               </Link>{" "}
-              to issue vendor questionnaires and score external exposure—a workflow detailed in our{" "}
+              to issue vendor questionnaires and score external exposure, a workflow detailed in our{" "}
               <Link href="/compare/panorays-vs-cybergrx" className="text-[#074E34] underline underline-offset-2 font-medium hover:text-[#28664A]">Panorays vs CyberGRX third-party risk comparison</Link>
-              —B2B SaaS suppliers still bear the burden of completing those assessments accurately under tight deal
+, B2B SaaS suppliers still bear the burden of completing those assessments accurately under tight deal
               deadlines. Copy-pasting from stale spreadsheets creates contradictory audit claims, while pasting sensitive
               questionnaires into generic public chatbots introduces hallucination and contractual misrepresentation risk.
             </p>
@@ -722,7 +722,7 @@ export default function ThirdPartyRiskAssessmentQuestionnairePage() {
                 {
                   step: "Step 3",
                   title: "Draft Answers with Exact Page Citations",
-                  desc: "Semantic retrieval matches each TPRM question to verified controls and cites the exact document name, section heading, and page number—explicitly flagging gaps instead of fabricating compliance.",
+                  desc: "Semantic retrieval matches each TPRM question to verified controls and cites the exact document name, section heading, and page number, explicitly flagging gaps instead of fabricating compliance.",
                   icon: <ShieldCheck className="w-4 h-4 text-[#28664A]" />,
                 },
                 {
@@ -803,7 +803,7 @@ export default function ThirdPartyRiskAssessmentQuestionnairePage() {
               Practitioner Field Notes: Concentration Risk, TPRM Cost Math &amp; Re-Assessment Triggers
             </h2>
             <p className="text-sm sm:text-base text-[#566155] leading-relaxed mb-6">
-              Beyond standard control checklists, 2026 enterprise procurement reviews hinge on three operational realities
+              Beyond standard control checklists, 2027 enterprise procurement reviews hinge on three operational realities
               that decide how quickly a supplier clears review and how accurately risk teams track exposure after
               onboarding.
             </p>
@@ -818,7 +818,7 @@ export default function ThirdPartyRiskAssessmentQuestionnairePage() {
                   Under EU <strong className="text-[#1A1C19]">DORA</strong> (Articles 28–30) and{" "}
                   <strong className="text-[#1A1C19]">NIS2</strong>, regulated buyers can no longer treat a SaaS
                   vendor as an isolated black box. Risk committees map the entire downstream dependency graph to identify
-                  correlated single points of failure—most commonly hyperscale compute concentration in{" "}
+                  correlated single points of failure, most commonly hyperscale compute concentration in{" "}
                   <strong className="text-[#1A1C19]">AWS</strong> (such as <code className="font-mono text-xs bg-[#FAF9F6] px-1.5 py-0.5 rounded border border-[#E7E5DE]">us-east-1</code>),
                   shared edge/WAF routing through <strong className="text-[#1A1C19]">Cloudflare</strong>, and foundation
                   model inference routed to third-party <strong className="text-[#1A1C19]">LLM subprocessors</strong>{" "}
@@ -828,7 +828,7 @@ export default function ThirdPartyRiskAssessmentQuestionnairePage() {
                   Expect TPRM questionnaires to ask whether customer payloads hit external model APIs, whether
                   zero-data-retention (ZDR) agreements and non-training DPAs are contractually enforced, and how your
                   architecture degrades if a shared CDN or cloud control plane fails. Prepare a current subprocessor
-                  register, region-pinned data-flow diagrams, and executed fourth-party DPAs ahead of review—see our{" "}
+                  register, region-pinned data-flow diagrams, and executed fourth-party DPAs ahead of review, see our{" "}
                   <Link href="/resources/due-diligence-questionnaire-checklist" className="text-[#28664A] underline underline-offset-2 hover:text-[#074E34]">
                     Due Diligence Questionnaire Checklist
                   </Link>{" "}
@@ -851,17 +851,17 @@ export default function ThirdPartyRiskAssessmentQuestionnairePage() {
                   <strong className="text-[#1A1C19]">14 to 24 engineering and security hours</strong> across sales
                   engineering, SecOps, DevOps, and legal sign-off. At a conservative blended internal rate of $160/hour,
                   each manually completed Tier 1 questionnaire carries{" "}
-                  <strong className="text-[#1A1C19]">$2,240 to $3,840 in direct labor cost</strong>—before counting
+                  <strong className="text-[#1A1C19]">$2,240 to $3,840 in direct labor cost</strong>, before counting
                   10–18 calendar days of late-stage deal slippage while answers bounce between spreadsheets.
                 </p>
                 <p className="text-sm text-[#566155] leading-relaxed">
                   For a B2B SaaS company handling 60 inbound questionnaires per year, manual response workflows burn
                   840–1,440 specialist hours annually (roughly 0.5–0.75 FTE of senior engineering capacity). Unlike
-                  buyer-centric risk-rating portals—explored in our{" "}
+                  buyer-centric risk-rating portals, explored in our{" "}
                   <Link href="/compare/panorays-alternative" className="text-[#28664A] underline underline-offset-2 hover:text-[#074E34]">
                     Panorays alternative comparison
                   </Link>
-                  —citation-grounded response automation cuts responder time to 1–2 hours of human verification per
+, citation-grounded response automation cuts responder time to 1–2 hours of human verification per
                   workbook, reducing direct cost per review below $350 while keeping every claim tied to an auditable
                   page reference.
                 </p>
@@ -885,7 +885,7 @@ export default function ThirdPartyRiskAssessmentQuestionnairePage() {
                   (a) adding or swapping a Tier 1 fourth-party subprocessor or LLM provider, (b) a material CVE or
                   confirmed security incident affecting supplier infrastructure, (c) a qualified audit opinion or scope
                   carve-out in an annual attestation, (d) corporate M&amp;A or ownership change, or (e) expanding contract
-                  scope into regulated PII, PHI, or payment flows. Triggered reviews only re-ask the affected domains—keeping
+                  scope into regulated PII, PHI, or payment flows. Triggered reviews only re-ask the affected domains, keeping
                   review overhead proportional while closing the blind spot between annual cycles.
                 </p>
               </div>
@@ -934,7 +934,7 @@ export default function ThirdPartyRiskAssessmentQuestionnairePage() {
           <InlineCta
             source="Third-Party Risk Assessment Questionnaire Guide"
             heading="Complete your next TPRM questionnaire in under 24 hours"
-            description="Have a 200+ question third-party risk assessment questionnaire on your desk? Upload your SOC 2 report and security policies to receive source-cited draft answers ready for human verification—100% free for your first questionnaire."
+            description="Have a 200+ question third-party risk assessment questionnaire on your desk? Upload your SOC 2 report and security policies to receive source-cited draft answers ready for human verification, 100% free for your first questionnaire."
             buttonText="Run My Questionnaire Free"
           />
         </article>

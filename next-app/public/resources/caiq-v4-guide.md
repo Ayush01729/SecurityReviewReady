@@ -1,11 +1,11 @@
 ---
-title: "What is CAIQ v4? Complete Guide & Controls [2026]"
+title: "What is CAIQ v4? Complete Guide & Controls [2027]"
 url: https://securityreviewready.com/resources/caiq-v4-guide
 description: "Complete CAIQ v4 guide covering all 261 CCM 4.0 controls across 17 domains, v3 vs v4 changes, sample answers, and automated citation workflows."
 ---
 
-Framework Guides12 min readUpdated December 2026By Security Review Ready Team
-# What is CAIQ v4? Complete Guide & Controls [2026]
+Framework Guides12 min readUpdated December 26, 2026By Security Review Ready Team
+# What is CAIQ v4? Complete Guide & Controls [2027]
 
 CAIQ v4 (Consensus Assessments Initiative Questionnaire v4) is the Cloud Security Alliance's standardized 261-question vendor assessment mapped to the Cloud Controls Matrix (CCM v4.0) across 17 cloud security domains. Enterprise buyers require it to evaluate how SaaS and cloud vendors share security responsibilities.
 
@@ -141,7 +141,7 @@ Workstation disk encryption, endpoint detection and response (EDR), and local ad
 ## Checklist Before Returning a Completed CAIQ v4 Workbook
 
 - Declare Shared Responsibility Explicitly: For physical datacenter (DCS) and hypervisor (IVS) controls, document your AWS/GCP/Azure inheritance and cite the CSP's current SOC 2 report instead of leaving bare "N/A" cells.
-- Attach Audit Criteria Citations: Enterprise reviewers reject unsubstantiated "Yes" responses. Cite the exact SOC 2 Trust Services Criteria (e.g., CC6.1, CC6.6, CC8.1) or ISO 27001 Annex A control supporting the answer.
+- Attach Audit Criteria Citations: Enterprise reviewers reject unsubstantiated "Yes" responses. Cite the exact SOC 2 Trust Services Criteria (e.g. CC6.1, CC6.6, CC8.1) or ISO 27001 Annex A control supporting the answer.
 - Keep Registry and Custom Workbooks Synced: Maintain one verified answer library that feeds both your public CSA STAR Level 1 submission and buyer-modified spreadsheets.
 Explore the CAIQ v4 Excel TemplateSOC 2 to Security Questionnaire Mapping
 ## Frequently Asked Questions

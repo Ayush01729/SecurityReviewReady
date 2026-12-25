@@ -20,14 +20,14 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "AI Notetaker Security Reviews: Pass Guide [2026]",
+  title: "AI Notetaker Security Reviews: Pass Guide [2027]",
   description:
     "Learn how AI notetakers handle enterprise security review questionnaires. Get model answers for zero training, audio encryption, consent, and SOC 2.",
   alternates: {
     canonical: "/resources/ai-notetakers-enterprise-security-review",
   },
   openGraph: {
-    title: "AI Notetaker Security Reviews: Pass Guide [2026]",
+    title: "AI Notetaker Security Reviews: Pass Guide [2027]",
     description:
       "Learn how AI notetakers handle enterprise security review questionnaires. Get model answers for zero training, audio encryption, consent, and SOC 2.",
     url: "https://securityreviewready.com/resources/ai-notetakers-enterprise-security-review",
@@ -50,11 +50,11 @@ const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
   "@id": "https://securityreviewready.com/resources/ai-notetakers-enterprise-security-review#article",
-  headline: "AI Notetaker Security Reviews: Pass Guide [2026]",
+  headline: "AI Notetaker Security Reviews: Pass Guide [2027]",
   description:
     "Learn how AI notetakers handle enterprise security review questionnaires. Get model answers for zero training, audio encryption, consent, and SOC 2.",
   datePublished: "2026-11-27T00:00:00Z",
-  dateModified: "2026-12-06T00:00:00Z",
+  dateModified: "2026-12-26T00:00:00Z",
   author: { "@type": "Person", name: "Security Review Ready Team" },
   publisher: { "@type": "Organization", name: "Security Review Ready", url: "https://securityreviewready.com" },
   wordCount: 2150,
@@ -163,7 +163,7 @@ const auditPillars = [
       "An AI notetaker rarely processes media in a single cloud region; bot workers, ASR models, and summarization LLMs often span multiple vendors.",
     details: [
       "Publish a granular subprocessor register distinguishing bot infrastructure providers (such as Recall.ai or self-hosted headless Chromium clusters), ASR engines, LLM inference hosts, and cloud storage.",
-      "Guarantee regional pinning (US-only or EU-only processing) end-to-end—ensuring an EU-pinned customer transcript is not routed to a US-East LLM endpoint.",
+      "Guarantee regional pinning (US-only or EU-only processing) end-to-end, ensuring an EU-pinned customer transcript is not routed to a US-East LLM endpoint.",
       "Provide 30-day advance webhook or email notice before adding new AI subprocessors, plus formal GDPR Standard Contractual Clauses (SCCs) and HIPAA Business Associate Agreements (BAAs).",
     ],
     evidence: "Subprocessor Register, EU/US Data Flow Diagram, Executed HIPAA BAA & GDPR SCCs",
@@ -202,7 +202,7 @@ const questionnaireRows = [
       "Admins configure automated TTL expiration (7, 30, 90, or 365 days, or immediate audio purge). Deleting a meeting triggers synchronous cascading hard-deletes across PostgreSQL, S3 media buckets, search indices, and backups within 30 days.",
   },
   {
-    question: "6. How does your meeting bot satisfy two-party consent wiretapping laws (e.g., California CIPA) and EU Works Councils?",
+    question: "6. How does your meeting bot satisfy two-party consent wiretapping laws (e.g. California CIPA) and EU Works Councils?",
     evidence: "Consent & Notification Spec, Host-Only Auto-Join Policy",
     answer:
       "Bots only join calls hosted by an authenticated internal employee, emit an audible entry chime plus a persistent chat consent banner with a one-click opt-out link, and support instant host pause or bot ejection with partial-file purge.",
@@ -256,7 +256,7 @@ export default function AiNotetakerSecurityReviewPage() {
           <div className="border-b border-[#E7E5DE] pb-10 mb-10">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EBF3EF] border border-[#C2DDD0] text-[#074E34] text-xs font-mono font-medium mb-4">
               <Mic className="w-3.5 h-3.5" />
-              Specialized Vertical Guide &middot; Updated December 2026
+              Specialized Vertical Guide &middot; Updated December 26, 2026
             </div>
             <h1 className="font-sans text-3xl sm:text-4xl font-semibold text-[#1A1C19] mb-5 leading-tight">
               How Do AI Notetakers Handle Enterprise Security Review Questionnaires?
@@ -349,7 +349,7 @@ export default function AiNotetakerSecurityReviewPage() {
                   </h3>
                 </div>
                 <p className="text-sm text-[#566155] leading-relaxed mb-3">
-                  Private equity funds, investment banks, and corporate M&amp;A teams discuss material non-public information (MNPI), acquisition valuations, and executive restructurings on Zoom and Teams. Their CISOs routinely veto any vendor that writes raw WAV, MP3, or MP4 recordings to S3 or GCS—even encrypted with AES-256—because subpoenaed or breached audio files create catastrophic regulatory and reputational exposure.
+                  Private equity funds, investment banks, and corporate M&amp;A teams discuss material non-public information (MNPI), acquisition valuations, and executive restructurings on Zoom and Teams. Their CISOs routinely veto any vendor that writes raw WAV, MP3, or MP4 recordings to S3 or GCS, even encrypted with AES-256, because subpoenaed or breached audio files create catastrophic regulatory and reputational exposure.
                 </p>
                 <p className="text-sm text-[#1A1C19] leading-relaxed">
                   <strong>How to pass:</strong> Offer a documented <strong>transcribe-and-discard RAM-only zero-audio storage mode</strong>. Incoming WebRTC or media-bot PCM chunks remain strictly in volatile worker memory, stream over TLS 1.3 to ASR and LLM endpoints covered by executed <strong>Whisper, Deepgram, or Anthropic ZDR DPAs</strong>, and zero out memory buffers the millisecond the structured summary is returned.
@@ -379,7 +379,7 @@ export default function AiNotetakerSecurityReviewPage() {
                   </h3>
                 </div>
                 <p className="text-sm text-[#566155] leading-relaxed mb-3">
-                  Most AI notetakers sync Google Calendar or Microsoft Graph to discover upcoming meetings. Security architects immediately ask what happens to the 80% of calendar events a bot does <em>not</em> record—such as confidential HR terminations, board strategy sessions, or legal counsel syncs whose titles, descriptions, and external attendee emails contain sensitive intelligence.
+                  Most AI notetakers sync Google Calendar or Microsoft Graph to discover upcoming meetings. Security architects immediately ask what happens to the 80% of calendar events a bot does <em>not</em> record, such as confidential HR terminations, board strategy sessions, or legal counsel syncs whose titles, descriptions, and external attendee emails contain sensitive intelligence.
                 </p>
                 <p className="text-sm text-[#1A1C19] leading-relaxed">
                   <strong>How to pass:</strong> Bind OAuth to narrow read-only event scopes (<code className="text-xs font-mono bg-[#FAF9F6] px-1.5 py-0.5 rounded border border-[#E7E5DE]">calendar.events.readonly</code>), filter out events flagged <code className="text-xs font-mono bg-[#FAF9F6] px-1.5 py-0.5 rounded border border-[#E7E5DE]">private</code>, and evaluate join-rule matching ephemerally so unrecorded meeting titles, body text, and guest emails are never written to persistent tables.
@@ -395,11 +395,11 @@ export default function AiNotetakerSecurityReviewPage() {
               10-Row AI Notetaker Security Questionnaire Answer Matrix
             </h2>
             <p className="text-sm sm:text-base text-[#566155] leading-relaxed mb-4">
-              Enterprise procurement teams typically merge CSA CAIQ, SIG Lite, and custom AI governance tabs into a 150-to-300 row workbook. Use the verified mappings below—paired with your internal{" "}
+              Enterprise procurement teams typically merge CSA CAIQ, SIG Lite, and custom AI governance tabs into a 150-to-300 row workbook. Use the verified mappings below, paired with your internal{" "}
               <Link href="/security" className="text-[#28664A] font-semibold underline">
                 security architecture documentation
               </Link>
-              —to eliminate vague answers that trigger follow-up audit calls.
+, to eliminate vague answers that trigger follow-up audit calls.
             </p>
 
             <div className="overflow-x-auto my-8 border border-[#E7E5DE] rounded-xl bg-white">
@@ -457,7 +457,7 @@ export default function AiNotetakerSecurityReviewPage() {
               <Link href="/" className="text-[#28664A] font-semibold underline">
                 Security Review Ready
               </Link>{" "}
-              ingests your SOC 2 report, subprocessor register, Terms of Service, and data-flow policies to draft audit-proof, page-cited answers directly inside the buyer&apos;s spreadsheet—while flagging missing controls before the CISO ever sees them.
+              ingests your SOC 2 report, subprocessor register, Terms of Service, and data-flow policies to draft audit-proof, page-cited answers directly inside the buyer&apos;s spreadsheet, while flagging missing controls before the CISO ever sees them.
             </p>
             <div className="grid sm:grid-cols-2 gap-3 pt-2">
               <Link

@@ -1,13 +1,13 @@
 ---
 title: "Vendor Security Questionnaire Excel Template [68 Qs]"
 url: https://securityreviewready.com/resources/templates/vendor-security-questionnaire-excel
-description: "Use this 68-question vendor security questionnaire Excel template mapped to SOC 2 and ISO 27001 controls—ready for buyer audits or AI auto-fill."
+description: "Use this 68-question vendor security questionnaire Excel template mapped to SOC 2 and ISO 27001 controls, ready for buyer audits or AI auto-fill."
 ---
 
-Excel Template & Control SchemaUpdated December 2026
+Excel Template & Control SchemaUpdated December 26, 2026
 # Vendor Security Questionnaire Excel Template: 68-Question Standard Framework
 
-This vendor security questionnaire Excel template gives buyers and B2B SaaS security teams 68 pre-mapped assessment rows across Governance, Identity & Access, Cryptography, AppSec, Incident Response, Business Continuity, and Sub-processors—each paired with SOC 2 Type II and ISO 27001 control mappings.
+This vendor security questionnaire Excel template gives buyers and B2B SaaS security teams 68 pre-mapped assessment rows across Governance, Identity & Access, Cryptography, AppSec, Incident Response, Business Continuity, and Sub-processors, each paired with SOC 2 Type II and ISO 27001 control mappings.
 
 Every row includes standardized response columns (Question ID, Domain, Control Requirement, Vendor Status Dropdown, Implementation Note, and Required Evidence Citation) so procurement analysts can score suppliers consistently without formatting friction.
 AuthorSecurity Review Ready Team
@@ -57,13 +57,13 @@ Structure Sheet 1 (Assessment_68Q) with the seven columns below so automated ris
 
 | Column | Header Name | Validation & Engineering Rule |
 | --- | --- | --- |
-| Column A | Question ID | Immutable alphanumeric key (e.g., IAM-01). Used by VLOOKUP/XLOOKUP cross-tab scoring formulas. |
+| Column A | Question ID | Immutable alphanumeric key (e.g. IAM-01). Used by VLOOKUP/XLOOKUP cross-tab scoring formulas. |
 | Column B | Domain | Controlled domain label matching the Executive Summary pivot table (one of 8 canonical domains). |
 | Column C | Control Requirement | Locked question text. Vendors never edit this cell. |
 | Column D | SOC 2 / ISO Mapping | Pre-mapped Trust Services Criteria (CC6–CC9, A1, C1) and ISO/IEC 27001:2022 Annex A control IDs. |
 | Column E | Vendor Status Dropdown | Strict Excel Data Validation list: Yes \| Partial \| No \| N/A. Never overwrite with prose. |
 | Column F | Implementation Note | Concise 2–4 sentence factual explanation describing how the control operates in production. |
-| Column G | Required Evidence Citation | Exact document title, section header, and page number (e.g., SOC 2 Type II, Section IV, p. 34). |
+| Column G | Required Evidence Citation | Exact document title, section header, and page number (e.g. SOC 2 Type II, Section IV, p. 34). |
 
 ## Copyable Vendor Security Questionnaire Excel Framework (34 Core Rows)
 
@@ -79,7 +79,7 @@ Copy this core 34-row control table directly into Excel or Google Sheets as your
 | IAM-01 | Identity & Access | Does the product support enterprise Single Sign-On (SAML 2.0 or OIDC) for customer users without requiring a higher-tier security tax on baseline plans? | SOC 2 CC6.1 / ISO 27001 A.5.17 | SSO configuration documentation & supported IdP matrix |
 | IAM-02 | Identity & Access | Is Multi-Factor Authentication (MFA) enforced by default for 100% of workforce access to source control, cloud consoles, CI/CD, and production environments? | SOC 2 CC6.1 / ISO 27001 A.8.5 | Okta/IdP MFA enforcement policy screenshot & zero-exception audit |
 | IAM-03 | Identity & Access | Are user accounts automatically provisioned and deprovisioned via SCIM 2.0, and are terminated employees revoked within 4 hours of offboarding? | SOC 2 CC6.2 / ISO 27001 A.5.18 | SCIM API guide & HR-to-IdP automated revocation workflow log |
-| IAM-04 | Identity & Access | Is production administrative access restricted to ephemeral, just-in-time (JIT) privileged sessions requiring peer approval and MFA? | SOC 2 CC6.3 / ISO 27001 A.8.2 | PAM/JIT workflow config (e.g., Teleport, AWS SSO) & session audit log |
+| IAM-04 | Identity & Access | Is production administrative access restricted to ephemeral, just-in-time (JIT) privileged sessions requiring peer approval and MFA? | SOC 2 CC6.3 / ISO 27001 A.8.2 | PAM/JIT workflow config (e.g. Teleport, AWS SSO) & session audit log |
 | IAM-05 | Identity & Access | Are user access reviews across production databases, cloud IAM, and critical SaaS applications performed and signed off at least quarterly? | SOC 2 CC6.2 / ISO 27001 A.5.18 | Most recent quarterly user access review ticket & sign-off sheet |
 | IAM-06 | Identity & Access | Does the application enforce Role-Based Access Control (RBAC) with granular least-privilege roles and audit-logged permission changes? | SOC 2 CC6.3 / ISO 27001 A.5.15 | RBAC role matrix & immutable permission change audit trail sample |
 | CRY-01 | Cryptography | Is all customer data encrypted at rest using AES-256 (or equivalent FIPS 140-2/3 validated cipher) across primary databases, object storage, and backups? | SOC 2 CC6.7 / ISO 27001 A.8.24 | Cloud KMS encryption configuration & database encryption status output |
@@ -87,7 +87,7 @@ Copy this core 34-row control table directly into Excel or Google Sheets as your
 | CRY-03 | Cryptography | Are cryptographic encryption keys managed in a dedicated HSM or cloud KMS with automated annual key rotation and strict separation from encrypted payloads? | SOC 2 CC6.1 / ISO 27001 A.8.24 | Key Management Policy & KMS automatic rotation policy config |
 | CRY-04 | Cryptography | How is customer tenant data logically or physically isolated in multi-tenant environments to prevent cross-tenant data leakage? | SOC 2 CC6.6 / ISO 27001 A.8.22 | Multi-tenant architecture diagram & row-level security/tenant-ID isolation test |
 | APP-01 | AppSec & Vuln Mgmt | Does an independent CREST- or OSCP-certified third party conduct an annual grey-box penetration test covering web applications, APIs, and cloud perimeter? | SOC 2 CC7.1 / ISO 27001 A.8.8 | Penetration test executive summary & remediation attestation (< 12 months) |
-| APP-02 | AppSec & Vuln Mgmt | What are your binding remediation SLAs for Critical (CVSS 9.0–10.0) and High (CVSS 7.0–8.9) vulnerabilities discovered in production or dependencies? | SOC 2 CC7.1 / ISO 27001 A.8.8 | Vulnerability Management Policy (e.g., Critical <= 7 days, High <= 30 days) |
+| APP-02 | AppSec & Vuln Mgmt | What are your binding remediation SLAs for Critical (CVSS 9.0–10.0) and High (CVSS 7.0–8.9) vulnerabilities discovered in production or dependencies? | SOC 2 CC7.1 / ISO 27001 A.8.8 | Vulnerability Management Policy (e.g. Critical <= 7 days, High <= 30 days) |
 | APP-03 | AppSec & Vuln Mgmt | Are automated SAST, DAST, container image scanning, and Software Composition Analysis (SCA) gates enforced in CI/CD prior to production deployment? | SOC 2 CC8.1 / ISO 27001 A.8.25 | CI/CD pipeline security workflow config & blocking policy rules |
 | APP-04 | AppSec & Vuln Mgmt | Does every production code and infrastructure-as-code change require mandatory peer review, automated test passage, and separation of duties? | SOC 2 CC8.1 / ISO 27001 A.8.32 | Branch protection rules screenshot showing required approvals & no direct push |
 | APP-05 | AppSec & Vuln Mgmt | Are production secrets and API credentials stored exclusively in a dedicated secrets manager rather than source code repositories or environment files? | SOC 2 CC6.1 / ISO 27001 A.8.25 | Secrets scanning pre-commit/CI configuration & vault architecture note |
@@ -109,10 +109,10 @@ Figure 2: Auto-populating all 68 Excel rows directly from uploaded SOC 2 reports
 ## Excel Formatting Rules: Protecting Data Validation & Scoring Macros
 
 The single most common reason a vendor questionnaire gets rejected back to the supplier is spreadsheet schema corruption. Enterprise TPRM teams embed =COUNTIFS(), =SUMPRODUCT(), and VBA macros inside their Excel workbooks to auto-calculate inherent vs. residual risk scores. Follow these strict formatting rules when authoring or completing a .xlsx assessment:
-Never overwrite Data Validation dropdowns with free prose: If the Status cell (Column E) restricts values to Yes | Partial | No | N/A, pasting a sentence like “Yes, enforced via Okta SAML” breaks conditional formatting and causes the summary tab to score the row as zero or throw #VALUE!. Always select the exact enum token and place explanatory context in the adjacent Implementation Note column.Do not merge cells, insert rows, or rename worksheet tabs: Buyer scoring tabs reference exact cell ranges (for example, Assessment_68Q!E2:E69) and hidden lookup sheets (_ValidationLists). Converting .xlsx to CSV or Google Sheets and re-exporting often strips hidden data-validation ranges and breaks XML workbook metadata.Separate narrative commentary from evidence citations: Keep Implementation Notes concise (2–4 sentences describing technical scope, e.g., “AES-256-GCM at rest via AWS KMS with 365-day automated key rotation”) and isolate audit pointers inside the Required Evidence Citation column so reviewers can verify claims in seconds.Sanitize leading formula characters in text cells: Never start an Implementation Note with =, +, -, or @ (such as bullet lists starting with - MFA enabled). Excel interprets unescaped leading hyphens or equals signs as live formulas, triggering #NAME? errors or security scanner warnings.
+Never overwrite Data Validation dropdowns with free prose: If the Status cell (Column E) restricts values to Yes | Partial | No | N/A, pasting a sentence like “Yes, enforced via Okta SAML” breaks conditional formatting and causes the summary tab to score the row as zero or throw #VALUE!. Always select the exact enum token and place explanatory context in the adjacent Implementation Note column.Do not merge cells, insert rows, or rename worksheet tabs: Buyer scoring tabs reference exact cell ranges (for example, Assessment_68Q!E2:E69) and hidden lookup sheets (_ValidationLists). Converting .xlsx to CSV or Google Sheets and re-exporting often strips hidden data-validation ranges and breaks XML workbook metadata.Separate narrative commentary from evidence citations: Keep Implementation Notes concise (2–4 sentences describing technical scope, e.g. “AES-256-GCM at rest via AWS KMS with 365-day automated key rotation”) and isolate audit pointers inside the Required Evidence Citation column so reviewers can verify claims in seconds.Sanitize leading formula characters in text cells: Never start an Implementation Note with =, +, -, or @ (such as bullet lists starting with - MFA enabled). Excel interprets unescaped leading hyphens or equals signs as live formulas, triggering #NAME? errors or security scanner warnings.
 ## How Buyers Score and Vendors Auto-Fill All 68 Rows
 
-For procurement and GRC analysts, this 68-row workbook acts as a deterministic triage gate before granting production API or PII access. Rows marked No or Partial on Tier-1 controls—such as MFA enforcement (IAM-02), annual pen testing (APP-01), or zero-retention AI (AI-02)—trigger either a compensating-control addendum or a pre-contract remediation SLA. For full scoring rubrics and risk-tier weighting formulas, see our Vendor Security Questionnaire Guide.
+For procurement and GRC analysts, this 68-row workbook acts as a deterministic triage gate before granting production API or PII access. Rows marked No or Partial on Tier-1 controls, such as MFA enforcement (IAM-02), annual pen testing (APP-01), or zero-retention AI (AI-02), trigger either a compensating-control addendum or a pre-contract remediation SLA. For full scoring rubrics and risk-tier weighting formulas, see our Vendor Security Questionnaire Guide.
 
 ### 3-Step Automated Excel Completion Workflow
 

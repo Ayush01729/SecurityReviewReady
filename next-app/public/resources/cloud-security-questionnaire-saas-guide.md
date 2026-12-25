@@ -1,16 +1,16 @@
 ---
-title: "Cloud Security Questionnaire: SaaS Guide [2026]"
+title: "Cloud Security Questionnaire: SaaS Guide [2027]"
 url: https://securityreviewready.com/resources/cloud-security-questionnaire-saas-guide
 description: "Pass any cloud security questionnaire fast. Covers AWS/GCP multi-tenancy, KMS encryption, data residency, IAM controls, and 15 sample answers."
 ---
 
-Cloud Architecture & CAIQ Playbook · 2026 Edition
-# Cloud Security Questionnaire: SaaS Guide for Enterprise Reviews (2026)
+Cloud Architecture & CAIQ Playbook · 2027 Edition
+# Cloud Security Questionnaire: SaaS Guide for Enterprise Reviews (2027)
 
 A cloud security questionnaire evaluates how a SaaS vendor secures cloud infrastructure (AWS, GCP, Azure) across multi-tenant data isolation, cryptography/KMS key management, IAM least privilege, vulnerability scanning, and data residency before production onboarding.
 
 Enterprise IT buyers pair cloud security questionnaires with CSA CAIQ v4 controls and Shared Responsibility proof. Below are the 5 cloud architecture domains buyers audit, 15 sample cloud Q&As, and how to cite AWS/GCP + SOC 2 controls accurately.
-By Security Review Ready Team•Updated December 6, 2026•Covers AWS, GCP, Azure & CSA CAIQ v4Figure 1: Correctly documenting AWS/GCP physical security inheritance vs SaaS IAM and KMS responsibilities.
+By Security Review Ready Team•Updated December 26, 2026•Covers AWS, GCP, Azure & CSA CAIQ v4Figure 1: Correctly documenting AWS/GCP physical security inheritance vs SaaS IAM and KMS responsibilities.
 ## 5 Cloud Architecture Domains Enterprise Buyers Audit
 
 Unlike general corporate risk reviews, a cloud security questionnaire inspects the exact runtime boundaries of your production workloads. Security architects typically cross-reference your answers against your SOC 2 security questionnaire evidence and the CSA CAIQ v4 framework to confirm where hyperscaler responsibility ends and your SaaS engineering team's controls begin.
@@ -25,7 +25,7 @@ Verification of TLS 1.2/1.3 enforcement for public and internal traffic alongsid
 
 ### 3. Identity, Access Governance & Workload IAM
 
-Controls covering SAML/OIDC SSO, hardware FIDO2 MFA, ephemeral privilege elevation for SREs, and automated offboarding. Modern reviewers equally scrutinize non-human identities—expect questions on IRSA, GitHub OIDC, and zero static AWS keys.
+Controls covering SAML/OIDC SSO, hardware FIDO2 MFA, ephemeral privilege elevation for SREs, and automated offboarding. Modern reviewers equally scrutinize non-human identities, expect questions on IRSA, GitHub OIDC, and zero static AWS keys.
 
 ### 4. VPC Segmentation & Vulnerability Management
 
@@ -51,7 +51,7 @@ Generic answers like “Encrypted in AWS” or “Handled by Google Cloud” tri
 | VPC Segmentation | How is your cloud network segmented between public ingress, application compute, and data stores? | Production runs in an isolated VPC with public subnets restricted to managed load balancers and NAT gateways. Application containers run in private subnets, and relational databases and caches reside in isolated database subnets with zero public IP addresses and explicit Security Group allowlists. | Terraform VPC CIDR & Route Tables; AWS Security Hub Report; CAIQ IVS-07 |
 | WAF & DDoS | What controls protect cloud APIs against Layer 7 attacks and volumetric DDoS? | Public endpoints sit behind AWS WAF and AWS Shield (or Cloudflare/GCP Cloud Armor) enforcing OWASP Core Rule Set filtering, per-IP and per-tenant rate limiting, bot mitigation, and automated L3/L4 DDoS absorption. | WAF Managed Rule Group Terraform; DDoS Runbook; SOC 2 CC6.6 |
 | Container Scanning | How are container images and cloud dependencies scanned before production deployment? | Every pull request and container build is scanned with Trivy and Snyk in CI/CD, plus continuous runtime scanning in AWS ECR. Builds containing Critical or High CVEs with available fixes are automatically blocked from merging or deploying. | CI Pipeline Gate YAML; ECR Enhanced Scanning Export; SOC 2 CC7.1 |
-| Secrets Management | Where are API tokens, database credentials, and signing keys stored and rotated? | Application secrets are stored encrypted in AWS Secrets Manager (or GCP Secret Manager) and injected into memory at runtime—never committed to Git or baked into container images. Database credentials rotate automatically every 30 days, and pre-commit secret scanning blocks accidental leaks. | Secrets Manager Rotation Config; GitHub Secret Scanning Log; CAIQ CEK-02 |
+| Secrets Management | Where are API tokens, database credentials, and signing keys stored and rotated? | Application secrets are stored encrypted in AWS Secrets Manager (or GCP Secret Manager) and injected into memory at runtime, never committed to Git or baked into container images. Database credentials rotate automatically every 30 days, and pre-commit secret scanning blocks accidental leaks. | Secrets Manager Rotation Config; GitHub Secret Scanning Log; CAIQ CEK-02 |
 | US / EU Data Residency | Can you guarantee customer data remains pinned inside US or EU cloud regions? | Yes. Customers select either our US (AWS us-east-1) or EU (AWS eu-central-1, Frankfurt) data plane at provisioning. Database instances, object buckets, search indexes, and automated snapshots are locked to that region via AWS Organizations Service Control Policies (SCPs) denying cross-region replication. | AWS SCP Region-Lock Policy; Sub-processor Regional Matrix; GDPR SCCs |
 | Logging & Drift | How do you detect unauthorized cloud configuration changes or suspicious API activity? | AWS CloudTrail, VPC Flow Logs, and Kubernetes audit logs stream to an immutable, WORM-locked central logging account monitored by AWS GuardDuty and our SIEM. Terraform drift detection runs daily to alert on out-of-band console modifications. | CloudTrail Multi-Region Config; GuardDuty Alerting SLA; SOC 2 CC7.2 |
 | Backups & Deletion | What are your cloud backup schedules, RPO/RTO targets, and tenant data deletion guarantees? | Production databases take automated encrypted snapshots every 24 hours with continuous point-in-time recovery (PITR) logs retained for 35 days (RPO <= 15 minutes, RTO <= 4 hours). Upon contract termination, tenant records are purged from active stores within 30 days and aged out of immutable backups within 35 days. | RDS Backup Retention Terraform; DR Tabletop Test Log; SOC 2 A1.2 |
@@ -65,14 +65,14 @@ Enterprise InfoSec teams routinely approve well-architected multi-tenant SaaS pl
 
 ### Proving Strong Multi-Tenant Isolation
 
-- Cite database-enforced isolation (e.g., PostgreSQL Row-Level Security bound to session variables set from verified JWT claims) rather than application-level WHERE tenant_id = ? filters alone.
+- Cite database-enforced isolation (e.g. PostgreSQL Row-Level Security bound to session variables set from verified JWT claims) rather than application-level WHERE tenant_id = ? filters alone.
 - Document automated integration tests in CI that attempt cross-tenant IDOR reads on every pull request.
 - Explain tenant-scoped object prefixes in S3/GCS and separate Redis keyspaces or cache namespaces so cached payloads never bleed across organizations.
 
 ### Clarifying KMS vs. True BYOK / Dedicated VPC
 
 - If you use vendor-managed AWS/GCP KMS keys, say so explicitly and highlight envelope encryption with per-tenant KMS Encryption Contexts (aws:kms:EncryptionContext).
-- Distinguish between BYOK / CMK (customer controls the AWS KMS key policy and can revoke decryption) and HYOK (key never leaves customer HSM)—most SaaS apps only support CMK.
+- Distinguish between BYOK / CMK (customer controls the AWS KMS key policy and can revoke decryption) and HYOK (key never leaves customer HSM), most SaaS apps only support CMK.
 - If single-tenant deployment is roadmap-only or requires an Enterprise ACV minimum, state that transparently as a scoped commercial option rather than a baseline feature.
 
 ## 2. Citing Terraform & IaC Evidence Alongside Your SOC 2 Report
@@ -93,7 +93,7 @@ Cite aws_db_instance attributes: publicly_accessible = false, storage_encrypted 
 
 Passwordless CI/CD & Workload IAM (CC6.2 / IAM-09)
 
-Point to GitHub Actions id-token: write OIDC trust policies and EKS IRSA annotations—proving zero static IAM user keys exist in CI secrets.
+Point to GitHub Actions id-token: write OIDC trust policies and EKS IRSA annotations, proving zero static IAM user keys exist in CI secrets.
 
 Policy-as-Code & Drift Checks (CC7.1 / CCC-04)
 
@@ -109,7 +109,7 @@ To pass GDPR and enterprise cross-border data transfer audits cleanly, structure
 
 ### Layer A: Data-Plane Pinning (Primary Stores, Search, AI & Backups)
 
-Specify exact cloud regions for every stateful component—for example, AWS us-east-1 / us-west-2 for US workspaces and eu-central-1 (Frankfurt) or GCP europe-west3 for EU workspaces. Explicitly confirm that automated RDS snapshots, S3/GCS replicas, search indexes, and regional AI/LLM endpoints remain restricted to the selected region via AWS Organizations Service Control Policies (SCPs) or GCP Organization Policy constraints.
+Specify exact cloud regions for every stateful component, for example, AWS us-east-1 / us-west-2 for US workspaces and eu-central-1 (Frankfurt) or GCP europe-west3 for EU workspaces. Explicitly confirm that automated RDS snapshots, S3/GCS replicas, search indexes, and regional AI/LLM endpoints remain restricted to the selected region via AWS Organizations Service Control Policies (SCPs) or GCP Organization Policy constraints.
 
 ### Layer B: Control-Plane Metadata & Telemetry Boundaries
 
@@ -122,7 +122,7 @@ EU buyers almost always ask whether US-based engineers can view EU production da
 ## Pre-Submission Cloud Questionnaire Verification Checklist
 
 Before returning a completed cloud workbook or CAIQ v4 spreadsheet to a prospective enterprise buyer, verify these six consistency checks across engineering and GRC:
-Every control claim maps to a named artifact (SOC 2 section, Terraform module, or AWS Config rule)—never leave unsupported 'Yes' cells.Multi-tenant vs. single-tenant wording matches your Master Services Agreement (MSA) and Trust Center disclosures.TLS versions, KMS rotation intervals, and backup RPO/RTO numbers match actual production settings.EU/US sub-processor regions align with your Data Processing Addendum (DPA) and privacy notice.All AWS account IDs, ARNs, and internal hostnames are redacted from attached architecture diagrams.Breach notification SLAs (24h, 48h, or 72h) match your legal security addendum word-for-word.See how evidence-cited automation works Review our security & zero-retention architecture
+Every control claim maps to a named artifact (SOC 2 section, Terraform module, or AWS Config rule), never leave unsupported 'Yes' cells.Multi-tenant vs. single-tenant wording matches your Master Services Agreement (MSA) and Trust Center disclosures.TLS versions, KMS rotation intervals, and backup RPO/RTO numbers match actual production settings.EU/US sub-processor regions align with your Data Processing Addendum (DPA) and privacy notice.All AWS account IDs, ARNs, and internal hostnames are redacted from attached architecture diagrams.Breach notification SLAs (24h, 48h, or 72h) match your legal security addendum word-for-word.See how evidence-cited automation works Review our security & zero-retention architecture
 ## Frequently Asked Questions
 
 ### What is a cloud security questionnaire?
@@ -139,7 +139,7 @@ Usually not by itself. While a SOC 2 Type II report proves operational complianc
 
 ### How should a multi-tenant startup answer questions about single-tenant deployment or BYOK?
 
-State clearly that the standard SaaS platform uses logical multi-tenant isolation rather than overclaiming single-tenancy. Document your compensating controls—such as tenant-scoped JWT claims, PostgreSQL Row-Level Security (RLS), and per-tenant KMS encryption contexts—and clarify whether dedicated VPC deployment or Customer-Managed Keys (CMK/BYOK) are available on an enterprise tier.
+State clearly that the standard SaaS platform uses logical multi-tenant isolation rather than overclaiming single-tenancy. Document your compensating controls, such as tenant-scoped JWT claims, PostgreSQL Row-Level Security (RLS), and per-tenant KMS encryption contexts, and clarify whether dedicated VPC deployment or Customer-Managed Keys (CMK/BYOK) are available on an enterprise tier.
 
 ### How can SaaS vendors answer cloud security questionnaires faster?
 
@@ -147,5 +147,5 @@ Centralize your cloud architecture specs, AWS/GCP shared responsibility matrices
 Free 24-Hour Questionnaire Evaluation
 ### Automate your next SaaS cloud security review in 24 hours
 
-Upload your AWS/GCP architecture documentation, sanitized Terraform policies, and SOC 2 report. We return 100% source-cited draft answers for your review — completely free.
+Upload your AWS/GCP architecture documentation, sanitized Terraform policies, and SOC 2 report. We return 100% source-cited draft answers for your review, completely free.
 Start Free Questionnaire Pilot100% Verified CitationsZero Public AI TrainingNo Credit Card Required

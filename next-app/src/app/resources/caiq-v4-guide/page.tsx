@@ -15,14 +15,14 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "What is CAIQ v4? Complete Guide & Controls [2026]",
+  title: "What is CAIQ v4? Complete Guide & Controls [2027]",
   description:
     "Complete CAIQ v4 guide covering all 261 CCM 4.0 controls across 17 domains, v3 vs v4 changes, sample answers, and automated citation workflows.",
   alternates: {
     canonical: "/resources/caiq-v4-guide",
   },
   openGraph: {
-    title: "What is CAIQ v4? Complete Guide & Controls [2026]",
+    title: "What is CAIQ v4? Complete Guide & Controls [2027]",
     description:
       "Complete CAIQ v4 guide covering all 261 CCM 4.0 controls across 17 domains, v3 vs v4 changes, sample answers, and automated citation workflows.",
     url: "https://securityreviewready.com/resources/caiq-v4-guide",
@@ -59,7 +59,7 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  "headline": "What is CAIQ v4? Complete Guide & Controls [2026]",
+  "headline": "What is CAIQ v4? Complete Guide & Controls [2027]",
   "description":
     "Complete CAIQ v4 guide covering all 261 CCM 4.0 controls across 17 domains, v3 vs v4 changes, sample answers, and automated citation workflows.",
   "author": {
@@ -74,7 +74,7 @@ const articleSchema = {
     "logo": "https://securityreviewready.com/icon.svg",
   },
   "datePublished": "2026-10-24T08:00:00+00:00",
-  "dateModified": "2026-12-06T00:00:00Z",
+  "dateModified": "2026-12-26T00:00:00Z",
   "mainEntityOfPage": "https://securityreviewready.com/resources/caiq-v4-guide",
 };
 
@@ -226,11 +226,11 @@ export default function CaiqV4GuidePage() {
                 <Clock className="w-3.5 h-3.5" />
                 12 min read
               </span>
-              <span>Updated December 2026</span>
+              <span>Updated December 26, 2026</span>
               <span>By Security Review Ready Team</span>
             </div>
             <h1 className="font-sans text-3xl sm:text-4xl lg:text-[42px] font-semibold tracking-tight text-[#1A1C19] leading-tight mb-5">
-              What is CAIQ v4? Complete Guide &amp; Controls [2026]
+              What is CAIQ v4? Complete Guide &amp; Controls [2027]
             </h1>
             <p className="text-base sm:text-lg text-[#1A1C19] leading-relaxed mb-4">
               CAIQ v4 (Consensus Assessments Initiative Questionnaire v4) is the Cloud Security Alliance&apos;s standardized 261-question vendor assessment mapped to the Cloud Controls Matrix (CCM v4.0) across 17 cloud security domains. Enterprise buyers require it to evaluate how SaaS and cloud vendors share security responsibilities.
@@ -527,7 +527,7 @@ export default function CaiqV4GuidePage() {
               <li className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-4 h-4 text-[#28664A] shrink-0 mt-0.5" />
                 <span>
-                  <strong className="text-[#1A1C19]">Attach Audit Criteria Citations:</strong> Enterprise reviewers reject unsubstantiated &quot;Yes&quot; responses. Cite the exact SOC 2 Trust Services Criteria (e.g., <code>CC6.1</code>, <code>CC6.6</code>, <code>CC8.1</code>) or ISO 27001 Annex A control supporting the answer.
+                  <strong className="text-[#1A1C19]">Attach Audit Criteria Citations:</strong> Enterprise reviewers reject unsubstantiated &quot;Yes&quot; responses. Cite the exact SOC 2 Trust Services Criteria (e.g. <code>CC6.1</code>, <code>CC6.6</code>, <code>CC8.1</code>) or ISO 27001 Annex A control supporting the answer.
                 </span>
               </li>
               <li className="flex items-start gap-2.5">

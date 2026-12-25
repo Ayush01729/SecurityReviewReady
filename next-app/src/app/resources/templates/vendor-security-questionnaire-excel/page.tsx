@@ -17,14 +17,14 @@ import {
 export const metadata: Metadata = {
   title: "Vendor Security Questionnaire Excel Template [68 Qs]",
   description:
-    "Use this 68-question vendor security questionnaire Excel template mapped to SOC 2 and ISO 27001 controls—ready for buyer audits or AI auto-fill.",
+    "Use this 68-question vendor security questionnaire Excel template mapped to SOC 2 and ISO 27001 controls, ready for buyer audits or AI auto-fill.",
   alternates: {
     canonical: "/resources/templates/vendor-security-questionnaire-excel",
   },
   openGraph: {
     title: "Vendor Security Questionnaire Excel Template [68 Qs]",
     description:
-      "Use this 68-question vendor security questionnaire Excel template mapped to SOC 2 and ISO 27001 controls—ready for buyer audits or AI auto-fill.",
+      "Use this 68-question vendor security questionnaire Excel template mapped to SOC 2 and ISO 27001 controls, ready for buyer audits or AI auto-fill.",
     url: "https://securityreviewready.com/resources/templates/vendor-security-questionnaire-excel",
     siteName: "Security Review Ready",
     type: "article",
@@ -76,7 +76,7 @@ const articleSchema = {
     },
   },
   "datePublished": "2026-11-24",
-  "dateModified": "2026-12-06",
+  "dateModified": "2026-12-26",
 };
 
 const DOMAINS = [
@@ -217,7 +217,7 @@ const FRAMEWORK_ROWS = [
     question:
       "Is production administrative access restricted to ephemeral, just-in-time (JIT) privileged sessions requiring peer approval and MFA?",
     mapping: "SOC 2 CC6.3 / ISO 27001 A.8.2",
-    evidence: "PAM/JIT workflow config (e.g., Teleport, AWS SSO) & session audit log",
+    evidence: "PAM/JIT workflow config (e.g. Teleport, AWS SSO) & session audit log",
   },
   {
     id: "IAM-05",
@@ -281,7 +281,7 @@ const FRAMEWORK_ROWS = [
     question:
       "What are your binding remediation SLAs for Critical (CVSS 9.0–10.0) and High (CVSS 7.0–8.9) vulnerabilities discovered in production or dependencies?",
     mapping: "SOC 2 CC7.1 / ISO 27001 A.8.8",
-    evidence: "Vulnerability Management Policy (e.g., Critical <= 7 days, High <= 30 days)",
+    evidence: "Vulnerability Management Policy (e.g. Critical <= 7 days, High <= 30 days)",
   },
   {
     id: "APP-03",
@@ -425,7 +425,7 @@ const EXCEL_COLUMNS = [
   {
     col: "Column A",
     header: "Question ID",
-    rule: "Immutable alphanumeric key (e.g., IAM-01). Used by VLOOKUP/XLOOKUP cross-tab scoring formulas.",
+    rule: "Immutable alphanumeric key (e.g. IAM-01). Used by VLOOKUP/XLOOKUP cross-tab scoring formulas.",
   },
   {
     col: "Column B",
@@ -455,7 +455,7 @@ const EXCEL_COLUMNS = [
   {
     col: "Column G",
     header: "Required Evidence Citation",
-    rule: "Exact document title, section header, and page number (e.g., SOC 2 Type II, Section IV, p. 34).",
+    rule: "Exact document title, section header, and page number (e.g. SOC 2 Type II, Section IV, p. 34).",
   },
 ];
 
@@ -498,13 +498,13 @@ export default function VendorSecurityQuestionnaireExcelPage() {
               <span className="px-2.5 py-0.5 rounded bg-[#EBF3EF] text-[#074E34] font-medium">
                 Excel Template &amp; Control Schema
               </span>
-              <span>Updated December 2026</span>
+              <span>Updated December 26, 2026</span>
             </div>
             <h1 className="font-sans text-3xl sm:text-4xl lg:text-[42px] font-semibold tracking-tight text-[#1A1C19] leading-tight mb-5">
               Vendor Security Questionnaire Excel Template: 68-Question Standard Framework
             </h1>
             <p className="text-base sm:text-lg text-[#1A1C19] leading-relaxed mb-4">
-              This vendor security questionnaire Excel template gives buyers and B2B SaaS security teams 68 pre-mapped assessment rows across Governance, Identity &amp; Access, Cryptography, AppSec, Incident Response, Business Continuity, and Sub-processors—each paired with SOC 2 Type II and ISO 27001 control mappings.
+              This vendor security questionnaire Excel template gives buyers and B2B SaaS security teams 68 pre-mapped assessment rows across Governance, Identity &amp; Access, Cryptography, AppSec, Incident Response, Business Continuity, and Sub-processors, each paired with SOC 2 Type II and ISO 27001 control mappings.
             </p>
             <p className="text-base text-[#566155] leading-relaxed">
               Every row includes standardized response columns (Question ID, Domain, Control Requirement, Vendor Status Dropdown, Implementation Note, and Required Evidence Citation) so procurement analysts can score suppliers consistently without formatting friction.
@@ -746,7 +746,7 @@ export default function VendorSecurityQuestionnaireExcelPage() {
                   <strong className="text-[#1A1C19]">
                     Separate narrative commentary from evidence citations:
                   </strong>{" "}
-                  Keep Implementation Notes concise (2–4 sentences describing technical scope, e.g., &ldquo;AES-256-GCM at rest via AWS KMS with 365-day automated key rotation&rdquo;) and isolate audit pointers inside the Required Evidence Citation column so reviewers can verify claims in seconds.
+                  Keep Implementation Notes concise (2–4 sentences describing technical scope, e.g. &ldquo;AES-256-GCM at rest via AWS KMS with 365-day automated key rotation&rdquo;) and isolate audit pointers inside the Required Evidence Citation column so reviewers can verify claims in seconds.
                 </div>
               </div>
               <div className="flex items-start gap-3">
@@ -767,7 +767,7 @@ export default function VendorSecurityQuestionnaireExcelPage() {
               How Buyers Score and Vendors Auto-Fill All 68 Rows
             </h2>
             <p className="text-sm sm:text-base text-[#566155] leading-relaxed">
-              For procurement and GRC analysts, this 68-row workbook acts as a deterministic triage gate before granting production API or PII access. Rows marked <code className="font-mono text-xs bg-[#EBF3EF] px-1.5 py-0.5 rounded text-[#074E34]">No</code> or <code className="font-mono text-xs bg-[#EBF3EF] px-1.5 py-0.5 rounded text-[#074E34]">Partial</code> on Tier-1 controls—such as MFA enforcement (<code className="font-mono text-xs">IAM-02</code>), annual pen testing (<code className="font-mono text-xs">APP-01</code>), or zero-retention AI (<code className="font-mono text-xs">AI-02</code>)—trigger either a compensating-control addendum or a pre-contract remediation SLA. For full scoring rubrics and risk-tier weighting formulas, see our{" "}
+              For procurement and GRC analysts, this 68-row workbook acts as a deterministic triage gate before granting production API or PII access. Rows marked <code className="font-mono text-xs bg-[#EBF3EF] px-1.5 py-0.5 rounded text-[#074E34]">No</code> or <code className="font-mono text-xs bg-[#EBF3EF] px-1.5 py-0.5 rounded text-[#074E34]">Partial</code> on Tier-1 controls, such as MFA enforcement (<code className="font-mono text-xs">IAM-02</code>), annual pen testing (<code className="font-mono text-xs">APP-01</code>), or zero-retention AI (<code className="font-mono text-xs">AI-02</code>), trigger either a compensating-control addendum or a pre-contract remediation SLA. For full scoring rubrics and risk-tier weighting formulas, see our{" "}
               <Link
                 href="/resources/vendor-security-questionnaire-guide"
                 className="text-[#074E34] underline underline-offset-2 hover:text-[#28664A]"

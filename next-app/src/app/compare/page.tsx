@@ -6,14 +6,14 @@ import { InlineCta } from "@/components/InlineCta";
 import { Scale, ArrowRight, ShieldCheck, CheckCircle2, HelpCircle } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Compare Security Questionnaire Software [2026]",
+  title: "Compare Security Questionnaire Software [2027]",
   description:
     "Side-by-side comparisons of Security Review Ready vs Conveyor, Whistic, SafeBase, Wolfia, Vanta, Responsive, and SecurityPal. See pricing & citations.",
   alternates: {
     canonical: "/compare",
   },
   openGraph: {
-    title: "Compare Security Questionnaire Software [2026]",
+    title: "Compare Security Questionnaire Software [2027]",
     description:
       "Honest, side-by-side comparisons of Security Review Ready against Conveyor, Whistic, Panorays, SafeBase, Responsive, and legacy vendor risk platforms.",
     url: "https://securityreviewready.com/compare",
@@ -94,7 +94,7 @@ const COMPARISONS = [
     competitor: "SafeBase",
     title: "SafeBase Alternative: Trust Center vs Questionnaire Engine",
     summary:
-      "Understand the difference between Trust Center platforms (SafeBase) and inbound questionnaire response engines (Security Review Ready) — and when you need both.",
+      "Understand the difference between Trust Center platforms (SafeBase) and inbound questionnaire response engines (Security Review Ready), and when you need both.",
     badge: "Platform Type Comparison",
   },
   {
@@ -116,17 +116,17 @@ const COMPARISONS = [
   {
     slug: "security-questionnaire-software-pricing",
     competitor: "Pricing Breakdown",
-    title: "Security Questionnaire Software Pricing: The 2026 Cost Matrix",
+    title: "Security Questionnaire Software Pricing: The 2027 Cost Matrix",
     summary:
       "Unvarnished comparison of annual contract costs, onboarding fees, and free-pilot options across Conveyor, Whistic, SafeBase, Loopio, and HyperComply.",
-    badge: "2026 Cost Guide",
+    badge: "2027 Cost Guide",
   },
   {
     slug: "conveyor-vs-safebase",
     competitor: "Conveyor vs SafeBase",
     title: "Conveyor vs SafeBase: Trust Center Deflection vs AI Intake",
     summary:
-      "Compare NDA-gated Trust Centers against AI questionnaire completion—and what happens when Fortune 500 buyers insist on custom Excel sheets.",
+      "Compare NDA-gated Trust Centers against AI questionnaire completion, and what happens when Fortune 500 buyers insist on custom Excel sheets.",
     badge: "Head-to-Head",
   },
   {
@@ -166,7 +166,7 @@ const COMPARISONS = [
     competitor: "OneTrust",
     title: "OneTrust Alternative: Clear Questionnaires Without Enterprise Bloat",
     summary:
-      "Answer customer security reviews—including OneTrust portal assessments—in 24 hours without deploying a multi-month GRC suite.",
+      "Answer customer security reviews, including OneTrust portal assessments, in 24 hours without deploying a multi-month GRC suite.",
     badge: "Lightweight GRC Alt",
   },
   {
@@ -200,6 +200,30 @@ const COMPARISONS = [
     summary:
       "Distinguish own-perimeter asset discovery (Microsoft Defender EASM) from supplier cyber scoring and vendor questionnaire workflows.",
     badge: "EASM vs TPRM",
+  },
+  {
+    slug: "whistic-pricing",
+    competitor: "Whistic Pricing",
+    title: "Whistic Pricing [2027]: Real Annual Costs & Limits",
+    summary:
+      "Observed public procurement benchmarks for Whistic annual tiers, onboarding fees, assessment volume caps, and lower-cost alternatives.",
+    badge: "2027 Pricing Guide",
+  },
+  {
+    slug: "vanta-vs-panorays",
+    competitor: "Vanta vs Panorays",
+    title: "Vanta vs Panorays [2027]: Internal GRC vs Buyer TPRM",
+    summary:
+      "Separate Vanta compliance monitoring from Panorays supplier attack surface scoring, plus how teams answer inbound buyer sheets fast.",
+    badge: "GRC vs TPRM",
+  },
+  {
+    slug: "responsehub-alternative",
+    competitor: "ResponseHub AI",
+    title: "ResponseHub Alternative [2027]: Pricing, Vaults & Excel",
+    summary:
+      "Fair side-by-side comparison of Security Review Ready ($100/mo start) vs ResponseHub AI ($149/mo start, 1 workspace cap) and real tradeoffs.",
+    badge: "Startup Alternative",
   },
 ];
 

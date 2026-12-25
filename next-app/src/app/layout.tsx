@@ -135,7 +135,10 @@ const jsonLd = {
       "sameAs": [
         "https://twitter.com/securityreviewready",
         "https://linkedin.com/company/securityreviewready",
-        "https://github.com/securityreviewready"
+        "https://github.com/securityreviewready",
+        "https://www.capterra.com/p/10294485/Security-Review-Ready/",
+        "https://www.producthunt.com/products/security-review-ready",
+        "https://www.saashub.com/security-review-ready"
       ],
       "contactPoint": {
         "@type": "ContactPoint",

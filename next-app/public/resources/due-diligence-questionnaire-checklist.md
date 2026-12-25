@@ -1,10 +1,10 @@
 ---
-title: "Due Diligence Checklist: 50-Point DDQ Guide [2026]"
+title: "Due Diligence Checklist [2027]: 50 DDQ Controls"
 url: https://securityreviewready.com/resources/due-diligence-questionnaire-checklist
-description: "Use this 50-point due diligence questionnaire checklist across 7 risk domains with exact evidence artifacts and a 1–5 DDQ maturity scoring rubric."
+description: "Use this 50-point due diligence questionnaire checklist with required SOC 2/ISO/NIST artifacts and a 1-5 vendor maturity scoring rubric."
 ---
 
-50-Point DDQ Checklist · Updated December 2026
+50-Point DDQ Checklist · Updated December 26, 2026
 # Due Diligence Questionnaire Checklist: 50 Essential Questions for Vendor Assessment
 
 Whether you are running third-party risk reviews for enterprise procurement or preparing your SaaS security packet to unblock a deal, a structured due diligence questionnaire checklist eliminates blind spots. Use this 50-point DDQ checklist with required evidence artifacts and a 1–5 scoring rubric to assess vendors consistently.
@@ -17,7 +17,7 @@ Figure 1: Auditing every DDQ checklist control against verifiable document excer
 
 A due diligence questionnaire checklist (often called a DDQ checklist or vendor due diligence checklist) is a structured control inventory used by information security, GRC, legal, and procurement teams to evaluate prospective software suppliers and acquisition targets before granting data or network access. Unlike informal ad-hoc email questions, a standardized checklist maps every inquiry to an objective control expectation and an auditable proof document.
 
-While massive industry templates like Shared Assessments SIG Core (850+ questions) or CSA CAIQ v4 (261 questions) make sense for heavily regulated banks or cloud infrastructure providers, most mid-market and enterprise SaaS evaluations perform faster with a targeted 50-question vendor risk questionnaire. On the vendor side, preparing source-cited answers to these 50 controls upfront—or indexing them via DDQ automation—prevents security reviews from delaying revenue by weeks.
+While massive industry templates like Shared Assessments SIG Core (850+ questions) or CSA CAIQ v4 (261 questions) make sense for heavily regulated banks or cloud infrastructure providers, most mid-market and enterprise SaaS evaluations perform faster with a targeted 50-question vendor risk questionnaire. On the vendor side, preparing source-cited answers to these 50 controls upfront (or indexing them via DDQ automation) prevents security reviews from delaying revenue by weeks.
 
 7 Assessment Domains · 50 Total Controls
 Security Controls10Data Privacy8Compliance & Certifications8Business Continuity6Access Management6Incident Response6Vendor Sub-Processing6
@@ -51,7 +51,7 @@ Required Evidence: Secure SDLC policy and CI/CD pipeline gate rules blocking cri
 SEC-06
 What enforceable remediation SLAs govern Critical, High, Medium, and Low vulnerabilities by CVSS score?
 
-Required Evidence: Patch & Vulnerability Management Policy specifying SLAs (e.g., Critical ≤ 7 days, High ≤ 14–30 days)
+Required Evidence: Patch & Vulnerability Management Policy specifying SLAs (e.g. Critical ≤ 7 days, High ≤ 14–30 days)
 SEC-07
 Are production environments logically isolated from corporate, development, and staging networks via deny-by-default firewall rules?
 
@@ -85,13 +85,13 @@ Can you fulfill Data Subject Access Requests (access, rectification, portability
 
 Required Evidence: Privacy Operations SOP verifying 30-day GDPR / 45-day CCPA fulfillment workflows
 PRV-04
-In which geographic jurisdictions is customer data hosted, and can customers enforce regional data residency pinning (e.g., US or EU)?
+In which geographic jurisdictions is customer data hosted, and can customers enforce regional data residency pinning (e.g. US or EU)?
 
 Required Evidence: Cloud region hosting schedule and contractual data residency terms
 PRV-05
 How is customer data logically segregated across multi-tenant relational databases, search indexes, caches, and object storage?
 
-Required Evidence: Multi-tenant architecture spec (e.g., PostgreSQL Row-Level Security or per-tenant key scoping)
+Required Evidence: Multi-tenant architecture spec (e.g. PostgreSQL Row-Level Security or per-tenant key scoping)
 PRV-06
 What is your committed data retention window and cryptographic deletion SLA (including backups) upon contract termination?
 
@@ -151,7 +151,7 @@ Required Evidence: BCP/DRP executive summary, review sign-off date, and crisis t
 BCP-02
 What are your defined Recovery Time Objective (RTO) and Recovery Point Objective (RPO) commitments for production workloads?
 
-Required Evidence: Service Level Agreement or DRP targets (e.g., RTO ≤ 4 hours, RPO ≤ 1 hour)
+Required Evidence: Service Level Agreement or DRP targets (e.g. RTO ≤ 4 hours, RPO ≤ 1 hour)
 BCP-03
 Are automated backups encrypted, stored across separate regions or availability zones, and protected with immutability locks?
 
@@ -255,7 +255,7 @@ Required Evidence: Acceptable Use Policy, SSO/CASB app-gating config, and procur
 Figure 2: Preparing your 50-point packet upfront cuts enterprise diligence back-and-forth from weeks to days.
 ## How to Score DDQ Responses
 
-Checking off “Yes” or “No” across a 50-point due diligence checklist masks operational risk—a startup with an unapproved draft policy looks identical on paper to an enterprise vendor with an unqualified SOC 2 Type II audit. Instead, grade every response on a 1–5 maturity scale based on implementation depth and independent proof. Vendors looking to consistently earn Level 4 and Level 5 ratings can follow our evidence-grounded response playbook.
+Checking off “Yes” or “No” across a 50-point due diligence checklist masks operational risk: a startup with an unapproved draft policy looks identical on paper to an enterprise vendor with an unqualified SOC 2 Type II audit. Instead, grade every response on a 1–5 maturity scale based on implementation depth and independent proof. Vendors looking to consistently earn Level 4 and Level 5 ratings can follow our evidence-grounded response playbook.
 
 | Score | Maturity Definition | Required Evidence | Procurement Outcome |
 | --- | --- | --- | --- |
@@ -263,11 +263,15 @@ Checking off “Yes” or “No” across a 50-point due diligence checklist mas
 | Score 2: Informal / Policy Only | Control is referenced in a draft policy or roadmap, but execution is manual, inconsistent, or lacks verifiable production scope. | Internal draft document or unverified Yes/No checkbox. | Conditional Review Only. Require contractual remediation SLA (30–90 days) before Tier 1/2 approval. |
 | Score 3: Defined & Implemented | Control is approved in policy and operating in production, verified through internal screenshots or point-in-time exports. | Signed internal policy plus configuration screenshots or sample logs. | Acceptable baseline for Tier 2 vendors; pair with compensating controls or annual review for Tier 1. |
 | Score 4: Measured & Audited | Control operates consistently under defined SLAs and has passed independent third-party testing within the last 12 months. | Unqualified SOC 2 Type II, ISO 27001 certificate, or CREST penetration test letter. | Approve for Tier 1 enterprise workloads under standard annual reassessment cadence. |
-| Score 5: Automated & Continuously Verified | Control is enforced programmatically—such as CI/CD CVE build gates, automated SCIM deprovisioning, or immutable KMS policies—with continuous telemetry. | Independent audit report plus automated compliance monitoring logs and live citations. | Fast-track approval. Benchmarks best-in-class enterprise readiness. |
+| Score 5: Automated & Continuously Verified | Control is enforced programmatically (such as CI/CD CVE build gates, automated SCIM deprovisioning, or immutable KMS policies) with continuous telemetry. | Independent audit report plus automated compliance monitoring logs and live citations. | Fast-track approval. Benchmarks best-in-class enterprise readiness. |
 
 Decision Thresholds & Critical Fail Gates
 
 Do not let a high average hide a single catastrophic gap. For Tier 1 vendors handling PII, financial records, or production credentials, require a minimum weighted average of 3.8 / 5.0 across all seven domains and enforce hard Score ≥ 3 gates on encryption at rest (SEC-01), TLS in transit (SEC-03), workforce MFA (ACC-01), tenant isolation (PRV-05), and breach notification SLAs (INC-02). Any Score 1 or Score 2 on a gate control triggers either a pre-signature remediation rider or formal CISO risk acceptance.
+
+## Mapping This DDQ Checklist to NIST CSF 2.0 and ISO 27001:2022
+
+Every domain in this 50-point checklist aligns with current supplier governance standards so your team can reuse one evidence library across buyer reviews. Access management, cryptography, logging, and incident SLAs map directly to the Supply Chain Risk Management (GV.SC) and core Protect, Detect, and Respond functions in our NIST vendor risk assessment questionnaire, while policy governance, subprocessor oversight, and annual audits cross-walk to Annex A supplier controls (A.5.19 through A.5.22) inside the ISO 27001 supplier security questionnaire. Mapping control IDs once lets procurement and GRC teams satisfy SOC 2, NIST CSF 2.0, and ISO 27001:2022 requests without duplicating evidence collection.
 
 ## Practitioner Field Notes: AI Subprocessors, Conditional Thresholds & Trust Center Parity
 
@@ -287,14 +291,14 @@ For deeper supply-chain tiering, combine these checks with our third-party risk 
 
 Enterprise buyers do not expect Score 5 across every line item on day one. Instead, security reviewers distinguish conditional approval bands from non-negotiable pass/fail gates:
 
-- Conditional approval band (3.2–3.7 weighted average): Tier 1 vendors with Score 2 or Score 3 on operational-automation rows—such as lacking automated SCIM deprovisioning (ACC-02) or formal quarterly restoration test logs (BCP-04)—typically win conditional sign-off when backed by a signed 30-to-90-day Security Remediation Rider and interim compensating controls (for example, SAML SSO enforcement plus manual monthly access recertification).
+- Conditional approval band (3.2–3.7 weighted average): Tier 1 vendors with Score 2 or Score 3 on operational-automation rows, such as lacking automated SCIM deprovisioning (ACC-02) or formal quarterly restoration test logs (BCP-04), typically win conditional sign-off when backed by a signed 30-to-90-day Security Remediation Rider and interim compensating controls (for example, SAML SSO enforcement plus manual monthly access recertification).
 - Hard Score < 3 disqualifiers: Buyers routinely block onboarding regardless of overall score if SEC-01 (AES-256 at rest), SEC-03 (TLS 1.2+), ACC-01 (workforce MFA), PRV-05 (tenant isolation), or INC-02 (24–72 hour breach notice) fall below Score 3.
 
 When a control sits at Level 2 or Level 3, structure the remediation commitment using a clean security questionnaire response template so buyer GRC and legal teams can approve the compensating control without extra follow-up cycles.
 
 ### 3. Cross-Checking DDQ Checklist Rows Against Live Trust Center Terms
 
-The fastest way to trigger a protracted legal redline—or fail a buyer audit—is a mismatch between the spreadsheet DDQ and the vendor's public Trust Center or DPA. Before exporting your final responses, run a three-way parity check:
+The fastest way to trigger a protracted legal redline, or fail a buyer audit, is a mismatch between the spreadsheet DDQ and the vendor's public Trust Center or DPA. Before exporting your final responses, run a three-way parity check:
 
 - Subprocessor registry parity: Verify that every vendor listed under SUB-01 matches the live Trust Center subprocessor table and DPA annex, including recently added AI infrastructure providers.
 - Audit boundary & bridge letter parity: Confirm the system name and product SKUs in your SOC 2 Type II report (CMP-01) cover the exact service being procured and that the Trust Center hosts a current bridge letter if the audit period closed over 90 days ago.
@@ -312,7 +316,7 @@ Issuing a 50-to-200 question assessment to a low-risk utility vendor with zero P
 
 ### 2Accepting bare 'Yes' checkboxes or 'industry best practices' claims without artifacts
 
-An unverified 'Yes' on encryption or incident notification has zero audit value. Every affirmative response on a DDQ checklist must cite a concrete artifact—a SOC 2 control reference, policy version and page number, or penetration test letter—otherwise reviewers must score it as Level 1 or Level 2 until proven.
+An unverified 'Yes' on encryption or incident notification has zero audit value. Every affirmative response on a DDQ checklist must cite a concrete artifact (a SOC 2 control reference, policy version and page number, or penetration test letter); otherwise reviewers must score it as Level 1 or Level 2 until proven.
 
 ### 3Overlooking audit report expiration dates, scope exclusions, and bridge letters
 
@@ -330,7 +334,7 @@ Copy-pasting answers across old Excel files breaks scoring macros and guarantees
 
 ### What should be included in a due diligence questionnaire checklist?
 
-A comprehensive due diligence questionnaire checklist should evaluate seven core vendor risk domains: Security Controls, Data Privacy, Compliance & Certifications, Business Continuity, Access Management, Incident Response, and Vendor Sub-Processing. Every question should pair a clear control requirement with the specific evidence artifact—such as a SOC 2 Type II report, penetration test summary, or DPA—needed to verify the response.
+A complete due diligence questionnaire checklist should evaluate seven core vendor risk domains: Security Controls, Data Privacy, Compliance & Certifications, Business Continuity, Access Management, Incident Response, and Vendor Sub-Processing. Every question should pair a clear control requirement with the specific evidence artifact (such as a SOC 2 Type II report, penetration test summary, or DPA) needed to verify the response.
 
 ### How many questions should a vendor DDQ checklist have?
 
@@ -376,5 +380,5 @@ How to Answer Security Questionnaires Fast
 Free 24-Hour Questionnaire Evaluation
 ### Complete your next 50-point DDQ in under 24 hours
 
-Have a due diligence questionnaire waiting on security review? Upload your SOC 2 Type II report, policies, and spreadsheet—get verified, page-cited draft answers ready for human sign-off free.
+Have a due diligence questionnaire waiting on security review? Upload your SOC 2 Type II report, policies, and spreadsheet to get verified, page-cited draft answers ready for human sign-off free.
 Run My DDQ Free100% Verified CitationsZero Public AI TrainingNo Credit Card Required

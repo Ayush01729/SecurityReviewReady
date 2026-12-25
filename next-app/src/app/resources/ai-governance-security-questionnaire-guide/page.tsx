@@ -19,14 +19,14 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "AI Security Questionnaire: 25 Questions [2026]",
+  title: "AI Security Questionnaire: 25 Questions [2027]",
   description:
     "Pass any AI security questionnaire with 25 model answers covering zero LLM training, sub-processor DPAs, ISO 42001, and prompt-injection safety.",
   alternates: {
     canonical: "/resources/ai-governance-security-questionnaire-guide",
   },
   openGraph: {
-    title: "AI Security Questionnaire: 25 Questions [2026]",
+    title: "AI Security Questionnaire: 25 Questions [2027]",
     description:
       "Pass any AI security questionnaire with 25 model answers covering zero LLM training, sub-processor DPAs, ISO 42001, and prompt-injection safety.",
     url: "https://securityreviewready.com/resources/ai-governance-security-questionnaire-guide",
@@ -54,11 +54,11 @@ const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
   "@id": "https://securityreviewready.com/resources/ai-governance-security-questionnaire-guide#article",
-  headline: "AI Governance Security Questionnaire Guide: What Enterprise Buyers Ask in 2026",
+  headline: "AI Governance Security Questionnaire Guide: What Enterprise Buyers Ask in 2027",
   description:
     "Pass any AI security questionnaire with 25 model answers covering zero LLM training, sub-processor DPAs, ISO 42001, and prompt-injection safety.",
   datePublished: "2026-11-27T00:00:00Z",
-  dateModified: "2026-12-06T00:00:00Z",
+  dateModified: "2026-12-26T00:00:00Z",
   author: { "@type": "Person", name: "Security Review Ready Team" },
   publisher: { "@type": "Organization", name: "Security Review Ready", url: "https://securityreviewready.com" },
   wordCount: 2920,
@@ -81,7 +81,7 @@ const faqSchema = {
       name: "What are the most critical questions asked on AI security reviews?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The top three critical questions are: (1) Are customer prompts, embeddings, or outputs ever used to train, fine-tune, or evaluate public or shared foundation models? (2) Which downstream LLM sub-processors (e.g., OpenAI Enterprise, Anthropic, Azure OpenAI, AWS Bedrock) are in scope, what regions process traffic, and do they enforce Zero Data Retention (ZDR)? and (3) How do RAG retrieval pipelines enforce document-level ACLs, prompt-injection defenses, and PII redaction?",
+        text: "The top three critical questions are: (1) Are customer prompts, embeddings, or outputs ever used to train, fine-tune, or evaluate public or shared foundation models? (2) Which downstream LLM sub-processors (e.g. OpenAI Enterprise, Anthropic, Azure OpenAI, AWS Bedrock) are in scope, what regions process traffic, and do they enforce Zero Data Retention (ZDR)? and (3) How do RAG retrieval pipelines enforce document-level ACLs, prompt-injection defenses, and PII redaction?",
       },
     },
     {
@@ -134,7 +134,7 @@ const aiQuestionnaireRows = [
     id: "AI-04",
     question: "Does your product retain prompts or completions in application logs, observability traces, or LLM eval datasets?",
     risk: "Shadow retention of sensitive payloads in Datadog, LangSmith, or S3 debug buckets.",
-    proof: "Logging redaction configuration, telemetry scrubbing rules, and retention TTL schedule (e.g., 0-day or 30-day masked logs).",
+    proof: "Logging redaction configuration, telemetry scrubbing rules, and retention TTL schedule (e.g. 0-day or 30-day masked logs).",
   },
   {
     id: "AI-05",
@@ -145,12 +145,12 @@ const aiQuestionnaireRows = [
   {
     id: "AI-06",
     question: "List every third-party AI sub-processor, model family, hosting provider, and inference region in your data flow.",
-    risk: "Unapproved shadow-AI routing (e.g., fallback APIs or unvetted wrapper SDKs) violating vendor risk policy.",
-    proof: "Published Sub-processor Register listing exact legal entities, model endpoints (e.g., AWS Bedrock us-east-1), and DPA links.",
+    risk: "Unapproved shadow-AI routing (e.g. fallback APIs or unvetted wrapper SDKs) violating vendor risk policy.",
+    proof: "Published Sub-processor Register listing exact legal entities, model endpoints (e.g. AWS Bedrock us-east-1), and DPA links.",
   },
   {
     id: "AI-07",
-    question: "How do you enforce regional data residency (e.g., EU-only or US-only) during LLM inference and embedding generation?",
+    question: "How do you enforce regional data residency (e.g. EU-only or US-only) during LLM inference and embedding generation?",
     risk: "Cross-border transfers violating GDPR Chapter V or customer localization mandates.",
     proof: "Terraform/CloudFormation endpoint pinning configs (Azure OpenAI regional deployments or Bedrock single-region profiles).",
   },
@@ -170,7 +170,7 @@ const aiQuestionnaireRows = [
     id: "AI-10",
     question: "How is customer data partitioned inside your vector database (dedicated cluster, index, namespace, or row-level security)?",
     risk: "Cross-tenant embedding collisions returning another customer's chunks in RAG responses.",
-    proof: "Vector DB schema spec (e.g., pgvector RLS policies or Pinecone tenant namespace enforcement) + integration test results.",
+    proof: "Vector DB schema spec (e.g. pgvector RLS policies or Pinecone tenant namespace enforcement) + integration test results.",
   },
   {
     id: "AI-11",
@@ -182,7 +182,7 @@ const aiQuestionnaireRows = [
     id: "AI-12",
     question: "What is the SLA for revoking vector embeddings when source document permissions change or a user is deprovisioned?",
     risk: "Stale vector permissions leaking revoked documents after Okta/SCIM offboarding.",
-    proof: "Webhook/CDC sync architecture diagram and measured propagation SLA (e.g., <5 minutes for ACL updates, <24h for hard deletes).",
+    proof: "Webhook/CDC sync architecture diagram and measured propagation SLA (e.g. <5 minutes for ACL updates, <24h for hard deletes).",
   },
   {
     id: "AI-13",
@@ -212,7 +212,7 @@ const aiQuestionnaireRows = [
     id: "AI-17",
     question: "Are sensitive fields (PII, PCI, API keys, secrets) redacted or tokenized before outbound LLM calls?",
     risk: "Unnecessary exposure of SSNs, tokens, or payment numbers to third-party inference APIs.",
-    proof: "Pre-inference DLP/NER pipeline spec (e.g., Presidio/regex tokenizers) and sample scrubbed payload logs.",
+    proof: "Pre-inference DLP/NER pipeline spec (e.g. Presidio/regex tokenizers) and sample scrubbed payload logs.",
   },
   {
     id: "AI-18",
@@ -286,10 +286,10 @@ export default function AiGovernanceQuestionnaireGuidePage() {
           <div className="border-b border-[#E7E5DE] pb-10 mb-10">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EBF3EF] border border-[#C2DDD0] text-[#074E34] text-xs font-mono font-medium mb-4">
               <Bot className="w-3.5 h-3.5" />
-              Emerging Compliance Framework · 2026 Guide
+              Emerging Compliance Framework · 2027 Guide
             </div>
             <h1 className="font-sans text-3xl sm:text-4xl font-semibold text-[#1A1C19] mb-4 leading-tight">
-              AI Governance Security Questionnaire Guide: What Enterprise Buyers Ask in 2026
+              AI Governance Security Questionnaire Guide: What Enterprise Buyers Ask in 2027
             </h1>
             <p className="text-[#566155] text-base sm:text-lg max-w-3xl leading-relaxed mb-4">
               An AI security questionnaire (or AI governance assessment) tests five core areas before an enterprise buys your AI-enabled SaaS: zero model training guarantees, downstream LLM sub-processor retention, tenant isolation, prompt-injection and DLP guardrails, and alignment with ISO/IEC 42001 and the EU AI Act.
@@ -447,10 +447,10 @@ export default function AiGovernanceQuestionnaireGuidePage() {
                   <strong className="text-[#1A1C19]">OpenAI API / Anthropic API:</strong> Standard commercial APIs still retain prompts and completions for up to 30 days for abuse monitoring by default. Unless you hold an executed <strong>Zero Data Retention (ZDR)</strong> addendum and disable stateful endpoints (such as Assistants/Files APIs where applicable), claiming &ldquo;zero retention&rdquo; is factually inaccurate and fails audit inspection.
                 </li>
                 <li>
-                  <strong className="text-[#1A1C19]">Azure OpenAI Service:</strong> Prompts remain inside your Azure subscription boundary, but buyers now inspect whether you deployed a <em>Standard Regional</em> endpoint (e.g., East US or Sweden Central) versus a <em>Global Standard</em> deployment that routes inference across geographies, and whether Microsoft&apos;s human abuse-monitoring exemption is formally approved on your subscription ID.
+                  <strong className="text-[#1A1C19]">Azure OpenAI Service:</strong> Prompts remain inside your Azure subscription boundary, but buyers now inspect whether you deployed a <em>Standard Regional</em> endpoint (e.g. East US or Sweden Central) versus a <em>Global Standard</em> deployment that routes inference across geographies, and whether Microsoft&apos;s human abuse-monitoring exemption is formally approved on your subscription ID.
                 </li>
                 <li>
-                  <strong className="text-[#1A1C19]">AWS Bedrock:</strong> Bedrock does not store prompts or use them to train base models, making it straightforward for VPC-centric reviews via AWS PrivateLink. However, enabling <em>Cross-Region Inference Profiles</em> (e.g., <code className="text-xs font-mono bg-[#FAF9F6] px-1.5 py-0.5 rounded border border-[#E7E5DE]">us.*</code> or <code className="text-xs font-mono bg-[#FAF9F6] px-1.5 py-0.5 rounded border border-[#E7E5DE]">eu.*</code>) can route inference across multiple AWS regions inside that geography—something regulated healthcare and financial buyers require you to disclose explicitly in your sub-processor table.
+                  <strong className="text-[#1A1C19]">AWS Bedrock:</strong> Bedrock does not store prompts or use them to train base models, making it straightforward for VPC-centric reviews via AWS PrivateLink. However, enabling <em>Cross-Region Inference Profiles</em> (e.g. <code className="text-xs font-mono bg-[#FAF9F6] px-1.5 py-0.5 rounded border border-[#E7E5DE]">us.*</code> or <code className="text-xs font-mono bg-[#FAF9F6] px-1.5 py-0.5 rounded border border-[#E7E5DE]">eu.*</code>) can route inference across multiple AWS regions inside that geography, something regulated healthcare and financial buyers require you to disclose explicitly in your sub-processor table.
                 </li>
               </ul>
               <p className="text-xs font-mono text-[#074E34] bg-[#EBF3EF]/60 border border-[#C2DDD0] rounded-lg px-3.5 py-2.5">
@@ -467,7 +467,7 @@ export default function AiGovernanceQuestionnaireGuidePage() {
                 </h3>
               </div>
               <p className="text-sm text-[#566155] leading-relaxed mb-3">
-                In Retrieval-Augmented Generation (RAG) applications, enterprise CISOs treat vector databases as a primary lateral-movement vector. Simply isolating Customer A and Customer B by a top-level <code className="text-xs font-mono bg-[#FAF9F6] px-1.5 py-0.5 rounded border border-[#E7E5DE]">tenant_id</code> is necessary—but no longer sufficient. Security reviewers test two distinct failure modes:
+                In Retrieval-Augmented Generation (RAG) applications, enterprise CISOs treat vector databases as a primary lateral-movement vector. Simply isolating Customer A and Customer B by a top-level <code className="text-xs font-mono bg-[#FAF9F6] px-1.5 py-0.5 rounded border border-[#E7E5DE]">tenant_id</code> is necessary, but no longer sufficient. Security reviewers test two distinct failure modes:
               </p>
               <div className="grid sm:grid-cols-2 gap-4 mb-4">
                 <div className="bg-[#FAF9F6] border border-[#E7E5DE] rounded-lg p-4">
@@ -479,7 +479,7 @@ export default function AiGovernanceQuestionnaireGuidePage() {
                 <div className="bg-[#FAF9F6] border border-[#E7E5DE] rounded-lg p-4">
                   <p className="text-xs font-semibold text-[#1A1C19] mb-1">Post-Filtering vs. Pre-Filtering</p>
                   <p className="text-xs text-[#566155] leading-relaxed">
-                    Retrieving top-K=20 nearest vectors globally and filtering ACLs in application memory leaks existence signals, degrades recall, and fails cleanly under high-cardinality permissions. Buyers expect <strong>native pre-retrieval metadata filtering</strong> (e.g., Postgres RLS or scoped Pinecone/Qdrant filters) executed inside the vector engine.
+                    Retrieving top-K=20 nearest vectors globally and filtering ACLs in application memory leaks existence signals, degrades recall, and fails cleanly under high-cardinality permissions. Buyers expect <strong>native pre-retrieval metadata filtering</strong> (e.g. Postgres RLS or scoped Pinecone/Qdrant filters) executed inside the vector engine.
                   </p>
                 </div>
               </div>
@@ -522,7 +522,7 @@ export default function AiGovernanceQuestionnaireGuidePage() {
               Audit-Defensible Sample Wording by AI Control Domain
             </h2>
             <p className="text-sm text-[#566155] leading-relaxed mb-6 max-w-3xl">
-              Use the model answer patterns below as a starting template—then replace bracketed endpoints, regions, and policy section numbers with your verified production facts so every claim matches your SOC 2 report and DPA.
+              Use the model answer patterns below as a starting template, then replace bracketed endpoints, regions, and policy section numbers with your verified production facts so every claim matches your SOC 2 report and DPA.
             </p>
 
             <div className="space-y-4">

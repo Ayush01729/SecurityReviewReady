@@ -20,14 +20,14 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "How It Works: Grounded Questionnaire AI [2026]",
+  title: "How It Works: Grounded Questionnaire AI [2027]",
   description:
     "See how Security Review Ready ingests SOC 2 reports and policies, drafts cited answers, and preserves Excel macros with human sign-off. Try free.",
   alternates: {
     canonical: "/how-it-works",
   },
   openGraph: {
-    title: "How It Works: Grounded Questionnaire AI [2026]",
+    title: "How It Works: Grounded Questionnaire AI [2027]",
     description:
       "A 3-stage architecture: verified evidence ingestion, grounded citation matching, and human-in-the-loop review.",
     url: "https://securityreviewready.com/how-it-works",

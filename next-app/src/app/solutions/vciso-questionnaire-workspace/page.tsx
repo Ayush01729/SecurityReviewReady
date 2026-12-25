@@ -18,14 +18,14 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "vCISO Questionnaire Workspace: Multi-Client [2026]",
+  title: "vCISO Questionnaire Workspace: Multi-Client [2027]",
   description:
     "Manage customer security questionnaires across 5–15 portfolio clients in isolated evidence vaults. Generate cited drafts 10x faster. Try free.",
   alternates: {
     canonical: "/solutions/vciso-questionnaire-workspace",
   },
   openGraph: {
-    title: "vCISO Questionnaire Workspace: Multi-Client [2026]",
+    title: "vCISO Questionnaire Workspace: Multi-Client [2027]",
     description:
       "Manage customer security questionnaires across 5–15 portfolio clients in isolated evidence vaults. Generate cited drafts 10x faster. Try free.",
     url: "https://securityreviewready.com/solutions/vciso-questionnaire-workspace",
@@ -62,7 +62,7 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "Article",
-  "headline": "vCISO Questionnaire Workspace: Multi-Client [2026]",
+  "headline": "vCISO Questionnaire Workspace: Multi-Client [2027]",
   "description":
     "Manage customer security questionnaires across 5–15 portfolio clients in isolated evidence vaults. Generate cited drafts 10x faster.",
   "author": {
@@ -79,7 +79,7 @@ const articleSchema = {
     },
   },
   "datePublished": "2026-11-24",
-  "dateModified": "2026-12-06",
+  "dateModified": "2026-12-26",
 };
 
 export default function VCISOWorkspacePage() {
@@ -178,7 +178,7 @@ export default function VCISOWorkspacePage() {
               How vCISOs Deliver 10x More Value
             </h2>
             <p className="text-sm text-[#566155] leading-relaxed mb-6">
-              Senior vCISO hours should go toward architecture reviews, tabletop exercises, and board risk alignment—not copying and pasting access-control paragraphs into Column E of an Excel workbook. Our{" "}
+              Senior vCISO hours should go toward architecture reviews, tabletop exercises, and board risk alignment, not copying and pasting access-control paragraphs into Column E of an Excel workbook. Our{" "}
               <Link href="/resources/vciso-multi-client-security-workflow" className="text-[#074E34] font-medium underline underline-offset-4 hover:text-[#28664A]">
                 multi-client vCISO security workflow
               </Link>{" "}
@@ -215,7 +215,7 @@ export default function VCISOWorkspacePage() {
               15-Minute Client Vault Onboarding Checklist
             </h2>
             <p className="text-sm sm:text-base text-[#566155] leading-relaxed mb-6">
-              Standing up a new portfolio company should happen during your kickoff week—not during a Friday afternoon deal emergency. Follow this 15-minute operational checklist whenever you onboard a new advisory client so every subsequent customer questionnaire runs deterministically from day one.
+              Standing up a new portfolio company should happen during your kickoff week, not during a Friday afternoon deal emergency. Follow this 15-minute operational checklist whenever you onboard a new advisory client so every subsequent customer questionnaire runs deterministically from day one.
             </p>
             <div className="bg-white border border-[#E7E5DE] rounded-xl p-6 sm:p-8 shadow-sm space-y-5">
               <div className="flex gap-4 items-start border-b border-[#E7E5DE]/60 pb-4">
@@ -227,7 +227,7 @@ export default function VCISOWorkspacePage() {
                     Provision Dedicated Tenant Namespace &amp; Retention Scope
                   </h3>
                   <p className="text-xs sm:text-sm text-[#566155] leading-relaxed">
-                    Create a named client vault mapped to the exact legal entity in your MSA/NDA (for example, <em>Acme Cloud Inc. — Production SaaS Scope</em>). Confirm whether subsidiaries or legacy on-prem environments are in scope before uploading any artifacts.
+                    Create a named client vault mapped to the exact legal entity in your MSA/NDA (for example, <em>Acme Cloud Inc. Production SaaS Scope</em>). Confirm whether subsidiaries or legacy on-prem environments are in scope before uploading any artifacts.
                   </p>
                 </div>
               </div>
@@ -283,7 +283,7 @@ export default function VCISOWorkspacePage() {
                     Configure Reviewer Roles &amp; Explicit Gap Escalation
                   </h3>
                   <p className="text-xs sm:text-sm text-[#566155] leading-relaxed">
-                    Assign read/upload rights to the client&apos;s deal desk or VP of Engineering and sign-off rights to the lead vCISO. Any question lacking verified evidence in the client&apos;s vault is automatically flagged as a remediation gap—making it effortless to turn sales blockers into billable roadmap items, as detailed in our guide on{" "}
+                    Assign read/upload rights to the client&apos;s deal desk or VP of Engineering and sign-off rights to the lead vCISO. Any question lacking verified evidence in the client&apos;s vault is automatically flagged as a remediation gap, making it effortless to turn sales blockers into billable roadmap items, as detailed in our guide on{" "}
                     <Link href="/resources/how-vcisos-handle-vendor-questionnaires" className="text-[#074E34] font-medium underline underline-offset-4 hover:text-[#28664A]">
                       how vCISOs handle vendor questionnaires
                     </Link>.
@@ -307,7 +307,7 @@ export default function VCISOWorkspacePage() {
               Fractional Practice Economics: Retainer Margin Impact
             </h2>
             <p className="text-sm sm:text-base text-[#566155] leading-relaxed mb-4">
-              Most vCISO firms bundle &ldquo;reasonable sales and security questionnaire support&rdquo; into fixed monthly retainers. When a portfolio company hits Series B and starts closing enterprise contracts, questionnaire volume jumps from one spreadsheet a quarter to three per week. Without automated citation drafting, senior security leaders spend unbillable evenings completing Excel tabs—or lose junior analyst bandwidth that could be billed on compliance implementations.
+              Most vCISO firms bundle &ldquo;reasonable sales and security questionnaire support&rdquo; into fixed monthly retainers. When a portfolio company hits Series B and starts closing enterprise contracts, questionnaire volume jumps from one spreadsheet a quarter to three per week. Without automated citation drafting, senior security leaders spend unbillable evenings completing Excel tabs, or lose junior analyst bandwidth that could be billed on compliance implementations.
             </p>
             <p className="text-sm sm:text-base text-[#566155] leading-relaxed mb-6">
               If you have been forced to buy separate single-company compliance subscriptions for every client just to access basic questionnaire autofill, compare the cost and isolation model in our breakdown of{" "}
@@ -464,7 +464,7 @@ export default function VCISOWorkspacePage() {
               Deep-Dive Playbooks for Advisory Practices
             </h2>
             <p className="text-sm sm:text-base text-[#566155] leading-relaxed mb-6">
-              Explore our practitioner guides on structuring multi-client questionnaire delivery, pricing advisory retainers, and migrating off single-tenant GRC add-ons—or{" "}
+              Explore our practitioner guides on structuring multi-client questionnaire delivery, pricing advisory retainers, and migrating off single-tenant GRC add-ons, or{" "}
               <Link href="/demo" className="text-[#074E34] font-medium underline underline-offset-4 hover:text-[#28664A]">
                 request a guided multi-client walkthrough
               </Link>.

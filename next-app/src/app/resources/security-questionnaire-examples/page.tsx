@@ -21,14 +21,14 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "50 Security Questionnaire Examples + Answers [2026]",
+  title: "50 Security Questionnaire Examples + Answers [2027]",
   description:
     "Browse 50 real security questionnaire examples with audit-proof answers, evidence docs, and 20 buyer red-flag checks. Copy or automate yours today.",
   alternates: {
     canonical: "/resources/security-questionnaire-examples",
   },
   openGraph: {
-    title: "50 Security Questionnaire Examples + Answers [2026]",
+    title: "50 Security Questionnaire Examples + Answers [2027]",
     description:
       "Browse 50 real security questionnaire examples with audit-proof answers, evidence docs, and 20 buyer red-flag checks. Copy or automate yours today.",
     url: "https://securityreviewready.com/resources/security-questionnaire-examples",
@@ -65,7 +65,7 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  "headline": "50 Security Questionnaire Examples + Answers [2026]",
+  "headline": "50 Security Questionnaire Examples + Answers [2027]",
   "description":
     "Browse 50 real security questionnaire examples with audit-proof answers, evidence docs, and 20 buyer red-flag checks. Copy or automate yours today.",
   "author": {
@@ -82,7 +82,7 @@ const articleSchema = {
     },
   },
   "datePublished": "2026-10-31",
-  "dateModified": "2026-12-06",
+  "dateModified": "2026-12-26",
 };
 
 const faqSchema = {
@@ -299,7 +299,7 @@ const EXAMPLES = [
     question: "Do you have 24/7 security monitoring, and what is your defined mean-time-to-detect (MTTD) a security event?",
     intent: "Evaluates whether threats are caught quickly or whether the organization relies on batch-review processes that leave incidents undetected for days.",
     evidence: "Security Operations Center (SOC) Service Agreement or On-Call Security Runbook.",
-    answer: "Yes. Security monitoring operates continuously with automated alerting for critical threat indicators. Anomalous authentication patterns, elevated privilege use, and data exfiltration indicators trigger real-time alerts to on-call security personnel. Our target mean-time-to-detect for high-severity alerts is under 15 minutes.",
+    answer: "Yes. Security monitoring operates continuously with automated alerting for critical threat indicators. Anomalous authentication patterns, improve privilege use, and data exfiltration indicators trigger real-time alerts to on-call security personnel. Our target mean-time-to-detect for high-severity alerts is under 15 minutes.",
   },
   {
     num: "22",
@@ -423,12 +423,12 @@ const BUYER_QUESTIONS = [
   },
   {
     q: "2. Where is customer data physically stored, and in which legal jurisdictions?",
-    good: "Names specific cloud regions (e.g., AWS us-east-1, eu-west-1) and confirms data does not leave those defined regions without explicit consent.",
+    good: "Names specific cloud regions (e.g. AWS us-east-1, eu-west-1) and confirms data does not leave those defined regions without explicit consent.",
     flag: "Cannot confirm data residency or gives vague answers like 'wherever our cloud provider chooses to route it.'",
   },
   {
     q: "3. What is your breach notification SLA, and is it contractual or best-effort?",
-    good: "States a specific timeframe (e.g., 48 hours or less) backed by a binding contractual commitment in the Data Processing Agreement (DPA).",
+    good: "States a specific timeframe (e.g. 48 hours or less) backed by a binding contractual commitment in the Data Processing Agreement (DPA).",
     flag: "Says they will notify 'as soon as reasonably practical' without a binding contractual deadline or financial remedy.",
   },
   {
@@ -556,7 +556,7 @@ export default function SecurityQuestionnaireExamplesPage() {
               <span className="px-2.5 py-0.5 rounded bg-[#EBF3EF] text-[#074E34] font-medium">
                 Control Matrix Reference
               </span>
-              <span>Updated December 2026</span>
+              <span>Updated December 26, 2026</span>
               <span>24 min read</span>
             </div>
             <h1 className="font-sans text-3xl sm:text-4xl lg:text-[44px] font-semibold tracking-tight text-[#1A1C19] leading-tight">
@@ -704,19 +704,19 @@ export default function SecurityQuestionnaireExamplesPage() {
               <div className="p-3.5 rounded bg-[#FAF9F6] border border-[#E7E5DE]">
                 <strong className="text-[#1A1C19] block mb-1">1. Direct Affirmation First</strong>
                 <span className="text-[#566155]">
-                  Start every response with an unequivocal "Yes," "No," or "Not Applicable" before providing technical detail.
+                  Start every response with an unequivocal &ldquo;Yes,&rdquo; &ldquo;No,&rdquo; or &ldquo;Not Applicable&rdquo; before providing technical detail.
                 </span>
               </div>
               <div className="p-3.5 rounded bg-[#FAF9F6] border border-[#E7E5DE]">
                 <strong className="text-[#1A1C19] block mb-1">2. Ground in Specific Proof</strong>
                 <span className="text-[#566155]">
-                  Pair claims with exact policy names and SOC 2 control numbers (e.g. "per SOC 2 Section CC6.1").
+                  Pair claims with exact policy names and SOC 2 control numbers (e.g. &ldquo;per SOC 2 Section CC6.1&rdquo;).
                 </span>
               </div>
               <div className="p-3.5 rounded bg-[#FAF9F6] border border-[#E7E5DE]">
                 <strong className="text-[#1A1C19] block mb-1">3. Avoid Marketing Fluff</strong>
                 <span className="text-[#566155]">
-                  Auditors look for objective architectural facts. Eliminate promotional phrasing like "world-class security."
+                  Auditors look for objective architectural facts. Eliminate promotional phrasing like &ldquo;world-class security.&rdquo;
                 </span>
               </div>
             </div>
@@ -725,7 +725,7 @@ export default function SecurityQuestionnaireExamplesPage() {
               <a href="https://cloudsecurityalliance.org/research/cloud-controls-matrix" target="_blank" rel="noopener noreferrer" className="text-[#28664A] underline underline-offset-2">Cloud Security Alliance (CSA)</a>
               {" "}and the{" "}
               <a href="https://sharedassessments.org/sig/" target="_blank" rel="noopener noreferrer" className="text-[#28664A] underline underline-offset-2">Shared Assessments SIG</a>
-              , the two most widely adopted security questionnaire standards in enterprise procurement.
+, the two most widely adopted security questionnaire standards in enterprise procurement.
             </p>
           </section>
 
@@ -803,7 +803,7 @@ export default function SecurityQuestionnaireExamplesPage() {
                   1. Real Rejection Triggers: Unexplained &ldquo;N/A&rdquo; &amp; Conflated Encryption Layers
                 </h3>
                 <p className="text-xs sm:text-sm text-[#566155] leading-relaxed">
-                  Entering a bare &ldquo;N/A&rdquo; on physical security, media sanitization, or backup encryption rows signals an incomplete review—analysts expect an explicit inheritance statement (for example, &ldquo;Inherited from AWS us-east-1 SOC 2 Type II data center controls&rdquo;). Equally common is answering a database column-level encryption question by citing TLS 1.3 in transit or disk-level EBS encryption without distinguishing transport encryption, storage-volume encryption, and application-layer field encryption.
+                  Entering a bare &ldquo;N/A&rdquo; on physical security, media sanitization, or backup encryption rows signals an incomplete review, analysts expect an explicit inheritance statement (for example, &ldquo;Inherited from AWS us-east-1 SOC 2 Type II data center controls&rdquo;). Equally common is answering a database column-level encryption question by citing TLS 1.3 in transit or disk-level EBS encryption without distinguishing transport encryption, storage-volume encryption, and application-layer field encryption.
                 </p>
               </div>
 
@@ -888,7 +888,7 @@ export default function SecurityQuestionnaireExamplesPage() {
             </p>
             <div className="p-4 rounded-lg bg-[#FAF9F6] border border-[#E7E5DE] text-xs sm:text-sm space-y-2 text-[#566155]">
               <strong className="text-[#1A1C19] block">The Recommended Framework:</strong>
-              <div>1. <strong>Acknowledge directly:</strong> State "No" or "Alternative Mitigating Control."</div>
+              <div>1. <strong>Acknowledge directly:</strong> State &ldquo;No&rdquo; or &ldquo;Alternative Mitigating Control.&rdquo;</div>
               <div>2. <strong>Explain compensating architecture:</strong> Outline how your current controls achieve the underlying security objective.</div>
               <div>3. <strong>State roadmap transparency:</strong> If the capability is scheduled for delivery, state the target release quarter without overcommitting.</div>
             </div>

@@ -21,16 +21,16 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Due Diligence Checklist: 50-Point DDQ Guide [2026]",
+  title: "Due Diligence Checklist [2027]: 50 DDQ Controls",
   description:
-    "Use this 50-point due diligence questionnaire checklist across 7 risk domains with exact evidence artifacts and a 1–5 DDQ maturity scoring rubric.",
+    "Use this 50-point due diligence questionnaire checklist with required SOC 2/ISO/NIST artifacts and a 1-5 vendor maturity scoring rubric.",
   alternates: {
     canonical: "/resources/due-diligence-questionnaire-checklist",
   },
   openGraph: {
-    title: "Due Diligence Checklist: 50-Point DDQ Guide [2026]",
+    title: "Due Diligence Checklist [2027]: 50 DDQ Controls",
     description:
-      "Use this 50-point due diligence questionnaire checklist across 7 risk domains with exact evidence artifacts and a 1–5 DDQ maturity scoring rubric.",
+      "Use this 50-point due diligence questionnaire checklist with required SOC 2/ISO/NIST artifacts and a 1-5 vendor maturity scoring rubric.",
     url: "https://securityreviewready.com/resources/due-diligence-questionnaire-checklist",
     siteName: "Security Review Ready",
     type: "article",
@@ -68,9 +68,9 @@ const articleSchema = {
   "@id": "https://securityreviewready.com/resources/due-diligence-questionnaire-checklist#article",
   "headline": "Due Diligence Questionnaire Checklist: 50 Essential Questions for Vendor Assessment",
   "description":
-    "Use this 50-point due diligence questionnaire checklist across 7 risk domains with exact evidence artifacts and a 1–5 DDQ maturity scoring rubric.",
+    "Use this 50-point due diligence questionnaire checklist with required SOC 2/ISO/NIST artifacts and a 1-5 vendor maturity scoring rubric.",
   "datePublished": "2026-11-27T00:00:00Z",
-  "dateModified": "2026-12-06T00:00:00Z",
+  "dateModified": "2026-12-26T00:00:00Z",
   "author": {
     "@type": "Person",
     "name": "Security Review Ready Team",
@@ -99,7 +99,7 @@ const faqSchema = {
       "name": "What should be included in a due diligence questionnaire checklist?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "A comprehensive due diligence questionnaire checklist should evaluate seven core vendor risk domains: Security Controls, Data Privacy, Compliance & Certifications, Business Continuity, Access Management, Incident Response, and Vendor Sub-Processing. Every question should pair a clear control requirement with the specific evidence artifact—such as a SOC 2 Type II report, penetration test summary, or DPA—needed to verify the response.",
+        "text": "A complete due diligence questionnaire checklist should evaluate seven core vendor risk domains: Security Controls, Data Privacy, Compliance & Certifications, Business Continuity, Access Management, Incident Response, and Vendor Sub-Processing. Every question should pair a clear control requirement with the specific evidence artifact (such as a SOC 2 Type II report, penetration test summary, or DPA) needed to verify the response.",
       },
     },
     {
@@ -187,7 +187,7 @@ const CHECKLIST_DOMAINS: ChecklistDomain[] = [
         id: "SEC-06",
         question:
           "What enforceable remediation SLAs govern Critical, High, Medium, and Low vulnerabilities by CVSS score?",
-        evidence: "Patch & Vulnerability Management Policy specifying SLAs (e.g., Critical ≤ 7 days, High ≤ 14–30 days)",
+        evidence: "Patch & Vulnerability Management Policy specifying SLAs (e.g. Critical ≤ 7 days, High ≤ 14–30 days)",
       },
       {
         id: "SEC-07",
@@ -244,14 +244,14 @@ const CHECKLIST_DOMAINS: ChecklistDomain[] = [
       {
         id: "PRV-04",
         question:
-          "In which geographic jurisdictions is customer data hosted, and can customers enforce regional data residency pinning (e.g., US or EU)?",
+          "In which geographic jurisdictions is customer data hosted, and can customers enforce regional data residency pinning (e.g. US or EU)?",
         evidence: "Cloud region hosting schedule and contractual data residency terms",
       },
       {
         id: "PRV-05",
         question:
           "How is customer data logically segregated across multi-tenant relational databases, search indexes, caches, and object storage?",
-        evidence: "Multi-tenant architecture spec (e.g., PostgreSQL Row-Level Security or per-tenant key scoping)",
+        evidence: "Multi-tenant architecture spec (e.g. PostgreSQL Row-Level Security or per-tenant key scoping)",
       },
       {
         id: "PRV-06",
@@ -349,7 +349,7 @@ const CHECKLIST_DOMAINS: ChecklistDomain[] = [
         id: "BCP-02",
         question:
           "What are your defined Recovery Time Objective (RTO) and Recovery Point Objective (RPO) commitments for production workloads?",
-        evidence: "Service Level Agreement or DRP targets (e.g., RTO ≤ 4 hours, RPO ≤ 1 hour)",
+        evidence: "Service Level Agreement or DRP targets (e.g. RTO ≤ 4 hours, RPO ≤ 1 hour)",
       },
       {
         id: "BCP-03",
@@ -559,7 +559,7 @@ const MATURITY_LEVELS = [
     label: "Automated & Continuously Verified",
     badgeClass: "bg-[#074E34] text-white",
     criteria:
-      "Control is enforced programmatically—such as CI/CD CVE build gates, automated SCIM deprovisioning, or immutable KMS policies—with continuous telemetry.",
+      "Control is enforced programmatically (such as CI/CD CVE build gates, automated SCIM deprovisioning, or immutable KMS policies) with continuous telemetry.",
     evidenceStrength: "Independent audit report plus automated compliance monitoring logs and live citations.",
     action: "Fast-track approval. Benchmarks best-in-class enterprise readiness.",
   },
@@ -574,7 +574,7 @@ const COMMON_MISTAKES = [
   {
     num: "2",
     title: "Accepting bare 'Yes' checkboxes or 'industry best practices' claims without artifacts",
-    body: "An unverified 'Yes' on encryption or incident notification has zero audit value. Every affirmative response on a DDQ checklist must cite a concrete artifact—a SOC 2 control reference, policy version and page number, or penetration test letter—otherwise reviewers must score it as Level 1 or Level 2 until proven.",
+    body: "An unverified 'Yes' on encryption or incident notification has zero audit value. Every affirmative response on a DDQ checklist must cite a concrete artifact (a SOC 2 control reference, policy version and page number, or penetration test letter); otherwise reviewers must score it as Level 1 or Level 2 until proven.",
   },
   {
     num: "3",
@@ -596,7 +596,7 @@ const COMMON_MISTAKES = [
 const FAQ_ITEMS = [
   {
     q: "What should be included in a due diligence questionnaire checklist?",
-    a: "A comprehensive due diligence questionnaire checklist should evaluate seven core vendor risk domains: Security Controls, Data Privacy, Compliance & Certifications, Business Continuity, Access Management, Incident Response, and Vendor Sub-Processing. Every question should pair a clear control requirement with the specific evidence artifact—such as a SOC 2 Type II report, penetration test summary, or DPA—needed to verify the response.",
+    a: "A complete due diligence questionnaire checklist should evaluate seven core vendor risk domains: Security Controls, Data Privacy, Compliance & Certifications, Business Continuity, Access Management, Incident Response, and Vendor Sub-Processing. Every question should pair a clear control requirement with the specific evidence artifact (such as a SOC 2 Type II report, penetration test summary, or DPA) needed to verify the response.",
   },
   {
     q: "How many questions should a vendor DDQ checklist have?",
@@ -672,7 +672,7 @@ export default function DueDiligenceQuestionnaireChecklistPage() {
           <header className="border-b border-[#E7E5DE] pb-10 mb-12">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EBF3EF] border border-[#C2DDD0] text-[#074E34] text-xs font-mono font-medium mb-4">
               <ClipboardCheck className="w-3.5 h-3.5" />
-              50-Point DDQ Checklist · Updated December 2026
+              50-Point DDQ Checklist · Updated December 26, 2026
             </div>
 
             <h1 className="font-sans text-3xl sm:text-4xl font-semibold text-[#1A1C19] mb-4 leading-tight">
@@ -745,7 +745,7 @@ export default function DueDiligenceQuestionnaireChecklistPage() {
               >
                 vendor risk questionnaire
               </Link>
-              . On the vendor side, preparing source-cited answers to these 50 controls upfront—or
+              . On the vendor side, preparing source-cited answers to these 50 controls upfront (or
               indexing them via{" "}
               <Link
                 href="/resources/ddq-automation"
@@ -753,7 +753,7 @@ export default function DueDiligenceQuestionnaireChecklistPage() {
               >
                 DDQ automation
               </Link>
-              —prevents security reviews from delaying revenue by weeks.
+              ) prevents security reviews from delaying revenue by weeks.
             </p>
 
             {/* Quick Domain Navigation Summary */}
@@ -861,7 +861,7 @@ export default function DueDiligenceQuestionnaireChecklistPage() {
             src="/images/enterprise-review-6-step-timeline.svg"
             width={1040}
             height={390}
-            alt="6-step enterprise security review flow showing where DDQ checklists unlock fast sign-off"
+            alt="6-step enterprise security review flow showing where DDQ checklists speed up sign-off"
             caption="Figure 2: Preparing your 50-point packet upfront cuts enterprise diligence back-and-forth from weeks to days."
           />
 
@@ -873,7 +873,7 @@ export default function DueDiligenceQuestionnaireChecklistPage() {
             </h2>
             <p className="text-[#566155] leading-relaxed mb-6">
               Checking off &ldquo;Yes&rdquo; or &ldquo;No&rdquo; across a 50-point due diligence
-              checklist masks operational risk—a startup with an unapproved draft policy looks identical
+              checklist masks operational risk: a startup with an unapproved draft policy looks identical
               on paper to an enterprise vendor with an unqualified SOC 2 Type II audit. Instead, grade
               every response on a <strong className="text-[#1A1C19]">1–5 maturity scale</strong> based
               on implementation depth and independent proof. Vendors looking to consistently earn
@@ -948,6 +948,35 @@ export default function DueDiligenceQuestionnaireChecklistPage() {
             </div>
           </section>
 
+          {/* Cross-Framework Mapping */}
+          <section className="mb-14">
+            <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-4">
+              Mapping This DDQ Checklist to NIST CSF 2.0 and ISO 27001:2022
+            </h2>
+            <p className="text-[#566155] leading-relaxed">
+              Every domain in this 50-point checklist aligns with current supplier governance
+              standards so your team can reuse one evidence library across buyer reviews. Access
+              management, cryptography, logging, and incident SLAs map directly to the Supply Chain
+              Risk Management (GV.SC) and core Protect, Detect, and Respond functions in our{" "}
+              <Link
+                href="/resources/nist-vendor-risk-assessment-questionnaire"
+                className="text-[#28664A] font-medium underline underline-offset-2 hover:text-[#074E34]"
+              >
+                NIST vendor risk assessment questionnaire
+              </Link>
+, while policy governance, subprocessor oversight, and annual audits cross-walk to
+              Annex A supplier controls (A.5.19 through A.5.22) inside the{" "}
+              <Link
+                href="/resources/iso-27001-supplier-security-questionnaire"
+                className="text-[#28664A] font-medium underline underline-offset-2 hover:text-[#074E34]"
+              >
+                ISO 27001 supplier security questionnaire
+              </Link>
+              . Mapping control IDs once lets procurement and GRC teams satisfy SOC 2, NIST CSF
+              2.0, and ISO 27001:2022 requests without duplicating evidence collection.
+            </p>
+          </section>
+
           {/* Section 5: Practitioner Execution: AI Subprocessors, Conditional Approval & Trust Center Parity */}
           <section className="mb-14">
             <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-4 flex items-center gap-2">
@@ -1017,9 +1046,9 @@ export default function DueDiligenceQuestionnaireChecklistPage() {
                 <ul className="list-disc pl-5 space-y-1.5 text-sm text-[#566155] leading-relaxed mb-3">
                   <li>
                     <strong className="text-[#1A1C19]">Conditional approval band (3.2–3.7 weighted average):</strong>{" "}
-                    Tier 1 vendors with Score 2 or Score 3 on operational-automation rows—such as
+                    Tier 1 vendors with Score 2 or Score 3 on operational-automation rows, such as
                     lacking automated SCIM deprovisioning (<strong className="text-[#1A1C19]">ACC-02</strong>)
-                    or formal quarterly restoration test logs (<strong className="text-[#1A1C19]">BCP-04</strong>)—typically
+                    or formal quarterly restoration test logs (<strong className="text-[#1A1C19]">BCP-04</strong>), typically
                     win conditional sign-off when backed by a signed{" "}
                     <strong className="text-[#1A1C19]">30-to-90-day Security Remediation Rider</strong>{" "}
                     and interim compensating controls (for example, SAML SSO enforcement plus manual
@@ -1055,7 +1084,7 @@ export default function DueDiligenceQuestionnaireChecklistPage() {
                   3. Cross-Checking DDQ Checklist Rows Against Live Trust Center Terms
                 </h3>
                 <p className="text-sm text-[#566155] leading-relaxed mb-3">
-                  The fastest way to trigger a protracted legal redline—or fail a buyer audit—is a
+                  The fastest way to trigger a protracted legal redline, or fail a buyer audit, is a
                   mismatch between the spreadsheet DDQ and the vendor&apos;s public Trust Center or
                   DPA. Before exporting your final responses, run a three-way parity check:
                 </p>
@@ -1221,7 +1250,7 @@ export default function DueDiligenceQuestionnaireChecklistPage() {
           <InlineCta
             source="Due Diligence Questionnaire Checklist"
             heading="Complete your next 50-point DDQ in under 24 hours"
-            description="Have a due diligence questionnaire waiting on security review? Upload your SOC 2 Type II report, policies, and spreadsheet—get verified, page-cited draft answers ready for human sign-off free."
+            description="Have a due diligence questionnaire waiting on security review? Upload your SOC 2 Type II report, policies, and spreadsheet to get verified, page-cited draft answers ready for human sign-off free."
             buttonText="Run My DDQ Free"
           />
         </div>

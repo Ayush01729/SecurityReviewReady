@@ -19,14 +19,14 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Vendor Security Questionnaire: 30 Questions [2026]",
+  title: "Vendor Security Questionnaire: 30 Questions [2027]",
   description:
     "Master the vendor security questionnaire with 30 core questions, audit-ready sample answers, risk tiering rubrics, and red flags to avoid.",
   alternates: {
     canonical: "/resources/vendor-security-questionnaire-guide",
   },
   openGraph: {
-    title: "Vendor Security Questionnaire: 30 Questions [2026]",
+    title: "Vendor Security Questionnaire: 30 Questions [2027]",
     description:
       "Master the vendor security questionnaire with 30 core questions, audit-ready sample answers, risk tiering rubrics, and red flags to avoid.",
     url: "https://securityreviewready.com/resources/vendor-security-questionnaire-guide",
@@ -63,7 +63,7 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  "headline": "Vendor Security Questionnaire: 30 Questions [2026]",
+  "headline": "Vendor Security Questionnaire: 30 Questions [2027]",
   "description":
     "Master the vendor security questionnaire with 30 core questions, audit-ready sample answers, risk tiering rubrics, and red flags to avoid.",
   "author": {
@@ -78,7 +78,7 @@ const articleSchema = {
     "logo": "https://securityreviewready.com/icon.svg",
   },
   "datePublished": "2026-10-25T08:00:00+00:00",
-  "dateModified": "2026-12-06T00:00:00Z",
+  "dateModified": "2026-12-26T00:00:00Z",
   "mainEntityOfPage":
     "https://securityreviewready.com/resources/vendor-security-questionnaire-guide",
 };
@@ -138,7 +138,7 @@ const CORE_QUESTIONS = [
       "Do you maintain a formally documented and executive-approved Information Security Policy?",
     evidence: "Information Security Policy PDF, dated within the last 12 months",
     answer:
-      "Yes. Our Information Security Policy is reviewed and re-approved by our CISO and CEO annually. The current version is dated March 2026 and is available under NDA on request. See: IS-Policy-v4.2.pdf.",
+      "Yes. Our Information Security Policy is reviewed and re-approved by our CISO and CEO annually. The current version is dated March 2027 and is available under NDA on request. See: IS-Policy-v4.2.pdf.",
   },
   {
     id: "GOV-02",
@@ -158,7 +158,7 @@ const CORE_QUESTIONS = [
     evidence:
       "Executive summary letter of latest penetration test results",
     answer:
-      "Yes. We conduct annual penetration testing through [Firm Name], a CREST-accredited assessor. Our most recent engagement concluded February 2026. The executive summary letter is available under NDA; all critical and high findings were remediated within 14 days.",
+      "Yes. We conduct annual penetration testing through [Firm Name], a CREST-accredited assessor. Our most recent engagement concluded February 2027. The executive summary letter is available under NDA; all critical and high findings were remediated within 14 days.",
   },
   {
     id: "ACC-01",
@@ -178,7 +178,7 @@ const CORE_QUESTIONS = [
     evidence:
       "Production access policy and quarterly access review logs",
     answer:
-      "Yes. Production access uses RBAC with four defined roles. Access is granted by written request and approved by the system owner. We conduct quarterly access reviews; the most recent was completed April 2026 with 12 accounts deprovisioned. See: Access-Review-Q1-2026.pdf.",
+      "Yes. Production access uses RBAC with four defined roles. Access is granted by written request and approved by the system owner. We conduct quarterly access reviews; the most recent was completed April 2027 with 12 accounts deprovisioned. See: Access-Review-Q1-2027.pdf.",
   },
   {
     id: "ACC-03",
@@ -208,7 +208,7 @@ const CORE_QUESTIONS = [
     evidence:
       "SSL Labs report or web server cipher suite configuration",
     answer:
-      "Yes. All endpoints enforce TLS 1.3 as the preferred version; TLS 1.2 is accepted for legacy compatibility. TLS 1.0 and 1.1 are disabled. Our latest SSL Labs scan returned an A+ rating (run May 2026). See: ssllabs-report-2026-05.pdf.",
+      "Yes. All endpoints enforce TLS 1.3 as the preferred version; TLS 1.2 is accepted for legacy compatibility. TLS 1.0 and 1.1 are disabled. Our latest SSL Labs scan returned an A+ rating (run May 2027). See: ssllabs-report-2027-05.pdf.",
   },
   {
     id: "DAT-03",
@@ -248,7 +248,7 @@ const CORE_QUESTIONS = [
     evidence:
       "Incident Response Plan overview and date of most recent test",
     answer:
-      "Yes. Our Incident Response Plan follows NIST SP 800-61r2 guidance. We conduct tabletop exercises twice per year. The most recent exercise (ransomware scenario) was held March 2026 and involved our CISO, engineering leads, and legal counsel.",
+      "Yes. Our Incident Response Plan follows NIST SP 800-61r2 guidance. We conduct tabletop exercises twice per year. The most recent exercise (ransomware scenario) was held March 2027 and involved our CISO, engineering leads, and legal counsel.",
   },
   {
     id: "INC-02",
@@ -268,7 +268,7 @@ const CORE_QUESTIONS = [
     evidence:
       "Backup policy and annual backup restoration verification test log",
     answer:
-      "Yes. Full database snapshots run nightly to a separate AWS region (cross-region replication). Point-in-time recovery is enabled with a 30-day retention window. We completed a full restoration drill in January 2026, achieving RTO of 4 hours. See: DR-Test-Report-Jan2026.pdf.",
+      "Yes. Full database snapshots run nightly to a separate AWS region (cross-region replication). Point-in-time recovery is enabled with a 30-day retention window. We completed a full restoration drill in January 2027, achieving RTO of 4 hours. See: DR-Test-Report-Jan2026.pdf.",
   },
   {
     id: "SUB-01",
@@ -304,7 +304,7 @@ const CORE_QUESTIONS = [
       "How are API keys, database credentials, and production secrets stored and rotated?",
     evidence: "Secrets management standard and KMS/Vault policy excerpt",
     answer:
-      "All application secrets are stored in AWS Secrets Manager with KMS envelope encryption—never in source code or environment files. Database credentials rotate automatically every 30 days, and service tokens use short-lived IAM OIDC roles.",
+      "All application secrets are stored in AWS Secrets Manager with KMS envelope encryption, never in source code or environment files. Database credentials rotate automatically every 30 days, and service tokens use short-lived IAM OIDC roles.",
   },
   {
     id: "DAT-04",
@@ -376,7 +376,7 @@ const CORE_QUESTIONS = [
       "How are production networks segmented, and how do you protect public endpoints against DDoS and OWASP Top 10 attacks?",
     evidence: "Cloud network topology diagram and WAF/Cloudflare configuration",
     answer:
-      "Production runs in isolated AWS VPCs with private subnets for databases and compute, accessible only via zero-trust bastion/SSM—never public SSH. Public APIs sit behind Cloudflare WAF with managed OWASP rulesets and automated L3/L4/L7 DDoS mitigation.",
+      "Production runs in isolated AWS VPCs with private subnets for databases and compute, accessible only via zero-trust bastion/SSM, never public SSH. Public APIs sit behind Cloudflare WAF with managed OWASP rulesets and automated L3/L4/L7 DDoS mitigation.",
   },
   {
     id: "BCP-02",
@@ -458,16 +458,16 @@ export default function VendorQuestionnaireGuidePage() {
                 <Clock className="w-3.5 h-3.5" />
                 14 min read
               </span>
-              <span>Updated December 2026</span>
+              <span>Updated December 26, 2026</span>
             </div>
             <h1 className="font-sans text-3xl sm:text-4xl lg:text-[42px] font-semibold tracking-tight text-[#1A1C19] leading-tight mb-4">
-              Vendor Security Questionnaire: 30 Questions [2026]
+              Vendor Security Questionnaire: 30 Questions [2027]
             </h1>
             <p className="text-base sm:text-lg text-[#566155] leading-relaxed mb-4">
               A vendor security questionnaire is a formal assessment sent by enterprise procurement and InfoSec teams to evaluate a software supplier&apos;s encryption, access controls, incident response, and compliance posture before signing a contract. Questionnaires range from 20-row spreadsheets to 261-control CSA CAIQ v4 and 850-question SIG Core workbooks.
             </p>
             <p className="text-base sm:text-lg text-[#566155] leading-relaxed">
-              To clear a vendor security questionnaire quickly without triggering follow-up audits, pair every answer with an independent proof artifact—typically your SOC 2 Type II report, ISO 27001 certificate, penetration test summary, and internal policy sections. Below are the 30 core questions every buyer asks, sample answers, and scoring rubrics.
+              To clear a vendor security questionnaire quickly without triggering follow-up audits, pair every answer with an independent proof artifact, typically your SOC 2 Type II report, ISO 27001 certificate, penetration test summary, and internal policy sections. Below are the 30 core questions every buyer asks, sample answers, and scoring rubrics.
             </p>
           </header>
 
@@ -495,7 +495,7 @@ export default function VendorQuestionnaireGuidePage() {
               >
                 Shared Assessments
               </a>
-              , and the Cloud Security Alliance CAIQ v4. Before dispatching a workbook, procurement teams scope vendor depth by data sensitivity—see our{" "}
+, and the Cloud Security Alliance CAIQ v4. Before dispatching a workbook, procurement teams scope vendor depth by data sensitivity, see our{" "}
               <Link
                 href="/resources/third-party-risk-assessment-questionnaire"
                 className="text-[#28664A] underline underline-offset-2 hover:text-[#074E34]"
@@ -536,7 +536,7 @@ export default function VendorQuestionnaireGuidePage() {
               >
                 CSA STAR Registry
               </a>
-              , which many enterprise buyers accept as partial evidence for the domains below.
+, which many enterprise buyers accept as partial evidence for the domains below.
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
@@ -608,7 +608,7 @@ export default function VendorQuestionnaireGuidePage() {
               30 Essential Questions, Required Evidence, and Sample Answers
             </h2>
             <p className="text-sm text-[#566155] leading-relaxed mb-6">
-              The table below covers the questions most frequently scrutinized by enterprise security analysts. The "Sample Answer" column gives a copy-paste starting point: replace bracketed placeholders with your actual vendor details and document names. Every answer follows the pattern: <em>[Yes/No]. [Specific technical claim]. [Evidence reference].</em>
+              The table below covers the questions most frequently scrutinized by enterprise security analysts. The &ldquo;Sample Answer&rdquo; column gives a copy-paste starting point: replace bracketed placeholders with your actual vendor details and document names. Every answer follows the pattern: <em>[Yes/No]. [Specific technical claim]. [Evidence reference].</em>
             </p>
 
             <div className="overflow-x-auto border border-[#E7E5DE] rounded-xl bg-white shadow-sm mb-6">
@@ -699,7 +699,7 @@ export default function VendorQuestionnaireGuidePage() {
                 <tbody>
                   <tr>
                     <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top font-semibold">
-                      2 — Verified Pass
+                      2: Verified Pass
                     </td>
                     <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
                       Control is fully implemented (&ldquo;Yes&rdquo;) and backed by independent audit evidence (SOC 2 Type II, ISO 27001, CREST pentest letter, or named policy section).
@@ -710,10 +710,10 @@ export default function VendorQuestionnaireGuidePage() {
                   </tr>
                   <tr>
                     <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top font-semibold">
-                      1 — Conditional Pass
+                      1: Conditional Pass
                     </td>
                     <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
-                      Primary control is absent (&ldquo;Partial&rdquo; or &ldquo;No&rdquo;), but a verifiable compensating control is documented in writing (e.g., AWS IAM + KMS key isolation instead of CMK).
+                      Primary control is absent (&ldquo;Partial&rdquo; or &ldquo;No&rdquo;), but a verifiable compensating control is documented in writing (e.g. AWS IAM + KMS key isolation instead of CMK).
                     </td>
                     <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
                       Triggers a security exception review or DPA remediation addendum; deal proceeds once InfoSec logs risk acceptance.
@@ -721,7 +721,7 @@ export default function VendorQuestionnaireGuidePage() {
                   </tr>
                   <tr>
                     <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top font-semibold">
-                      0 — Unmitigated Fail
+                      0: Unmitigated Fail
                     </td>
                     <td className="p-3.5 text-sm text-[#1A1C19] border-b border-[#E7E5DE]/60 align-top">
                       Control is missing with no compensating mechanism, answer is vague (&ldquo;industry best practices&rdquo;), or response contradicts evidence.
@@ -818,7 +818,7 @@ export default function VendorQuestionnaireGuidePage() {
               Practitioner Playbook: Conditional Approvals, 4-Week Stalls &amp; Contradictions
             </h2>
             <p className="text-sm sm:text-base text-[#566155] leading-relaxed mb-6">
-              Passing an enterprise security review rarely fails on basic hygiene; deals stall on edge-case architecture gaps, internal handoff bottlenecks, and contradictory answers across tabs. Use these three field playbooks to keep reviews moving—whether you are answering a{" "}
+              Passing an enterprise security review rarely fails on basic hygiene; deals stall on edge-case architecture gaps, internal handoff bottlenecks, and contradictory answers across tabs. Use these three field playbooks to keep reviews moving, whether you are answering a{" "}
               <Link
                 href="/resources/third-party-risk-assessment-questionnaire"
                 className="text-[#28664A] underline underline-offset-2 hover:text-[#074E34]"
@@ -841,7 +841,7 @@ export default function VendorQuestionnaireGuidePage() {
                   1. The Conditional Approval Playbook (Compensating Controls)
                 </h3>
                 <p className="text-sm text-[#566155] leading-relaxed mb-3">
-                  When a buyer asks for a feature your architecture does not yet support—such as Customer-Managed Keys (CMK / BYOK) on a multi-tenant SaaS database—answering a flat &ldquo;No&rdquo; scores zero and triggers a procurement hold. Instead, document the verifiable compensating controls already enforced in production:
+                  When a buyer asks for a feature your architecture does not yet support, such as Customer-Managed Keys (CMK / BYOK) on a multi-tenant SaaS database, answering a flat &ldquo;No&rdquo; scores zero and triggers a procurement hold. Instead, document the verifiable compensating controls already enforced in production:
                 </p>
                 <ul className="list-disc list-inside text-sm text-[#566155] space-y-2">
                   <li>
@@ -882,7 +882,7 @@ export default function VendorQuestionnaireGuidePage() {
                 </p>
                 <ul className="list-disc list-inside text-sm text-[#566155] space-y-2">
                   <li>
-                    <strong className="text-[#1A1C19]">Claiming zero sub-processors while hosting on AWS + Auth0:</strong> Writing &ldquo;N/A — we do not share data with third parties&rdquo; on row 42 while your login redirects to Auth0 and your Trust Center lists AWS, Datadog, and OpenAI flags the entire submission for manual audit.
+                    <strong className="text-[#1A1C19]">Claiming zero sub-processors while hosting on AWS + Auth0:</strong> Writing &ldquo;N/A, we do not share data with third parties&rdquo; on row 42 while your login redirects to Auth0 and your Trust Center lists AWS, Datadog, and OpenAI flags the entire submission for manual audit.
                   </li>
                   <li>
                     <strong className="text-[#1A1C19]">SOC 2 report scope mismatch:</strong> Attaching a SOC 2 Type II report that only covers the corporate office or legacy product while pitching a brand-new AI module that was excluded from the audit window.
@@ -941,27 +941,27 @@ export default function VendorQuestionnaireGuidePage() {
                   Claiming SOC 2 compliance without producing the actual audit report
                 </h3>
                 <p className="text-xs text-[#566155] leading-relaxed">
-                  Saying "we are SOC 2 compliant" is not the same as holding a current SOC 2 Type II report. SOC 2 is not a certification - it is an auditor's opinion letter. If a vendor cannot supply the actual report (even a redacted executive summary) under NDA, treat the claim as unverified. Enterprise buyers will.
+                  Saying &ldquo;we are SOC 2 compliant&rdquo; is not the same as holding a current SOC 2 Type II report. SOC 2 is not a certification - it is an auditor&apos;s opinion letter. If a vendor cannot supply the actual report (even a redacted executive summary) under NDA, treat the claim as unverified. Enterprise buyers will.
                 </p>
               </div>
 
               <div className="bg-white border border-[#E7E5DE] rounded-lg p-5">
                 <h3 className="font-sans text-sm font-semibold text-[#1A1C19] mb-2 flex items-center gap-2">
                   <span className="w-5 h-5 rounded-full bg-[#FBEAE8] text-[#C53929] flex items-center justify-center text-xs font-bold shrink-0">2</span>
-                  Vague answers like "We follow industry best practices" with no evidence
+                  Vague answers like &ldquo;We follow industry best practices&rdquo; with no evidence
                 </h3>
                 <p className="text-xs text-[#566155] leading-relaxed">
-                  "Best practices" is not a control. Security reviewers are trained to flag any answer that describes intent or culture rather than a specific, verifiable implementation. If you cannot name the specific standard you follow (NIST 800-53, CIS Controls v8, ISO 27002), the control is considered unverified and scores zero.
+                  &ldquo;Best practices&rdquo; is not a control. Security reviewers are trained to flag any answer that describes intent or culture rather than a specific, verifiable implementation. If you cannot name the specific standard you follow (NIST 800-53, CIS Controls v8, ISO 27002), the control is considered unverified and scores zero.
                 </p>
               </div>
 
               <div className="bg-white border border-[#E7E5DE] rounded-lg p-5">
                 <h3 className="font-sans text-sm font-semibold text-[#1A1C19] mb-2 flex items-center gap-2">
                   <span className="w-5 h-5 rounded-full bg-[#FBEAE8] text-[#C53929] flex items-center justify-center text-xs font-bold shrink-0">3</span>
-                  Saying encryption is "AES-256" but unable to specify key management
+                  Saying encryption is &ldquo;AES-256&rdquo; but unable to specify key management
                 </h3>
                 <p className="text-xs text-[#566155] leading-relaxed">
-                  Encryption without key management is incomplete. Enterprise reviewers always follow up: Where are the keys stored? Who has access? How often are they rotated? If the answer is "we use AES-256" but no one can describe the key management system (AWS KMS, HashiCorp Vault, HSM), the encryption claim is treated as potentially cosmetic.
+                  Encryption without key management is incomplete. Enterprise reviewers always follow up: Where are the keys stored? Who has access? How often are they rotated? If the answer is &ldquo;we use AES-256&rdquo; but no one can describe the key management system (AWS KMS, HashiCorp Vault, HSM), the encryption claim is treated as potentially cosmetic.
                 </p>
               </div>
 

@@ -169,7 +169,7 @@ export function Footer() {
 
         {/* Bottom bar */}
         <div className="mt-12 pt-6 border-t border-[#E7E5DE] flex flex-col sm:flex-row items-center justify-between gap-4 text-[12px] text-[#696B66]">
-          <div>© 2026 Security Review Ready. All rights reserved.</div>
+          <div>© 2027 Security Review Ready. All rights reserved.</div>
           <div className="flex items-center gap-6">
             <a
               href="https://www.linkedin.com/company/security-review-ready"

@@ -1,5 +1,5 @@
 ---
-title: "How It Works: Grounded Questionnaire AI [2026]"
+title: "How It Works: Grounded Questionnaire AI [2027]"
 url: https://securityreviewready.com/how-it-works
 description: "See how Security Review Ready ingests SOC 2 reports and policies, drafts cited answers, and preserves Excel macros with human sign-off. Try free."
 ---

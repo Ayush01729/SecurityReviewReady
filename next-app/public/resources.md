@@ -1,5 +1,5 @@
 ---
-title: "Security Questionnaire Guides & Templates [2026]"
+title: "Security Questionnaire Guides & Templates [2027]"
 url: https://securityreviewready.com/resources
 description: "Explore actionable guides, free Excel templates, and framework playbooks to complete CAIQ v4, SIG Lite, DDQ, and SOC 2 reviews 10x faster."
 ---
@@ -21,7 +21,7 @@ Multi-tenant evidence & client playbooksRead GuideDue Diligence & PE15 min read
 
 Eliminate the 40-hour LP and procurement bottleneck. How private equity firms, asset managers, and enterprise SaaS vendors automate investor and vendor due diligence questionnaires.
 LP & vendor DDQ automation workflowRead GuideVendor Risk (VRQ)14 min read
-## Vendor Risk Questionnaire (VRQ) Automation: Complete 2026 Playbook
+## Vendor Risk Questionnaire (VRQ) Automation: Complete 2027 Playbook
 
 Complete guide to answering inbound VRQs, SIG, CAIQ, and custom Excel sheets. Includes 10 core control categories and audit-grounded response strategies.
 10-domain VRQ answering templateRead GuideControl Matrix Reference22 min read
@@ -29,7 +29,7 @@ Complete guide to answering inbound VRQs, SIG, CAIQ, and custom Excel sheets. In
 
 35 real vendor security inquiries across encryption, access control, penetration testing, and disaster recovery with auditor intent, plus 20 questions enterprise buyers should ask.
 50 audit-proof questions & templatesRead GuideBuyer's Guide & Tools16 min read
-## Best Security Questionnaire Automation Software & Tools (2026 Comparison)
+## Best Security Questionnaire Automation Software & Tools (2027 Comparison)
 
 Objective evaluation of leading platforms including Security Review Ready, Conveyor, Whistic, SafeBase, 1up.ai, and HyperComply across citation fidelity, macro retention, and pricing.
 8-tool comparison matrix with pricingRead GuideChecklists & Templates18 min read
@@ -124,7 +124,19 @@ Auditor-grade 68-question spreadsheet template mapped to SOC 2 Trust Services Cr
 ## SIG Lite Questionnaire Spreadsheet Template (125 Controls)
 
 Overview of all 18 Shared Assessments SIG Lite risk domains, scoring formula preservation, and automated population.
-125-control SIG Lite breakdownRead Guide
+125-control SIG Lite breakdownRead GuideVSA Framework12 min read
+## Vendor Security Alliance (VSA) Questionnaire Guide [2027]
+
+VSA-Core (122 questions) vs VSA-Full (278 questions) across 21 sections, with SOC 2 evidence mappings and 12 sample responses.
+Core vs Full 21-section mapRead GuideNIST CSF 2.014 min read
+## NIST Vendor Risk Assessment Questionnaire [2027]
+
+Copy 25 NIST CSF 2.0 (GV.SC) and SP 800-161 supply-chain assessment questions with exact control IDs and required evidence.
+25 SP 800-161 & CSF 2.0 itemsRead GuideISO 27001:202213 min read
+## ISO 27001 Supplier Security Questionnaire [2027]
+
+25 supplier review questions mapped to ISO/IEC 27001:2022 Annex A controls 5.19 through 5.23, SoA references, and cloud exit checks.
+Annex A.5.19-A.5.23 mappingRead Guide
 ## Frequently Asked Questions
 
 ### What is the fastest way to complete customer security questionnaires?

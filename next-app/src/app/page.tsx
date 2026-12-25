@@ -56,13 +56,13 @@ const homeJsonLd = {
         "@type": "Offer",
         "price": "0",
         "priceCurrency": "USD",
-        "name": "Free Pilot — First Security Questionnaire",
+        "name": "Free Pilot: First Security Questionnaire",
         "description": "Complete your first customer security questionnaire free in under 24 hours.",
         "availability": "https://schema.org/InStock"
       },
       "featureList": [
-        "100% Verified Source Evidence Citations — every answer cites document name, section, and page number",
-        "Zero Hallucination Guardrails — refuses to generate any claim without a cited source",
+        "100% Verified Source Evidence Citations, every answer cites document name, section, and page number",
+        "Zero Hallucination Guardrails, refuses to generate any claim without a cited source",
         "Multi-Tab Complex Excel Formula Preservation",
         "CAIQ v4, SIG, SIG Lite, VSA, DDQ questionnaire support",
         "SOC 2 Type II and ISO 27001 evidence ingestion",
@@ -224,7 +224,7 @@ export default function Home() {
                   <span className="text-xs font-mono font-semibold text-[#074E34] uppercase tracking-wider">Small Teams &amp; Growth SaaS</span>
                   <h3 className="font-sans text-xl font-semibold text-[#1A1C19] mt-2 mb-2">Starting at $100 / month</h3>
                   <p className="text-sm text-[#566155] leading-relaxed mb-4">
-                    Starting at $100/month for small teams and customizable based on team size—built for B2B SaaS engineering and sales teams automating recurring enterprise questionnaires without $15,000+ annual GRC lock-in.
+                    Starting at $100/month for small teams and customizable based on team size, built for B2B SaaS engineering and sales teams automating recurring enterprise questionnaires without $15,000+ annual GRC lock-in.
                   </p>
                   <ul className="text-xs text-[#1A1C19] space-y-2 mb-6">
                     <li>• Customizable pricing based on team size &amp; review volume</li>
@@ -234,7 +234,7 @@ export default function Home() {
                   </ul>
                 </div>
                 <Link href="/compare/security-questionnaire-software-pricing" className="text-sm font-medium text-[#074E34] hover:underline">
-                  Compare 2026 software pricing &rarr;
+                  Compare 2027 software pricing &rarr;
                 </Link>
               </div>
 
@@ -260,7 +260,7 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Internal Resource Links — SEO internal linking hub */}
+        {/* Internal Resource Links: SEO internal linking hub */}
         <section className="py-14 max-w-[1240px] mx-auto px-6">
           <div className="border-t border-[#E7E5DE] pt-12">
             <h2 className="font-sans text-xl font-semibold text-[#1A1C19] mb-2">
@@ -272,7 +272,7 @@ export default function Home() {
             <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
               {[
                 { href: "/solutions/vciso-questionnaire-workspace", label: "vCISO Questionnaire Workspace", tag: "vCISO & Advisory" },
-                { href: "/compare/security-questionnaire-software-pricing", label: "2026 Software Pricing Guide", tag: "Pricing Matrix" },
+                { href: "/compare/security-questionnaire-software-pricing", label: "2027 Software Pricing Guide", tag: "Pricing Matrix" },
                 { href: "/compare/conveyor-vs-safebase", label: "Conveyor vs SafeBase Comparison", tag: "Comparison" },
                 { href: "/resources/templates/vendor-security-questionnaire-excel", label: "Vendor Questionnaire Excel Template", tag: "Free Template" },
                 { href: "/solutions/sales-engineering-security-reviews", label: "Sales Engineering Fast-Track", tag: "Deal Acceleration" },
@@ -281,7 +281,7 @@ export default function Home() {
                 { href: "/resources/templates/sig-lite-questionnaire-spreadsheet", label: "SIG Lite Spreadsheet Template", tag: "Shared Assessments" },
                 { href: "/resources/vciso-security-questionnaire-automation", label: "vCISO Questionnaire Automation Guide", tag: "vCISO & Consultants" },
                 { href: "/resources/security-questionnaire-automation", label: "Security Questionnaire Automation Guide", tag: "Practitioner's Guide" },
-                { href: "/resources/best-security-questionnaire-automation-software", label: "Best Security Questionnaire Software (2026)", tag: "8 Tools Compared" },
+                { href: "/resources/best-security-questionnaire-automation-software", label: "Best Security Questionnaire Software (2027)", tag: "8 Tools Compared" },
                 { href: "/resources/ai-agents-for-security-questionnaires", label: "AI Agents for Security Questionnaires", tag: "AI & AEO" },
                 { href: "/resources/ddq-automation", label: "DDQ Automation Guide", tag: "Due Diligence" },
                 { href: "/resources/vendor-risk-questionnaire", label: "Vendor Risk Questionnaire (VRQ) Guide", tag: "Risk Frameworks" },
@@ -310,13 +310,19 @@ export default function Home() {
                 { href: "/compare/securityscorecard-questionnaire-alternative", label: "SecurityScorecard Alternative", tag: "Comparison" },
                 { href: "/compare/securitypal-alternative", label: "SecurityPal Alternative", tag: "Comparison" },
                 { href: "/compare/loopio-alternative", label: "Loopio Alternative", tag: "Comparison" },
-                { href: "/resources/security-questionnaire-automation-startups", label: "Startups Questionnaire Software (<$500)", tag: "Startup Guide" },
+                { href: "/resources/security-questionnaire-automation-startups", label: "Startups Questionnaire Software (From $100/mo)", tag: "Startup Guide" },
                 { href: "/resources/ai-governance-security-questionnaire-guide", label: "AI Governance Questionnaire Guide", tag: "AI Governance" },
                 { href: "/resources/cloud-security-questionnaire-saas-guide", label: "Cloud Security Questionnaire Guide", tag: "Cloud Security" },
                 { href: "/resources/security-questionnaire-template", label: "Security Questionnaire Template (Excel/PDF)", tag: "Free Template" },
                 { href: "/resources/security-questionnaire-knowledge-base", label: "Security Knowledge Base Architecture", tag: "Architecture" },
                 { href: "/resources/vciso-multi-client-security-workflow", label: "vCISO Multi-Client Security Workflow", tag: "vCISO Workflow" },
                 { href: "/resources/how-vcisos-handle-vendor-questionnaires", label: "How vCISOs Handle Vendor Questionnaires", tag: "vCISO Playbook" },
+                { href: "/compare/whistic-pricing", label: "Whistic Pricing (2027 Breakdown)", tag: "Pricing Guide" },
+                { href: "/compare/vanta-vs-panorays", label: "Vanta vs Panorays Comparison", tag: "Comparison" },
+                { href: "/compare/responsehub-alternative", label: "ResponseHub AI Alternative", tag: "Comparison" },
+                { href: "/resources/vendor-security-alliance-vsa-questionnaire", label: "VSA Questionnaire Guide (Core vs Full)", tag: "VSA Framework" },
+                { href: "/resources/nist-vendor-risk-assessment-questionnaire", label: "NIST Vendor Risk Questionnaire (CSF 2.0)", tag: "NIST CSF 2.0" },
+                { href: "/resources/iso-27001-supplier-security-questionnaire", label: "ISO 27001 Supplier Questionnaire (A.5.19-23)", tag: "ISO 27001:2022" },
               ].map((item) => (
                 <a
                   key={item.href}

@@ -71,7 +71,7 @@ export function Hero() {
     <section className="pt-28 pb-12 md:pt-36 md:pb-16 overflow-hidden">
       <div className="max-w-[1240px] mx-auto px-6">
         <div className="max-w-3xl flex flex-col items-start gap-5">
-          {/* Main Title — keyword-first for SEO & exact category definition */}
+          {/* Main Title, keyword-first for SEO & exact category definition */}
           <h1 className="font-sans text-[36px] sm:text-[46px] md:text-[56px] leading-[1.12] font-medium text-[#1A1C19] tracking-[-0.03em]">
             Security Questionnaire Automation for B2B&nbsp;SaaS
           </h1>
@@ -81,7 +81,7 @@ export function Hero() {
           </p>
 
           <p className="font-sans text-[16px] sm:text-[18px] leading-[1.58] text-[#566155] max-w-2xl">
-            Built for engineering, sales engineering, and vCISO teams clearing inbound enterprise assessments with 1-click human sign-off—not continuous GRC monitoring (use Vanta/Drata) or external attack surface scanning (use Panorays).
+            Built for engineering, sales engineering, and vCISO teams clearing inbound enterprise assessments with 1-click human sign-off, not continuous GRC monitoring (use Vanta/Drata) or external attack surface scanning (use Panorays).
           </p>
 
           {/* Action Area: Unified Input + Secondary Discovery Link */}

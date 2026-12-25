@@ -17,16 +17,16 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "SIG Lite Spreadsheet Template: 125 Questions [2026]",
+  title: "SIG Lite Spreadsheet Template: 125 Questions [2027]",
   description:
-    "Explore the 125-question SIG Lite questionnaire spreadsheet across 18 Shared Assessments domains—plus how to automate answers without breaking macros.",
+    "Explore the 125-question SIG Lite questionnaire spreadsheet across 18 Shared Assessments domains, plus how to automate answers without breaking macros.",
   alternates: {
     canonical: "/resources/templates/sig-lite-questionnaire-spreadsheet",
   },
   openGraph: {
-    title: "SIG Lite Spreadsheet Template: 125 Questions [2026]",
+    title: "SIG Lite Spreadsheet Template: 125 Questions [2027]",
     description:
-      "Explore the 125-question SIG Lite questionnaire spreadsheet across 18 Shared Assessments domains—plus how to automate answers without breaking macros.",
+      "Explore the 125-question SIG Lite questionnaire spreadsheet across 18 Shared Assessments domains, plus how to automate answers without breaking macros.",
     url: "https://securityreviewready.com/resources/templates/sig-lite-questionnaire-spreadsheet",
     siteName: "Security Review Ready",
     type: "article",
@@ -61,9 +61,9 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  headline: "SIG Lite Spreadsheet Template: 125 Questions [2026]",
+  headline: "SIG Lite Spreadsheet Template: 125 Questions [2027]",
   description:
-    "Explore the 125-question SIG Lite questionnaire spreadsheet across 18 Shared Assessments domains—plus how to automate answers without breaking macros.",
+    "Explore the 125-question SIG Lite questionnaire spreadsheet across 18 Shared Assessments domains, plus how to automate answers without breaking macros.",
   author: {
     "@type": "Person",
     name: "Security Review Ready Team",
@@ -78,7 +78,7 @@ const articleSchema = {
     },
   },
   datePublished: "2026-11-24",
-  dateModified: "2026-12-06",
+  dateModified: "2026-12-26",
   mainEntityOfPage:
     "https://securityreviewready.com/resources/templates/sig-lite-questionnaire-spreadsheet",
 };
@@ -253,7 +253,7 @@ const SIG_LITE_DOMAINS = [
 
 const SAMPLE_SIG_LITE_ROWS = [
   {
-    id: "A.1 — Enterprise Risk",
+    id: "A.1: Enterprise Risk",
     prompt:
       "Does your organization maintain a formal, documented information security and risk management program reviewed at least annually?",
     dropdown: "Yes",
@@ -261,7 +261,7 @@ const SAMPLE_SIG_LITE_ROWS = [
       "Yes. Our Information Security & Risk Management Program is reviewed annually by executive leadership and audited under SOC 2 Type II (CC3.1–CC3.4). Risk registers are updated quarterly with named control owners and remediation due dates.",
   },
   {
-    id: "H.3 — Access Control",
+    id: "H.3: Access Control",
     prompt:
       "Is multi-factor authentication (MFA) enforced for all administrative, production cloud, and remote VPN/SSO access?",
     dropdown: "Yes",
@@ -269,7 +269,7 @@ const SAMPLE_SIG_LITE_ROWS = [
       "Yes. Hardware-backed or phishing-resistant MFA via our enterprise IdP is mandatory for 100% of workforce SSO accounts, cloud console sessions, and production bastion/SSH access. Verified in SOC 2 Type II Section IV (CC6.1).",
   },
   {
-    id: "I.4 — Application Security",
+    id: "I.4: Application Security",
     prompt:
       "Are external penetration tests performed at least annually by an independent, qualified third party?",
     dropdown: "Yes",
@@ -277,7 +277,7 @@ const SAMPLE_SIG_LITE_ROWS = [
       "Yes. An independent CREST/OSCP-certified firm conducts black-box and gray-box application and API penetration testing every 12 months. High/Critical findings are remediated within 15–30 days; the executive summary letter is available under NDA.",
   },
   {
-    id: "J.2 — Incident Management",
+    id: "J.2: Incident Management",
     prompt:
       "Does your Incident Response Plan define customer breach notification timelines in accordance with contractual and regulatory obligations?",
     dropdown: "Yes",
@@ -285,7 +285,7 @@ const SAMPLE_SIG_LITE_ROWS = [
       "Yes. Under Incident Response Plan Section 4.2, confirmed security incidents impacting customer data trigger notification without undue delay and within 24–48 hours (supporting GDPR 72-hour and DORA reporting windows).",
   },
   {
-    id: "K.1 — Business Resiliency",
+    id: "K.1: Business Resiliency",
     prompt:
       "Are Business Continuity and Disaster Recovery plans tested at least annually, with documented RTO and RPO targets?",
     dropdown: "Yes",
@@ -293,7 +293,7 @@ const SAMPLE_SIG_LITE_ROWS = [
       "Yes. Production databases replicate across availability zones with encrypted daily snapshots. Defined recovery objectives are RTO <= 4 hours and RPO <= 1 hour, validated through annual full failover exercises documented in our DR Test Report.",
   },
   {
-    id: "R.3 — Cloud & Nth-Party",
+    id: "R.3: Cloud & Nth-Party",
     prompt:
       "Is customer data logically segregated across tenants and encrypted at rest using industry-standard algorithms?",
     dropdown: "Yes",
@@ -306,25 +306,25 @@ const MACRO_PRESERVATION_RULES = [
   {
     rule: "1. Lock Dropdown Enum Cells Strictly to Allowed Strings",
     failure:
-      "Typing 'Yes — see SOC 2 page 14' directly into the Answer cell violates Excel <dataValidations> rules and breaks automated VRM ingestion (Archer, OneTrust, ProcessUnity, Whistic).",
+      "Typing 'Yes: see SOC 2 page 14' directly into the Answer cell violates Excel <dataValidations> rules and breaks automated VRM ingestion (Archer, OneTrust, ProcessUnity, Whistic).",
     fix: "Write only the exact list value ('Yes', 'No', 'N/A', or 'Partial') in the response column and place all policy prose and citations into the adjacent Comments / Additional Information column.",
   },
   {
     rule: "2. Never Insert, Delete, or Reorder Rows in Control Tabs",
     failure:
-      "Deleting 'not applicable' rows or splitting multi-part questions shifts cell coordinates referenced by the Summary tab's COUNTIF, SUMPRODUCT, and INDIRECT scoring formulas—producing #REF! errors.",
+      "Deleting 'not applicable' rows or splitting multi-part questions shifts cell coordinates referenced by the Summary tab's COUNTIF, SUMPRODUCT, and INDIRECT scoring formulas, producing #REF! errors.",
     fix: "Keep every row index fixed. Mark non-applicable controls as 'N/A' with a brief architectural justification in the narrative column.",
   },
   {
     rule: "3. Avoid CSV Exports and Naive pandas.to_excel() Rewrites",
     failure:
-      "Converting a SIG Lite .xlsx or .xlsm workbook to CSV—or rewriting sheets with standard dataframe exporters—strips vbaProject.bin macros, hidden _Validation sheets, definedNames, and conditional formatting.",
-    fix: "Apply XML-preserving cell updates directly to the original workbook package so every macro, named range, and conditional unlock trigger survives intact.",
+      "Converting a SIG Lite .xlsx or .xlsm workbook to CSV, or rewriting sheets with standard dataframe exporters, strips vbaProject.bin macros, hidden _Validation sheets, definedNames, and conditional formatting.",
+    fix: "Apply XML-preserving cell updates directly to the original workbook package so every macro, named range, and conditional speed up trigger survives intact.",
   },
   {
     rule: "4. Verify Summary Scorecard Rollups Before Sending to Procurement",
     failure:
-      "Hidden conditional follow-up rows often unlock only after parent cells evaluate to 'Yes'. Submitting without checking the Summary tab leaves unanswered child rows and lowers automated compliance percentages.",
+      "Hidden conditional follow-up rows often speed up only after parent cells evaluate to 'Yes'. Submitting without checking the Summary tab leaves unanswered child rows and lowers automated compliance percentages.",
     fix: "Inspect the Summary / Dashboard tab after population to confirm 100% completion across all 18 domains and zero #VALUE!, #NAME?, or #REF! formula errors.",
   },
 ];
@@ -377,7 +377,7 @@ export default function SigLiteQuestionnaireSpreadsheetPage() {
                 <Clock className="w-3.5 h-3.5" />
                 10 min read
               </span>
-              <span>Updated December 2026</span>
+              <span>Updated December 26, 2026</span>
             </div>
             <h1 className="font-sans text-3xl sm:text-4xl lg:text-[42px] font-semibold tracking-tight text-[#1A1C19] leading-tight mb-4">
               SIG Lite Questionnaire Spreadsheet: Overview &amp; Automation Guide
@@ -482,7 +482,7 @@ export default function SigLiteQuestionnaireSpreadsheetPage() {
                 <ul className="space-y-1.5 text-xs text-[#566155] leading-relaxed">
                   <li>
                     <strong className="text-[#1A1C19]">Question ID:</strong>{" "}
-                    Domain-prefixed identifier (e.g., <code>A.1</code>,{" "}
+                    Domain-prefixed identifier (e.g. <code>A.1</code>,{" "}
                     <code>H.3</code>) mapped to Shared Assessments taxonomy.
                   </li>
                   <li>
@@ -713,7 +713,7 @@ export default function SigLiteQuestionnaireSpreadsheetPage() {
                 citation-grounded responses directly into target answer and
                 comment cells. Every generated answer traces back to specific
                 clauses in your uploaded SOC 2 Type II report, ISO 27001
-                policies, and architecture diagrams—preserving every macro,
+                policies, and architecture diagrams, preserving every macro,
                 dropdown, and scoring script completely intact.
               </p>
               <div className="pt-2 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs font-medium text-[#074E34]">

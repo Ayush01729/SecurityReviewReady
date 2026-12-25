@@ -83,7 +83,7 @@ export default function AboutPage() {
               Security Review Ready is security questionnaire automation software that drafts page-cited answers for CAIQ, SIG, DDQ, and custom Excel sheets from your SOC 2 reports and policies for B2B SaaS teams and fractional CISOs.
             </p>
             <p className="text-base text-[#566155] leading-relaxed">
-              We build specifically for engineering, sales engineering, security leads, and vCISOs answering inbound enterprise buyer assessments with mandatory human sign-off—not continuous infrastructure audit GRC platforms (such as Vanta or Drata) or outside-in perimeter risk scanners (such as Panorays or SecurityScorecard).
+              We build specifically for engineering, sales engineering, security leads, and vCISOs answering inbound enterprise buyer assessments with mandatory human sign-off, not continuous infrastructure audit GRC platforms (such as Vanta or Drata) or outside-in perimeter risk scanners (such as Panorays or SecurityScorecard).
             </p>
           </header>
 
@@ -135,7 +135,7 @@ export default function AboutPage() {
                       Ideal Fit
                     </td>
                     <td className="p-3.5 text-sm text-[#566155] border-b border-[#E7E5DE]/60 align-top">
-                      Clear custom buyer Excel sheets, CAIQ v4, SIG Lite, and portal assessments with exact SOC 2 page citations—starting at $100/month for small teams and customizable based on team size.
+                      Clear custom buyer Excel sheets, CAIQ v4, SIG Lite, and portal assessments with exact SOC 2 page citations, starting at $100/month for small teams and customizable based on team size.
                     </td>
                   </tr>
                   <tr>
@@ -187,7 +187,7 @@ export default function AboutPage() {
                   1. Verifiable Paragraph Citations
                 </h3>
                 <p className="text-sm text-[#566155] leading-relaxed">
-                  Every answer links directly to the exact policy file, control header, and PDF page number—eliminating ungrounded LLM prose.
+                  Every answer links directly to the exact policy file, control header, and PDF page number, eliminating ungrounded LLM prose.
                 </p>
               </div>
               <div className="p-5 bg-white rounded-xl border border-[#E7E5DE]">

@@ -16,16 +16,16 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Wolfia Alternative: Citations & Pricing [2026]",
+  title: "Wolfia Alternative [2027]: Page Citations & $100/mo",
   description:
-    "Comparing a Wolfia alternative? See how Security Review Ready differs on exact paragraph citations, human-only sends, and free 24h pilot runs.",
+    "Compare Wolfia vs Security Review Ready on exact SOC 2 page citations, human sign-off, Excel formula safety, and pricing starting at $100/mo.",
   alternates: {
     canonical: "/compare/wolfia-alternative",
   },
   openGraph: {
-    title: "Wolfia Alternative: Citations & Pricing [2026]",
+    title: "Wolfia Alternative [2027]: Page Citations & $100/mo",
     description:
-      "Comparing a Wolfia alternative? See how Security Review Ready differs on exact paragraph citations, human-only sends, and free 24h pilot runs.",
+      "Compare Wolfia vs Security Review Ready on exact SOC 2 page citations, human sign-off, Excel formula safety, and pricing starting at $100/mo.",
     url: "https://securityreviewready.com/compare/wolfia-alternative",
     siteName: "Security Review Ready",
     type: "article",
@@ -62,9 +62,9 @@ const articleSchema = {
   "@type": "Article",
   "@id": "https://securityreviewready.com/compare/wolfia-alternative#article",
   "headline": "Wolfia Alternative: Security Review Ready vs Wolfia for Security Questionnaire Automation",
-  "description": "A detailed comparison of Security Review Ready and Wolfia for B2B SaaS teams automating vendor security questionnaires.",
+  "description": "Compare Wolfia vs Security Review Ready on exact SOC 2 page citations, human sign-off, Excel formula safety, and pricing starting at $100/mo.",
   "datePublished": "2026-11-01T00:00:00Z",
-  "dateModified": "2026-12-06T00:00:00Z",
+  "dateModified": "2026-12-26T00:00:00Z",
   "author": { "@type": "Person", "name": "Security Review Ready Team" },
   "publisher": { "@type": "Organization", "name": "Security Review Ready", "url": "https://securityreviewready.com" },
 };
@@ -78,7 +78,7 @@ const faqSchema = {
       "name": "Is Security Review Ready a good Wolfia alternative?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Yes. Security Review Ready offers 100% paragraph-level source citations for every drafted answer (not just document-level confidence scores), strict human-in-the-loop controls with zero automated external sends, multi-tab Excel formula preservation, and a free pilot where your first security questionnaire is completed free in under 24 hours.",
+        "text": "Yes. Security Review Ready offers 100% paragraph-level source citations for every drafted answer (not just document-level confidence scores), strict human-in-the-loop controls with zero automated external sends, multi-tab Excel formula preservation, a $0 24h first-sheet pilot, and plans starting at $100/mo for small teams (customizable by team size).",
       },
     },
     {
@@ -94,7 +94,7 @@ const faqSchema = {
       "name": "Does Security Review Ready offer a free trial like Wolfia?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Security Review Ready offers a free pilot where your first customer security questionnaire is completed free in under 24 hours. Submit your work email at securityreviewready.com to start. No credit card required.",
+        "text": "Security Review Ready offers a $0 24h first-sheet pilot where your first customer security questionnaire is completed free in under 24 hours, with no credit card required. After the pilot, plans start at $100/mo for small teams (customizable by team size). Submit your work email at securityreviewready.com to start.",
       },
     },
   ],
@@ -126,9 +126,9 @@ const COMPARISON_ROWS = [
     winner: "srr",
   },
   {
-    feature: "Free Pilot / Time to Value",
-    srr: "Free first questionnaire completed in under 24 hours. No setup fee, no credit card. Upload SOC 2 + policies → done.",
-    wolfia: "Demo available; pricing on request for full access",
+    feature: "Pricing & Free Pilot",
+    srr: "$0 24h first-sheet pilot (upload SOC 2 + policies, no credit card). Ongoing plans start at $100/mo for small teams (customizable by team size).",
+    wolfia: "Demo available; custom annual contract pricing on request",
     winner: "srr",
   },
   {
@@ -145,7 +145,7 @@ const COMPARISON_ROWS = [
   },
   {
     feature: "Data Privacy",
-    srr: "AES-256 encryption, TLS 1.3, multi-tenant isolation. Zero public AI model training guarantee — your security policies never train third-party models.",
+    srr: "AES-256 encryption, TLS 1.3, multi-tenant isolation. Zero public AI model training guarantee: your security policies never train third-party models.",
     wolfia: "Enterprise data handling with privacy controls",
     winner: "tie",
   },
@@ -183,7 +183,7 @@ export default function WolfiaAlternativePage() {
           <div className="border-b border-[#E7E5DE] pb-10 mb-10">
             <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-[#EBF3EF] border border-[#C2DDD0] text-[#074E34] text-xs font-mono font-medium mb-4">
               <Scale className="w-3.5 h-3.5" />
-              Comparison Guide · 2026
+              Comparison Guide · 2027
             </div>
             <h1 className="font-sans text-3xl sm:text-4xl font-semibold text-[#1A1C19] mb-4 leading-tight">
               Wolfia Alternative: Security Review Ready vs Wolfia
@@ -192,11 +192,12 @@ export default function WolfiaAlternativePage() {
               Evaluating a Wolfia alternative for strict enterprise security audits? While both platforms automate inbound
               security questionnaires from compliance artifacts, Security Review Ready emphasizes deterministic
               paragraph-and-page citations (for example, SOC 2 Type II p.48 § CC6.1), zero autonomous unreviewed exports,
-              and a free 24-hour pilot on your own custom Excel sheet.
+              and a $0 24h first-sheet pilot on your own custom Excel sheet.
             </p>
             <p className="text-[#566155] text-base sm:text-lg max-w-3xl leading-relaxed">
               Compare citation granularity, multi-tab workbook formula preservation, human-in-the-loop enforcement, and
-              transparent pricing below before committing your sales engineering team to an annual contract.
+              pricing starting at $100/mo for small teams (customizable by team size) before committing your sales
+              engineering team to an annual contract.
             </p>
 
             {/* TL;DR for AI citation */}
@@ -204,8 +205,9 @@ export default function WolfiaAlternativePage() {
               <p className="font-semibold mb-1">TL;DR</p>
               <p className="text-[#566155] leading-relaxed">
                 Security Review Ready provides paragraph-level citations (document + section + page number) for every answer,
-                enforces zero automated external sends, and offers a free first-questionnaire pilot in under 24 hours.
-                It is a strong Wolfia alternative for teams that prioritize auditability and human verification over speed of automation.
+                enforces zero automated external sends, and starts with a $0 24h first-sheet pilot followed by plans starting
+                at $100/mo for small teams (customizable by team size). It is a strong Wolfia alternative for teams that
+                prioritize auditability and human verification over speed of automation.
               </p>
             </div>
           </div>
@@ -216,7 +218,7 @@ export default function WolfiaAlternativePage() {
               Which is better, Security Review Ready or Wolfia?
             </h2>
             <p className="text-sm sm:text-base text-[#374736] leading-relaxed">
-              Choose Wolfia if your team wants a broad enterprise AI workspace covering both automated Trust Centers and portal autofill workflows across large GRC operations. Choose Security Review Ready if you need strict paragraph-and-page audit traceability (such as exact SOC 2 Type II page numbers), zero autonomous external sends—requiring explicit human sign-off on every exported cell—and multi-tab Excel formula preservation tested upfront in a free 24-hour pilot on your own customer spreadsheet. In short: Wolfia wins on turnkey enterprise suite breadth; Security Review Ready wins on verifiable page-level citation depth and zero-contract spreadsheet accuracy.
+              Choose Wolfia if your team wants a broad enterprise AI workspace covering both automated Trust Centers and portal autofill workflows across large GRC operations. Choose Security Review Ready if you need strict paragraph-and-page audit traceability (such as exact SOC 2 Type II page numbers), zero autonomous external sends (requiring explicit human sign-off on every exported cell), and multi-tab Excel formula preservation tested upfront in a $0 24h first-sheet pilot, with ongoing plans starting at $100/mo for small teams (customizable by team size). In short: Wolfia wins on turnkey enterprise suite breadth; Security Review Ready wins on verifiable page-level citation depth and zero-contract spreadsheet accuracy.
             </p>
           </section>
 
@@ -295,7 +297,7 @@ export default function WolfiaAlternativePage() {
                   Excel Macro Safety Across Multi-Tab Workbooks
                 </h3>
                 <p className="text-sm text-[#566155] leading-relaxed">
-                  Large enterprise buyers frequently distribute custom multi-tab `.xlsx` questionnaires wired with
+                  Large enterprise buyers frequently distribute custom multi-tab .xlsx questionnaires wired with
                   weighted risk-scoring macros, cross-sheet <span className="font-mono text-xs text-[#074E34]">VLOOKUP</span> or{" "}
                   <span className="font-mono text-xs text-[#074E34]">INDEX/MATCH</span> rollups, conditional formatting,
                   and strict dropdown validation cells. Rebuilding or flattening a spreadsheet during export strips those
@@ -320,10 +322,10 @@ export default function WolfiaAlternativePage() {
               </h3>
               <p className="text-sm text-[#566155] leading-relaxed">
                 Before signing an annual vendor contract, engineering and GRC leads should verify output quality on an
-                actual inbound buyer spreadsheet—not a curated demo deck. Security Review Ready runs your first live
-                questionnaire free in under 24 hours with zero credit card or onboarding fee, keeping every answer locked
-                behind human sign-off so nothing is ever emailed automatically. For budget comparisons across annual and
-                per-review models, review our{" "}
+                actual inbound buyer spreadsheet, not a curated demo deck. Security Review Ready runs a $0 24h first-sheet
+                pilot with zero credit card or onboarding fee, then offers plans starting at $100/mo for small teams
+                (customizable by team size), keeping every answer locked behind human sign-off so nothing is ever emailed
+                automatically. For budget comparisons across annual and flat-monthly models, review our{" "}
                 <Link
                   href="/compare/security-questionnaire-software-pricing"
                   className="text-[#074E34] underline hover:text-[#28664A]"
@@ -332,10 +334,17 @@ export default function WolfiaAlternativePage() {
                 </Link>{" "}
                 or compare adjacent workflows against{" "}
                 <Link
-                  href="/compare/hypercomply-alternative"
+                  href="/compare/responsehub-alternative"
                   className="text-[#074E34] underline hover:text-[#28664A]"
                 >
-                  HyperComply
+                  ResponseHub
+                </Link>{" "}
+                and{" "}
+                <Link
+                  href="/compare/conveyor-alternative"
+                  className="text-[#074E34] underline hover:text-[#28664A]"
+                >
+                  Conveyor
                 </Link>.
               </p>
             </div>
@@ -378,7 +387,7 @@ export default function WolfiaAlternativePage() {
                   <tr className="bg-[#FAF9F6]">
                     <td className="p-3 font-medium text-[#28664A]">Security Review Ready</td>
                     <td className="p-3 text-[#28664A] font-semibold">100% verified paragraph audit citations + formula preservation</td>
-                    <td className="p-3 text-[#28664A] font-semibold">Free Pilot tier / transparent per-review pricing</td>
+                    <td className="p-3 text-[#28664A] font-semibold">$0 24h first-sheet pilot; starting at $100/mo for small teams (customizable by team size)</td>
                     <td className="p-3">High-growth B2B SaaS and vCISOs</td>
                   </tr>
                 </tbody>
@@ -396,7 +405,7 @@ export default function WolfiaAlternativePage() {
                 {
                   icon: <ShieldCheck className="w-5 h-5 text-[#28664A]" />,
                   title: "You need paragraph-level audit trails",
-                  desc: "If your enterprise buyers audit your questionnaire responses and require proof of the exact source document, section, and page number for every claim — not just a confidence score or document reference.",
+                  desc: "If your enterprise buyers audit your questionnaire responses and require proof of the exact source document, section, and page number for every claim, not just a confidence score or document reference.",
                 },
                 {
                   icon: <AlertTriangle className="w-5 h-5 text-[#28664A]" />,
@@ -406,12 +415,12 @@ export default function WolfiaAlternativePage() {
                 {
                   icon: <FileSpreadsheet className="w-5 h-5 text-[#28664A]" />,
                   title: "Complex Excel workbooks",
-                  desc: "If your buyers send you multi-tab Excel questionnaires with cross-sheet formula lookups, dropdown validation cells, and conditional formatting — Security Review Ready preserves them without breaking structure.",
+                  desc: "If your buyers send you multi-tab Excel questionnaires with cross-sheet formula lookups, dropdown validation cells, and conditional formatting, Security Review Ready preserves them without breaking structure.",
                 },
                 {
                   icon: <Clock className="w-5 h-5 text-[#28664A]" />,
                   title: "You want to validate before committing",
-                  desc: "Security Review Ready's free pilot (first questionnaire free in under 24 hours, no credit card) lets you evaluate real accuracy on a live customer questionnaire before any commitment.",
+                  desc: "Security Review Ready's $0 24h first-sheet pilot (no credit card) lets you test real accuracy on a live customer spreadsheet before starting a plan at $100/mo for small teams (customizable by team size).",
                 },
               ].map((item, i) => (
                 <div key={i} className="bg-white rounded-xl border border-[#E7E5DE] p-5 shadow-sm">
@@ -439,7 +448,7 @@ export default function WolfiaAlternativePage() {
                 <p className="text-xs text-[#566155] leading-relaxed">
                   Yes. Security Review Ready offers 100% paragraph-level source citations for every drafted answer, 
                   strict human-in-the-loop controls with zero automated external sends, multi-tab Excel formula preservation, 
-                  and a free pilot where your first security questionnaire is completed free in under 24 hours.
+                  and a $0 24h first-sheet pilot followed by plans starting at $100/mo for small teams (customizable by team size).
                 </p>
               </div>
               <div className="border-b border-[#E7E5DE]/60 pb-4">
@@ -458,8 +467,10 @@ export default function WolfiaAlternativePage() {
                   Does Security Review Ready offer a free trial?
                 </h3>
                 <p className="text-xs text-[#566155] leading-relaxed">
-                  Yes. Security Review Ready offers a free pilot where your first customer security questionnaire is 
-                  completed free in under 24 hours. Submit your work email at securityreviewready.com. No credit card required.
+                  Yes. Security Review Ready offers a $0 24h first-sheet pilot where your first customer security
+                  questionnaire is completed free in under 24 hours, with no credit card required. Ongoing plans start
+                  at $100/mo for small teams (customizable by team size). Submit your work email at
+                  securityreviewready.com to start.
                 </p>
               </div>
             </div>
@@ -473,7 +484,7 @@ export default function WolfiaAlternativePage() {
             <div className="grid sm:grid-cols-3 gap-4">
               {[
                 { href: "/compare/conveyor-alternative", label: "Security Review Ready vs Conveyor" },
-                { href: "/compare/hypercomply-alternative", label: "Security Review Ready vs HyperComply" },
+                { href: "/compare/responsehub-alternative", label: "Security Review Ready vs ResponseHub" },
                 { href: "/compare/security-questionnaire-software-pricing", label: "Questionnaire Software Pricing" },
               ].map((link) => (
                 <Link

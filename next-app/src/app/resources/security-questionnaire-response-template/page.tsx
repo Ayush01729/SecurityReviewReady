@@ -87,7 +87,7 @@ const articleSchema = {
     },
   },
   "datePublished": "2026-11-27",
-  "dateModified": "2026-12-06",
+  "dateModified": "2026-12-26",
   "mainEntityOfPage":
     "https://securityreviewready.com/resources/security-questionnaire-response-template",
 };
@@ -109,7 +109,7 @@ const faqSchema = {
       "name": "How do I customize a vendor questionnaire response template for my company?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "Replace every bracketed variable—such as your identity provider, encryption cipher, breach notification SLA, RTO/RPO targets, and audit coverage dates—with facts verified against your live infrastructure and signed legal agreements like your DPA. If your team does not support a requested control, replace the affirmative draft with a direct 'No' or 'Compensating Control' explanation.",
+        "text": "Replace every bracketed variable, such as your identity provider, encryption cipher, breach notification SLA, RTO/RPO targets, and audit coverage dates, with facts verified against your live infrastructure and signed legal agreements like your DPA. If your team does not support a requested control, replace the affirmative draft with a direct 'No' or 'Compensating Control' explanation.",
       },
     },
     {
@@ -171,7 +171,7 @@ const RESPONSE_DOMAINS: DomainGroup[] = [
         question:
           "How do you enforce Role-Based Access Control (RBAC) and the Principle of Least Privilege in production?",
         answer:
-          "Production access is governed by Role-Based Access Control (RBAC) aligned to job function and provisioned via [approval workflow, e.g., Jira / Okta Access Requests]. Engineers do not retain standing write access to live customer databases; elevated troubleshooting requires [just-in-time bastion elevation] with peer/manager approval and automatic session expiration after [4–8 hours].",
+          "Production access is governed by Role-Based Access Control (RBAC) aligned to job function and provisioned via [approval workflow, e.g. Jira / Okta Access Requests]. Engineers do not retain standing write access to live customer databases; improve troubleshooting requires [just-in-time bastion elevation] with peer/manager approval and automatic session expiration after [4–8 hours].",
         evidence:
           "Least Privilege & Production Access Standard (Section [X.X]), RBAC Role Matrix, and SOC 2 Type II CC6.3.",
       },
@@ -181,7 +181,7 @@ const RESPONSE_DOMAINS: DomainGroup[] = [
         question:
           "What is your process and SLA for revoking user access when an employee or contractor is terminated?",
         answer:
-          "Upon termination notice from [HRIS, e.g., Rippling / Workday], automated SCIM deprovisioning revokes SSO sessions, cloud console access, and corporate SaaS credentials within [1 hour for involuntary terminations / 24 hours for standard departures]. API tokens, SSH keys, and physical office badges are deactivated on the same schedule.",
+          "Upon termination notice from [HRIS, e.g. Rippling / Workday], automated SCIM deprovisioning revokes SSO sessions, cloud console access, and corporate SaaS credentials within [1 hour for involuntary terminations / 24 hours for standard departures]. API tokens, SSH keys, and physical office badges are deactivated on the same schedule.",
         evidence:
           "Employee Offboarding SOP (Section [X.X]), IdP Deprovisioning Logs, and SOC 2 Type II CC6.2 / ISO 27001 A.5.18.",
       },
@@ -193,7 +193,7 @@ const RESPONSE_DOMAINS: DomainGroup[] = [
         answer:
           "Formal user access reviews are conducted [quarterly / every 90 days] across all in-scope production cloud accounts, identity providers, code repositories, and customer data stores. System owners certify every active privilege against current role requirements and remediate excess access within [5 business days].",
         evidence:
-          "Quarterly User Access Review Sign-Off Log ([Q3/Q4 2026]) and SOC 2 Type II CC6.2 / CC6.3.",
+          "Quarterly User Access Review Sign-Off Log ([Q3/Q4 2027]) and SOC 2 Type II CC6.2 / CC6.3.",
       },
       {
         num: "05",
@@ -220,7 +220,7 @@ const RESPONSE_DOMAINS: DomainGroup[] = [
         question:
           "Is customer data encrypted at rest, and which cryptographic standard is enforced?",
         answer:
-          "Yes. All customer data at rest—including primary databases ([PostgreSQL / RDS]), caches, search indexes, object storage ([S3 / GCS]), block volumes, and backups—is encrypted using [AES-256 (AES-256-GCM)]. Unencrypted storage resources containing customer records are prevented via automated cloud organization guardrails.",
+          "Yes. All customer data at rest, including primary databases ([PostgreSQL / RDS]), caches, search indexes, object storage ([S3 / GCS]), block volumes, and backups, is encrypted using [AES-256 (AES-256-GCM)]. Unencrypted storage resources containing customer records are prevented via automated cloud organization guardrails.",
         evidence:
           "Cryptography & Data Protection Policy (Section [X.X]), Cloud Storage Encryption Audit Export, and SOC 2 Type II CC6.6 / ISO 27001 A.8.24.",
       },
@@ -319,7 +319,7 @@ const RESPONSE_DOMAINS: DomainGroup[] = [
         question:
           "How frequently do you perform independent third-party penetration testing?",
         answer:
-          "An accredited independent cybersecurity firm ([Firm Name, e.g., Cobalt / Bishop Fox / NCC Group]) conducts grey-box application and API penetration testing at least [annually] and after major architectural releases. Our latest assessment was completed in [Month/Year]; all Critical and High findings were remediated and re-verified, and the executive summary letter is available under [NDA / Trust Center].",
+          "An accredited independent cybersecurity firm ([Firm Name, e.g. Cobalt / Bishop Fox / NCC Group]) conducts grey-box application and API penetration testing at least [annually] and after major architectural releases. Our latest assessment was completed in [Month/Year]; all Critical and High findings were remediated and re-verified, and the executive summary letter is available under [NDA / Trust Center].",
         evidence:
           "Annual Third-Party Penetration Test Attestation Letter ([Date]) and Vulnerability Remediation Log.",
       },
@@ -358,7 +358,7 @@ const RESPONSE_DOMAINS: DomainGroup[] = [
         question:
           "How frequently are production databases backed up, and how are backups protected against tampering?",
         answer:
-          "Production databases execute continuous Write-Ahead Log (WAL) archiving alongside automated [daily / hourly] encrypted snapshots replicated across distinct cloud regions ([e.g., us-east-1 to us-west-2]). Backups are encrypted with AES-256, stored with immutable/object-lock protections against ransomware deletion, and retained for [30–35 days].",
+          "Production databases execute continuous Write-Ahead Log (WAL) archiving alongside automated [daily / hourly] encrypted snapshots replicated across distinct cloud regions ([e.g. us-east-1 to us-west-2]). Backups are encrypted with AES-256, stored with immutable/object-lock protections against ransomware deletion, and retained for [30–35 days].",
         evidence:
           "Data Backup & Recovery Standard (Section [X.X]), Cloud Backup Immutability Configuration, and SOC 2 Type II A1.2.",
       },
@@ -370,7 +370,7 @@ const RESPONSE_DOMAINS: DomainGroup[] = [
         answer:
           "Yes. Backup restoration testing is performed [quarterly / monthly] in an isolated staging environment using automated restore validation scripts. Schema integrity, checksums, and sample application workflows are verified prior to sign-off by [Infrastructure / Security Leadership].",
         evidence:
-          "Quarterly Backup Restoration Verification Log ([Q3/Q4 2026]) and SOC 2 Type II CC9.1 / A1.2.",
+          "Quarterly Backup Restoration Verification Log ([Q3/Q4 2027]) and SOC 2 Type II CC9.1 / A1.2.",
       },
       {
         num: "20",
@@ -407,7 +407,7 @@ const RESPONSE_DOMAINS: DomainGroup[] = [
         question:
           "Do you maintain a documented Information Security Policy reviewed and approved by leadership?",
         answer:
-          "Yes. Our Information Security Management System (ISMS) and supporting policy suite—covering access control, encryption, secure SDLC, incident response, and acceptable use—are reviewed and formally approved by [the CISO / CTO / Security Committee] at least [annually] (last approved [Month Year]) and acknowledged by all employees upon hire and annually.",
+          "Yes. Our Information Security Management System (ISMS) and supporting policy suite, covering access control, encryption, secure SDLC, incident response, and acceptable use, are reviewed and formally approved by [the CISO / CTO / Security Committee] at least [annually] (last approved [Month Year]) and acknowledged by all employees upon hire and annually.",
         evidence:
           "Information Security Policy Manual (v[X.X]), Executive Sign-Off Record, and Policy Acknowledgment Audit Log.",
       },
@@ -437,7 +437,7 @@ const RESPONSE_DOMAINS: DomainGroup[] = [
         question:
           "If your product uses AI or machine learning, is customer data ever used to train shared or third-party models?",
         answer:
-          "[No.] Customer data—including uploaded questionnaires, compliance policies, and prompts—is strictly tenant-isolated and is never used to train, fine-tune, or improve shared or foundation AI models. Any third-party model APIs operate under [enterprise Zero Data Retention (ZDR) agreements] that contractually prohibit training and payload retention.",
+          "[No.] Customer data, including uploaded questionnaires, compliance policies, and prompts, is strictly tenant-isolated and is never used to train, fine-tune, or improve shared or foundation AI models. Any third-party model APIs operate under [enterprise Zero Data Retention (ZDR) agreements] that contractually prohibit training and payload retention.",
         evidence:
           "AI Governance & Data Usage Policy (Section [X.X]), Enterprise LLM ZDR Addendum, and Product Privacy Architecture Brief.",
       },
@@ -466,7 +466,7 @@ const RESPONSE_DOMAINS: DomainGroup[] = [
         question:
           "Do you maintain a current subprocessor list, and how are customers notified of subprocessor changes?",
         answer:
-          "Yes. Our subprocessor inventory—listing each vendor name, service purpose, and data processing region—is published at [trust.yourcompany.com/subprocessors]. Customers can subscribe to change notifications and receive at least [30 calendar days] prior written notice before a new subprocessor processes customer data, with a contractual right to object.",
+          "Yes. Our subprocessor inventory, listing each vendor name, service purpose, and data processing region, is published at [trust.yourcompany.com/subprocessors]. Customers can subscribe to change notifications and receive at least [30 calendar days] prior written notice before a new subprocessor processes customer data, with a contractual right to object.",
         evidence:
           "Public Subprocessor Register URL, Automated Change Notification Workflow, and DPA Subprocessor Clause.",
       },
@@ -488,7 +488,7 @@ const RESPONSE_DOMAINS: DomainGroup[] = [
         answer:
           "Tier-1 critical vendors and subprocessors undergo formal reassessment at least [annually], including verification of updated [SOC 2 Type II / ISO 27001] reports, bridge letters, and penetration test attestations, alongside ongoing monitoring for security advisories or material compliance changes.",
         evidence:
-          "Annual Vendor Security Reassessment Register ([2026]), Vendor Review Worksheets, and SOC 2 Type II CC9.2.",
+          "Annual Vendor Security Reassessment Register ([2027]), Vendor Review Worksheets, and SOC 2 Type II CC9.2.",
       },
       {
         num: "30",
@@ -508,14 +508,14 @@ const VARIABLE_CHEAT_SHEET = [
   {
     variable: "[ENCRYPTION_KEY_SERVICE]",
     whatToFillIn:
-      "Exact KMS/HSM service, FIPS validation level, and key rotation cadence (e.g., AWS KMS with FIPS 140-3 HSMs, 365-day auto-rotation; Template 08).",
+      "Exact KMS/HSM service, FIPS validation level, and key rotation cadence (e.g. AWS KMS with FIPS 140-3 HSMs, 365-day auto-rotation; Template 08).",
     sourceDocument:
       "Cryptographic Key Management Policy, Terraform/KMS IAM config, and SOC 2 Type II Section III",
   },
   {
     variable: "[BREACH_SLA_HOURS]",
     whatToFillIn:
-      "Contractual maximum hours to notify customers after confirming a data breach (e.g., 24, 48, or 72 hours; Template 12).",
+      "Contractual maximum hours to notify customers after confirming a data breach (e.g. 24, 48, or 72 hours; Template 12).",
     sourceDocument:
       "Signed Customer Data Processing Addendum (DPA) & Master Services Agreement (MSA) Security Exhibit",
   },
@@ -536,21 +536,21 @@ const VARIABLE_CHEAT_SHEET = [
   {
     variable: "[BACKUP_RPO_RTO]",
     whatToFillIn:
-      "Tier-1 Recovery Time Objective and Recovery Point Objective validated in testing (e.g., RTO < 4 hours, RPO < 15 minutes; Template 17).",
+      "Tier-1 Recovery Time Objective and Recovery Point Objective validated in testing (e.g. RTO < 4 hours, RPO < 15 minutes; Template 17).",
     sourceDocument:
       "Business Continuity & Disaster Recovery (BC/DR) Plan & Latest Failover Exercise Report",
   },
   {
     variable: "[IDP_PROVIDER]",
     whatToFillIn:
-      "Corporate SSO/IdP platform and enforced MFA factor types (e.g., Okta with FIDO2/WebAuthn for production; Template 01).",
+      "Corporate SSO/IdP platform and enforced MFA factor types (e.g. Okta with FIDO2/WebAuthn for production; Template 01).",
     sourceDocument:
       "Access Control Policy, Corporate IdP MFA Policy Export, and SOC 2 Type II CC6.1",
   },
   {
     variable: "[CRITICAL_CVE_SLA]",
     whatToFillIn:
-      "Maximum remediation window by CVSS tier (e.g., Critical 9.0–10.0 within 7 days, High within 30 days; Template 14).",
+      "Maximum remediation window by CVSS tier (e.g. Critical 9.0–10.0 within 7 days, High within 30 days; Template 14).",
     sourceDocument:
       "Vulnerability & Patch Management Policy and CI/CD Container/Dependency Scan Gate Logs",
   },
@@ -598,7 +598,7 @@ const FAQS = [
   },
   {
     q: "How do I customize a vendor questionnaire response template for my company?",
-    a: "Replace every bracketed variable—such as your identity provider, encryption cipher, breach notification SLA, RTO/RPO targets, and audit coverage dates—with facts verified against your live infrastructure and signed legal agreements like your DPA. If your team does not support a requested control, replace the affirmative draft with a direct 'No' or 'Compensating Control' explanation.",
+    a: "Replace every bracketed variable, such as your identity provider, encryption cipher, breach notification SLA, RTO/RPO targets, and audit coverage dates, with facts verified against your live infrastructure and signed legal agreements like your DPA. If your team does not support a requested control, replace the affirmative draft with a direct 'No' or 'Compensating Control' explanation.",
   },
   {
     q: "Can a security assessment response template replace a SOC 2 Type II report?",
@@ -715,7 +715,7 @@ export default function SecurityQuestionnaireResponseTemplatePage() {
               >
                 CSA CAIQ
               </a>
-              ,{" "}
+,{" "}
               <a
                 href="https://sharedassessments.org/sig/"
                 target="_blank"
@@ -724,7 +724,7 @@ export default function SecurityQuestionnaireResponseTemplatePage() {
               >
                 SIG
               </a>
-              , and custom enterprise spreadsheets.
+, and custom enterprise spreadsheets.
             </p>
 
             {/* Section 1: TL;DR Box */}
@@ -734,7 +734,7 @@ export default function SecurityQuestionnaireResponseTemplatePage() {
             >
               <div className="font-mono text-xs font-semibold uppercase tracking-wider text-[#074E34] mb-1.5 flex items-center gap-2">
                 <FileCheck2 className="w-4 h-4 text-[#28664A]" />
-                TL;DR — Security Assessment Response Template Summary
+                TL;DR: Security Assessment Response Template Summary
               </div>
               <p className="text-[#566155] leading-relaxed">
                 This <strong className="text-[#1A1C19]">vendor questionnaire response template</strong>{" "}
@@ -773,7 +773,7 @@ export default function SecurityQuestionnaireResponseTemplatePage() {
             </h2>
             <p className="text-sm sm:text-base text-[#566155] leading-relaxed mb-6">
               Enterprise procurement teams rarely reject vendors over missing
-              edge-case features—they stall deals when security answers are slow,
+              edge-case features, they stall deals when security answers are slow,
               vague, or inconsistent with signed contracts. Maintaining a
               structured{" "}
               <strong className="text-[#1A1C19]">
@@ -805,14 +805,14 @@ export default function SecurityQuestionnaireResponseTemplatePage() {
                   >
                     CAIQ v4
                   </Link>
-                  ,{" "}
+,{" "}
                   <Link
                     href="/resources/sig-vs-sig-lite"
                     className="text-[#28664A] underline underline-offset-2"
                   >
                     SIG Lite
                   </Link>
-                  , and custom Excel sheets map directly to the same 30 core
+, and custom Excel sheets map directly to the same 30 core
                   controls. Pre-approved templates remove first-draft bottlenecks.
                 </span>
               </div>
@@ -868,7 +868,7 @@ export default function SecurityQuestionnaireResponseTemplatePage() {
                   >
                     vendor security questionnaire Excel sheet
                   </Link>{" "}
-                  gives you the rows to ask—not the prose to answer. Starting
+                  gives you the rows to ask, not the prose to answer. Starting
                   from empty cells forces engineers to rewrite the same MFA,
                   KMS, and backup explanations from scratch on every deal.
                 </p>
@@ -906,7 +906,7 @@ export default function SecurityQuestionnaireResponseTemplatePage() {
                   <strong className="text-[#1A1C19]">
                     SOC 2 Type II report
                   </strong>
-                  , ISO 27001 Statement of Applicability, and signed DPA.
+, ISO 27001 Statement of Applicability, and signed DPA.
                 </p>
                 <p className="leading-relaxed">
                   Attach a specific control ID and internal artifact to every
@@ -928,7 +928,7 @@ export default function SecurityQuestionnaireResponseTemplatePage() {
                 </h3>
                 <p className="leading-relaxed mb-3">
                   Never stretch a &ldquo;Yes&rdquo; for a capability you do not
-                  yet operate—such as customer-managed encryption keys (BYOK),
+                  yet operate, such as customer-managed encryption keys (BYOK),
                   dedicated single-tenant hosting, or a 12-hour breach
                   notification SLA when your DPA commits to 48 hours. False
                   affirmatives surface during SOC 2 review or MSA redlines and
@@ -1201,7 +1201,7 @@ export default function SecurityQuestionnaireResponseTemplatePage() {
                   <code className="px-1 py-0.5 rounded bg-white border border-[#E7E5DE] font-mono text-xs text-[#074E34]">
                     (Section [X.X])
                   </code>{" "}
-                  with your real document filenames and control IDs (e.g.,{" "}
+                  with your real document filenames and control IDs (e.g.{" "}
                   <code className="px-1 py-0.5 rounded bg-white border border-[#E7E5DE] font-mono text-xs text-[#074E34]">
                     InfoSec-Policy-v3.2.pdf, Section 4.1
                   </code>
@@ -1285,7 +1285,7 @@ export default function SecurityQuestionnaireResponseTemplatePage() {
               <strong className="text-[#1A1C19]">
                 security assessment response template
               </strong>{" "}
-              is an essential starting point—but once your team faces 150-row
+              is an essential starting point, but once your team faces 150-row
               custom Excel workbooks, 261-question{" "}
               <Link
                 href="/resources/caiq-v4-guide"
@@ -1293,7 +1293,7 @@ export default function SecurityQuestionnaireResponseTemplatePage() {
               >
                 CAIQ v4 assessments
               </Link>
-              , or multi-tab{" "}
+, or multi-tab{" "}
               <Link
                 href="/resources/sig-vs-sig-lite"
                 className="text-[#28664A] underline underline-offset-2"
@@ -1315,7 +1315,7 @@ export default function SecurityQuestionnaireResponseTemplatePage() {
                   Security Review Ready indexes your SOC 2 Type II report, ISO
                   27001 certificate, penetration test summary, DPA, and approved
                   template answers once. Every drafted answer cites the exact
-                  source document, section header, and page number—never
+                  source document, section header, and page number, never
                   hallucinated marketing text.
                 </p>
               </div>

@@ -17,14 +17,14 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "SIG vs SIG Lite: Full Comparison & Questions [2026]",
+  title: "SIG vs SIG Lite: Full Comparison & Questions [2027]",
   description:
     "Compare Shared Assessments SIG Full (850+ questions) vs SIG Lite (125 questions): 19 risk domains, negotiation scripts, and Excel macro automation.",
   alternates: {
     canonical: "/resources/sig-vs-sig-lite",
   },
   openGraph: {
-    title: "SIG vs SIG Lite: Full Comparison & Questions [2026]",
+    title: "SIG vs SIG Lite: Full Comparison & Questions [2027]",
     description:
       "Compare Shared Assessments SIG Full (850+ questions) vs SIG Lite (125 questions): 19 risk domains, negotiation scripts, and Excel macro automation.",
     url: "https://securityreviewready.com/resources/sig-vs-sig-lite",
@@ -61,7 +61,7 @@ const breadcrumbSchema = {
 const articleSchema = {
   "@context": "https://schema.org",
   "@type": "TechArticle",
-  headline: "SIG vs SIG Lite: Full Comparison & Questions [2026]",
+  headline: "SIG vs SIG Lite: Full Comparison & Questions [2027]",
   description:
     "Compare Shared Assessments SIG Full (850+ questions) vs SIG Lite (125 questions): 19 risk domains, negotiation scripts, and Excel macro automation.",
   author: {
@@ -76,7 +76,7 @@ const articleSchema = {
     logo: "https://securityreviewready.com/icon.svg",
   },
   datePublished: "2026-10-23T08:00:00Z",
-  dateModified: "2026-12-06T00:00:00Z",
+  dateModified: "2026-12-26T00:00:00Z",
   mainEntityOfPage: "https://securityreviewready.com/resources/sig-vs-sig-lite",
 };
 
@@ -223,7 +223,7 @@ const REGULATORY_2026_UPDATES = [
     framework: "Supply Chain & SBOM Attestation",
     sigDomains: "SDLC, Configuration Management, Threat Intelligence",
     newScrutiny:
-      "CycloneDX/SPDX Software Bill of Materials availability, critical CVE remediation SLAs (e.g., 24h–7d), and signed CI/CD build provenance.",
+      "CycloneDX/SPDX Software Bill of Materials availability, critical CVE remediation SLAs (e.g. 24h–7d), and signed CI/CD build provenance.",
     requiredArtifact:
       "Vulnerability Management SLA Matrix, Dependency Scanning Policy, CI/CD Artifact Signing Evidence.",
   },
@@ -240,14 +240,14 @@ const MACRO_BREAKAGE_MODES = [
   {
     symptom: "Dropdown Validation Rejected on Buyer Import",
     rootCause:
-      "Buyer VRM platforms (Archer, ProcessUnity, OneTrust, Whistic) validate exact strings against a hidden _Validation sheet (e.g., 'Yes', 'No', 'N/A', 'Compensating Control'). Freeform 'Yes - see SOC 2' breaks parsing.",
+      "Buyer VRM platforms (Archer, ProcessUnity, OneTrust, Whistic) validate exact strings against a hidden _Validation sheet (e.g. 'Yes', 'No', 'N/A', 'Compensating Control'). Freeform 'Yes - see SOC 2' breaks parsing.",
     prevention:
       "Keep the exact dropdown enum value in the primary response column and place SOC 2 / policy citations inside the adjacent Comments or Evidence column.",
   },
   {
     symptom: "Conditional Follow-Up Rows Stay Locked or Hidden",
     rootCause:
-      "Shared Assessments workbooks use VBA macros or conditional formatting triggers that unlock sub-questions only when a parent row equals 'Yes'. Copy-pasting over cells strips data validation and macro event hooks.",
+      "Shared Assessments workbooks use VBA macros or conditional formatting triggers that speed up sub-questions only when a parent row equals 'Yes'. Copy-pasting over cells strips data validation and macro event hooks.",
     prevention:
       "Preserve workbook XML relationships, definedNames, and VBA binary parts (vbaProject.bin) rather than re-saving through generic CSV or plain-text LLM exports.",
   },
@@ -298,7 +298,7 @@ export default function SigVsSigLitePage() {
                 <Clock className="w-3.5 h-3.5" />
                 14 min read
               </span>
-              <span>Updated December 2026</span>
+              <span>Updated December 26, 2026</span>
             </div>
             <h1 className="font-sans text-3xl sm:text-4xl lg:text-[42px] font-semibold tracking-tight text-[#1A1C19] leading-tight mb-4">
               SIG vs SIG Lite: Core Differences, Question Breakdown &amp; Response Guide
@@ -486,7 +486,7 @@ export default function SigVsSigLitePage() {
               Domain-by-Domain Scope Across the 19 SIG Domains
             </h2>
             <p className="text-sm sm:text-base text-[#566155] leading-relaxed mb-6">
-              Shared Assessments organizes both SIG Core and SIG Lite across 19 risk domains—covering Enterprise Risk Management, Asset &amp; Information Management, Human Resources Security, Physical &amp; Environmental Security, IT Operations, Access Control, Application Security, Incident Event &amp; Communications Management, Business Resiliency, Compliance Management, Endpoint Security, Network Security, Privacy, Threat Management, Server Security, Cloud Hosting, Third-Party Management, Nth-Party Governance, and AI/Emerging Tech. SIG Lite retains every domain header while stripping out procedural sub-inquiries:
+              Shared Assessments organizes both SIG Core and SIG Lite across 19 risk domains, covering Enterprise Risk Management, Asset &amp; Information Management, Human Resources Security, Physical &amp; Environmental Security, IT Operations, Access Control, Application Security, Incident Event &amp; Communications Management, Business Resiliency, Compliance Management, Endpoint Security, Network Security, Privacy, Threat Management, Server Security, Cloud Hosting, Third-Party Management, Nth-Party Governance, and AI/Emerging Tech. SIG Lite retains every domain header while stripping out procedural sub-inquiries:
             </p>
 
             <div className="space-y-4">
@@ -527,14 +527,14 @@ export default function SigVsSigLitePage() {
             </div>
           </section>
 
-          {/* Angle 3: 2026 DORA and ISO 42001 Updates in SIG Domains */}
+          {/* Angle 3: 2027 DORA and ISO 42001 Updates in SIG Domains */}
           <section className="mb-12">
             <h2 className="font-sans text-2xl font-semibold text-[#1A1C19] mb-4 flex items-center gap-2">
               <ShieldCheck className="w-6 h-6 text-[#28664A]" />
-              2026 DORA and ISO 42001 Updates Inside SIG Domains
+              2027 DORA and ISO 42001 Updates Inside SIG Domains
             </h2>
             <p className="text-sm sm:text-base text-[#566155] leading-relaxed mb-4">
-              Even when a buyer issues SIG Lite, 2026 procurement addenda increasingly append full-depth rows from Shared Assessments&apos; updated regulatory modules. Two compliance shifts drive almost every follow-up clarification request from European financial buyers and enterprise AI review boards: <strong>EU DORA</strong> operational resilience mandates and <strong>ISO/IEC 42001</strong> AI governance controls.
+              Even when a buyer issues SIG Lite, 2027 procurement addenda increasingly append full-depth rows from Shared Assessments&apos; updated regulatory modules. Two compliance shifts drive almost every follow-up clarification request from European financial buyers and enterprise AI review boards: <strong>EU DORA</strong> operational resilience mandates and <strong>ISO/IEC 42001</strong> AI governance controls.
             </p>
 
             <div className="overflow-x-auto my-8 border border-[#E7E5DE] rounded-xl bg-white">
@@ -542,7 +542,7 @@ export default function SigVsSigLitePage() {
                 <thead>
                   <tr>
                     <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
-                      2026 Regulatory Driver
+                      2027 Regulatory Driver
                     </th>
                     <th className="text-left p-3.5 text-xs font-semibold uppercase tracking-wider text-[#074E34] bg-[#EBF3EF]/60 border-b border-[#E7E5DE]">
                       Impacted SIG Domains
@@ -598,7 +598,7 @@ export default function SigVsSigLitePage() {
               </div>
               <div className="font-mono text-xs text-[#1A1C19] space-y-2 leading-relaxed">
                 <p>
-                  <strong>Subject:</strong> Security Review Packet &amp; Scoping Request — [Your Company] / [Buyer Company]
+                  <strong>Subject:</strong> Security Review Packet &amp; Scoping Request, [Your Company] / [Buyer Company]
                 </p>
                 <p>Hi [Procurement / TPRM Contact Name],</p>
                 <p>
@@ -615,7 +615,7 @@ export default function SigVsSigLitePage() {
                   Because SIG Core (850+ controls) is scoped for Tier-1 infrastructure and regulated data custodians, completing full procedural sub-tabs adds 2–3 weeks of turnaround without changing the underlying risk profile. Can we submit a completed <strong>SIG Lite</strong> workbook alongside our attached <strong>SOC 2 Type II report</strong>, <strong>latest external penetration test executive summary</strong>, and <strong>subprocessor directory</strong>?
                 </p>
                 <p>
-                  If your risk committee requires deeper detail on any specific domain—such as Privacy, AI Governance, or Business Continuity—we are happy to complete those individual SIG Core tabs in addition to SIG Lite.
+                  If your risk committee requires deeper detail on any specific domain, such as Privacy, AI Governance, or Business Continuity, we are happy to complete those individual SIG Core tabs in addition to SIG Lite.
                 </p>
                 <p>
                   Best regards,
@@ -626,7 +626,7 @@ export default function SigVsSigLitePage() {
             </div>
 
             <div className="p-4 rounded-lg bg-[#EBF3EF]/50 border border-[#C2DDD0] text-xs sm:text-sm text-[#1A1C19] leading-relaxed">
-              <strong className="text-[#074E34]">When NOT to use this script:</strong> If you are selling core banking infrastructure, healthcare EHR integrations, or an in-scope DORA critical ICT service—or if you lack an active SOC 2 Type II / ISO 27001 report—skip negotiation and complete the full SIG Core workbook directly. You can also check whether the buyer accepts{" "}
+              <strong className="text-[#074E34]">When NOT to use this script:</strong> If you are selling core banking infrastructure, healthcare EHR integrations, or an in-scope DORA critical ICT service, or if you lack an active SOC 2 Type II / ISO 27001 report, skip negotiation and complete the full SIG Core workbook directly. You can also check whether the buyer accepts{" "}
               <Link
                 href="/resources/caiq-v4-guide"
                 className="text-[#28664A] font-medium underline underline-offset-2"
@@ -644,10 +644,10 @@ export default function SigVsSigLitePage() {
               Multi-Tab Macro-Breakage Diagnosis in Shared Assessments .xlsx Workbooks
             </h2>
             <p className="text-sm sm:text-base text-[#1A1C19] leading-relaxed">
-              Shared Assessments distributes both SIG Core and SIG Lite as heavily engineered Microsoft Excel workbooks (`.xlsx` and `.xlsm`). Unlike flat question lists, SIG workbooks wire together hidden lookup sheets, dropdown data validation (`&lt;dataValidations&gt;`), conditional unlock rules, and cross-tab `COUNTIF`/`SUMPRODUCT` scoring matrices.
+              Shared Assessments distributes both SIG Core and SIG Lite as heavily engineered Microsoft Excel workbooks (`.xlsx` and `.xlsm`). Unlike flat question lists, SIG workbooks wire together hidden lookup sheets, dropdown data validation (`&lt;dataValidations&gt;`), conditional speed up rules, and cross-tab `COUNTIF`/`SUMPRODUCT` scoring matrices.
             </p>
             <p className="text-sm text-[#1A1C19] leading-relaxed">
-              Standard AI chat copy-pasting—or naive Python scripts that overwrite sheets with `pandas.to_excel()`—strips XML validation rules and corrupts the buyer&apos;s automated VRM ingestion pipeline. Below are the three exact failure modes security engineers hit when editing SIG files:
+              Standard AI chat copy-pasting, or naive Python scripts that overwrite sheets with `pandas.to_excel()`, strips XML validation rules and corrupts the buyer&apos;s automated VRM ingestion pipeline. Below are the three exact failure modes security engineers hit when editing SIG files:
             </p>
 
             <div className="overflow-x-auto my-6 border border-[#E7E5DE] rounded-xl bg-white">
@@ -692,7 +692,7 @@ export default function SigVsSigLitePage() {
                 How Security Review Ready Automates SIG Without Breaking Formulas
               </h3>
               <p className="text-sm text-[#566155] leading-relaxed">
-                <strong>Security Review Ready</strong> parses the original Shared Assessments workbook structure, locks every formula cell, hidden validation tab, and conditional macro, and writes verified answers exclusively into target response and comment cells. Every answer is grounded in your uploaded SOC 2 Type II report, ISO policies, and architecture docs with exact document and page/paragraph citations—turning an 80-hour SIG Core slog into a sub-2-hour engineering review.
+                <strong>Security Review Ready</strong> parses the original Shared Assessments workbook structure, locks every formula cell, hidden validation tab, and conditional macro, and writes verified answers exclusively into target response and comment cells. Every answer is grounded in your uploaded SOC 2 Type II report, ISO policies, and architecture docs with exact document and page/paragraph citations, turning an 80-hour SIG Core slog into a sub-2-hour engineering review.
               </p>
               <div className="pt-2 flex flex-wrap items-center gap-x-5 gap-y-2 text-xs font-medium text-[#074E34]">
                 <Link
